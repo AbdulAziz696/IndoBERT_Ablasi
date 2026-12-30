@@ -28,6 +28,7 @@
 .env
 .env.*
 !.env.example
+.streamlit/secrets.toml
 *.key
 *.pem
 .venv/
