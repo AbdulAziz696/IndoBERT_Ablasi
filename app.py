@@ -23,7 +23,10 @@ from transformers import AutoConfig, AutoModelForSequenceClassification, AutoTok
 from data_dev import HASIL, LABELS, LAMA, LOKAL, bersihkan, kunci
 from kalibrasi import P0, P1, P2, P3, Aturan
 from mesin import Konfigurasi, model_dasar, muat_trainable
-from objektif import VARIAN, kepala, logits_kelas
+from objektif import VARIAN, Varian, kepala, logits_kelas
+
+# Gabungkan varian v2 dengan alias kompatibilitas v1 (mis. R3_freeze8 di HF Hub)
+SEMUA_VARIAN: dict[str, Varian] = {**VARIAN, "R3_freeze8": Varian(freeze=8)}
 from prediksi import putuskan
 
 st.set_page_config(
@@ -37,6 +40,7 @@ INFO_VARIAN: dict[str, dict[str, str]] = {
     "P1_temperature": {"label": "P1 · Suhu", "grup": "Pascaproses (P0–P3)"},
     "P2_neutral": {"label": "P2 · Pergeseran netral", "grup": "Pascaproses (P0–P3)"},
     "P3_temperature_neutral": {"label": "P3 · Suhu + pergeseran", "grup": "Pascaproses (P0–P3)"},
+    # Varian v1 (tetap dikenali untuk kompatibilitas mundur HF / lokal lama)
     "L0_ce": {"label": "L0 · Entropi silang", "grup": "Fungsi objektif (L0–L5)"},
     "L1_weight": {"label": "L1 · Bobot kelas", "grup": "Fungsi objektif (L0–L5)"},
     "L2_focal": {"label": "L2 · Focal loss", "grup": "Fungsi objektif (L0–L5)"},
@@ -45,8 +49,20 @@ INFO_VARIAN: dict[str, dict[str, str]] = {
     "L5_mining": {"label": "L5 · Contoh sulit", "grup": "Fungsi objektif (L0–L5)"},
     "R1_smoothing": {"label": "R1 · Penghalusan label", "grup": "Regularisasi & arsitektur (R1–R4)"},
     "R2_dropout": {"label": "R2 · Dropout 0,30", "grup": "Regularisasi & arsitektur (R1–R4)"},
-    "R3_freeze8": {"label": "R3 · 8 blok beku", "grup": "Regularisasi & arsitektur (R1–R4)"},
+    "R3_freeze8": {"label": "R3 · 8 blok beku (v1)", "grup": "Regularisasi & arsitektur (R1–R4)"},
     "R4_meanmax": {"label": "R4 · Mean + max", "grup": "Regularisasi & arsitektur (R1–R4)"},
+    # Varian v2 (good fitting: regularisasi, LLRD, ordinal, SupCon, multi-seed)
+    "R3_ref": {"label": "R3_ref · 8 blok beku (kontrol)", "grup": "v2 · Kontrol & CE"},
+    "E1_f8_reg": {"label": "E1 · f8 + reg kuat", "grup": "v2 · Regularisasi & LLRD"},
+    "E2_f8_llrd": {"label": "E2 · f8 + LLRD 0,80", "grup": "v2 · Regularisasi & LLRD"},
+    "E3_f8_w06": {"label": "E3 · f8 + bobot exp 0,60", "grup": "v2 · Regularisasi & LLRD"},
+    "E4_f8_e4": {"label": "E4 · f8 + lr 2e-5 (4 ep)", "grup": "v2 · Regularisasi & LLRD"},
+    "E5_f6_reg": {"label": "E5 · f6 + LLRD 0,75", "grup": "v2 · Regularisasi & LLRD"},
+    "E6_f8_ord_reg": {"label": "E6 · Ordinal + LLRD 0,85", "grup": "v2 · Ordinal"},
+    "E7_f8_ord_lr3": {"label": "E7 · Ordinal lr 3e-5 (s77)", "grup": "v2 · Ordinal"},
+    "E8_f8_ord_w06": {"label": "E8 · Ordinal exp 0,60", "grup": "v2 · Ordinal"},
+    "E9_f8_supcon_reg": {"label": "E9 · SupCon + reg", "grup": "v2 · SupCon & Multi-seed"},
+    "E10_f8_ce_s77": {"label": "E10 · CE seed 77", "grup": "v2 · SupCon & Multi-seed"},
 }
 
 WARNA_KELAS = {
@@ -71,6 +87,10 @@ CONTOH_ULASAN = {
 def muat_tabel_hasil() -> dict:
     audit_path = HASIL / "diagnostik" / "audit.json"
     audit = json.loads(audit_path.read_text(encoding="utf8")) if audit_path.is_file() else {}
+    ens_path = HASIL / "ens_v2_final.csv"
+    ens_df = pd.read_csv(ens_path) if ens_path.is_file() else pd.DataFrame()
+    ens_best_path = HASIL / "ens_v2.csv"
+    ens_best_df = pd.read_csv(ens_best_path) if ens_best_path.is_file() else pd.DataFrame()
     return {
         "perbandingan": pd.read_csv(HASIL / "perbandingan.csv"),
         "per_kelas": pd.read_csv(HASIL / "per_kelas.csv"),
@@ -80,6 +100,8 @@ def muat_tabel_hasil() -> dict:
         "kalibrasi_fold": pd.read_csv(HASIL / "kalibrasi" / "per_fold.csv"),
         "kalibrasi_bin": pd.read_csv(HASIL / "kalibrasi" / "bin.csv"),
         "selektif": pd.read_csv(HASIL / "kalibrasi" / "selektif.csv"),
+        "ens_final": ens_df,
+        "ens_best": ens_best_df,
         "audit": audit,
     }
 
@@ -110,7 +132,7 @@ def varian_tersedia() -> tuple[list[str], str]:
     daftar = []
     if all((LAMA / f"fold_{f}").is_dir() for f in range(1, 6)):
         daftar.extend([P0, P1, P2, P3])
-    for nama in VARIAN:
+    for nama in SEMUA_VARIAN:
         if all((LOKAL / "model" / nama / f"fold_{f}" / "delta.safetensors").is_file() for f in range(1, 6)):
             daftar.append(nama)
     if daftar:
@@ -118,7 +140,7 @@ def varian_tersedia() -> tuple[list[str], str]:
 
     repo_id, _, varian_hf = ambil_konfig_hf()
     if repo_id:
-        daftar_hf = [v for v in varian_hf if v in VARIAN]
+        daftar_hf = [v for v in varian_hf if v in SEMUA_VARIAN]
         if daftar_hf:
             return daftar_hf, "hf"
     return [], "none"
@@ -169,7 +191,7 @@ def _muat_dari_hf(kunci_model: str, f: int, device: torch.device, repo_id: str, 
     muat_trainable(net, state)
     del state
     net.eval()
-    return net, tok, VARIAN[kunci_model]
+    return net, tok, SEMUA_VARIAN[kunci_model]
 
 
 @st.cache_resource(max_entries=2, show_spinner=False)
@@ -193,7 +215,7 @@ def muat_bundle_varian(kunci_model: str, device_str: str, folds: tuple[int, ...]
             net.eval()
             bundle[f] = (net, tok, None)
     else:
-        var = VARIAN[kunci_model]
+        var = SEMUA_VARIAN[kunci_model]
         for f in folds:
             folder = LOKAL / "model" / kunci_model / f"fold_{f}"
             config = json.loads((folder / "konfig.json").read_text(encoding="utf8"))
@@ -208,7 +230,7 @@ def muat_bundle_varian(kunci_model: str, device_str: str, folds: tuple[int, ...]
 
 
 def ambil_aturan_kalibrasi(nama: str, f: int, kalibrasi_df: pd.DataFrame) -> Aturan:
-    if nama in VARIAN:
+    if nama in SEMUA_VARIAN:
         return Aturan(nama)
     r = kalibrasi_df[(kalibrasi_df.name == nama) & (kalibrasi_df.fold == f)]
     return Aturan(nama, float(r.temperature.iloc[0]), float(r.factor.iloc[0]))
@@ -225,7 +247,7 @@ def prediksi_teks(
     progress_cb=None,
 ) -> tuple[np.ndarray, dict[int, np.ndarray], dict[int, np.ndarray], list[str]]:
     """Kembalikan (probs_rata2, probs_per_fold, logits_per_fold, contoh_token_teks_pertama)."""
-    kunci_model = nama if nama in VARIAN else "__CV_LAMA__"
+    kunci_model = nama if nama in SEMUA_VARIAN else "__CV_LAMA__"
     device = torch.device(device_str)
     bundle = muat_bundle_varian(kunci_model, device_str, folds, sumber_model)
     per_fold_probs: dict[int, np.ndarray] = {}
@@ -376,13 +398,14 @@ with st.sidebar:
         repo_id_info, _, _ = ambil_konfig_hf()
         st.caption(f":material/cloud_done: Sumber bobot: **Hugging Face** (`{repo_id_info}`)")
 
-    default_idx = opsi_varian.index("R3_freeze8") if "R3_freeze8" in opsi_varian else 0
+    prioritas_default = ["E7_f8_ord_lr3", "R3_ref", "R3_freeze8"]
+    default_idx = next((opsi_varian.index(v) for v in prioritas_default if v in opsi_varian), 0)
     varian_aktif = st.selectbox(
         "Varian model",
         options=opsi_varian,
         index=default_idx,
         format_func=lambda x: format_opsi_varian(x, f1_makro_map),
-        help="P0–P3 menggunakan checkpoint lama dengan pascaproses. L0–R4 adalah varian eksperimen ablasi.",
+        help="P0–P3 menggunakan checkpoint lama dengan pascaproses. R3_ref & E1–E10 adalah eksperimen v2 (good fitting).",
     )
 
     default_mode_fold = "1 fold" if sumber_model == "hf" else "Ensemble 5 fold"
@@ -436,8 +459,8 @@ with st.sidebar:
 # ---------------------------------------------------------------------------
 st.title(":material/psychology: IndoBERT sentimen ulasan UMKM")
 st.caption(
-    "Eksperimen ablasi 14 varian model untuk klasifikasi sentimen 3 kelas (Negatif, Netral, Positif) "
-    "dengan analisis pengaruh kata, simulasi kalibrasi *what-if*, dan penandaan `needs_review`."
+    "Eksperimen v2 (good fitting: regularisasi, LLRD, ordinal, SupCon, multi-seed) untuk klasifikasi sentimen 3 kelas "
+    "(Negatif, Netral, Positif) dengan analisis pengaruh kata, simulasi kalibrasi *what-if*, dan penandaan `needs_review`."
 )
 
 tab_uji, tab_batch, tab_banding, tab_diag = st.tabs(
@@ -981,23 +1004,47 @@ if tab_banding.open:
             st.metric("Ulasan pengembangan", "11.251", "475 tempat", delta_color="off", border=True)
             st.metric("Kelas Netral (bintang 3)", "266", "2,4% dari total", delta_color="off", border=True)
 
+        ens_best_df = data.get("ens_best", pd.DataFrame())
+        ens_final_df = data.get("ens_final", pd.DataFrame())
+        if not ens_best_df.empty:
+            eb = ens_best_df.iloc[0]
+            st.success(
+                f"**Kandidat terbaik v2 (lolos seluruh 8/8 syarat OOF):** `Ens(R3_ref + E1_f8_reg + E6_f8_ord_reg)` — "
+                f"F1 Makro **{eb['f1_macro']:.4f}** (`{eb['delta']:+.4f}` vs P0) · "
+                f"F1 Netral **{eb['f1_neu']:.4f}** · NLL **{eb['nll']:.4f}** · "
+                f"`outer_sd` **{eb['outer_sd']:.4f}** · Fold naik **{int(eb['fold_naik'])}/5** · "
+                f"CI 95% **`[{eb['ci_low']:+.4f}; {eb['ci_high']:+.4f}]`**",
+                icon=":material/verified:",
+            )
+            if not ens_final_df.empty:
+                with st.expander("Lihat perbandingan kombinasi ensemble v2", icon=":material/hub:"):
+                    st.dataframe(
+                        ens_final_df,
+                        hide_index=True,
+                        column_config={
+                            "name": "Ensemble",
+                            "f1_neg": st.column_config.NumberColumn("F1 Neg", format="%.4f"),
+                            "f1_neu": st.column_config.NumberColumn("F1 Net", format="%.4f"),
+                            "f1_pos": st.column_config.NumberColumn("F1 Pos", format="%.4f"),
+                            "f1_macro": st.column_config.NumberColumn("F1 Makro", format="%.4f"),
+                            "outer_sd": st.column_config.NumberColumn("SD", format="%.4f"),
+                            "nll": st.column_config.NumberColumn("NLL", format="%.4f"),
+                            "fold_naik": st.column_config.NumberColumn("Fold naik", format="%d/5"),
+                            "ci_low": st.column_config.NumberColumn("CI Bawah", format="%.4f"),
+                            "ci_high": st.column_config.NumberColumn("CI Atas", format="%.4f"),
+                        },
+                    )
+
         df_p = perbandingan_df.copy()
         df_p["Label"] = df_p["name"].map(lambda n: INFO_VARIAN.get(n, {"label": n})["label"])
         df_p["Grup"] = df_p["name"].map(lambda n: INFO_VARIAN.get(n, {"grup": "Lainnya"})["grup"])
         df_p["Kode"] = df_p["name"].map(lambda n: n.split("_")[0])
 
+        grup_tersedia = sorted(df_p["Grup"].unique().tolist())
         grup_filter = st.multiselect(
             "Filter kelompok eksperimen",
-            options=[
-                "Pascaproses (P0–P3)",
-                "Fungsi objektif (L0–L5)",
-                "Regularisasi & arsitektur (R1–R4)",
-            ],
-            default=[
-                "Pascaproses (P0–P3)",
-                "Fungsi objektif (L0–L5)",
-                "Regularisasi & arsitektur (R1–R4)",
-            ],
+            options=grup_tersedia,
+            default=grup_tersedia,
         )
         df_pf = df_p[df_p["Grup"].isin(grup_filter)] if grup_filter else df_p
 
@@ -1137,7 +1184,7 @@ if tab_banding.open:
                 st.plotly_chart(fig_ci, width="stretch")
 
         with st.container(border=True):
-            st.markdown("**Tabel lengkap perbandingan 14 varian**")
+            st.markdown("**Tabel lengkap perbandingan model (v2 vs P0–P3)**")
             tampil_cols = [
                 "Label",
                 "f1_neg",
@@ -1256,7 +1303,7 @@ if tab_diag.open:
                         },
                     )
 
-        st.subheader("Kurva pelatihan per epoch (L0–R4)")
+        st.subheader("Kurva pelatihan per epoch (Eksperimen v2)")
         varian_latih = sorted(semua_epoch_df["name"].unique().tolist())
         idx_def = varian_latih.index(varian_aktif) if varian_aktif in varian_latih else 0
         pilih_ep = st.selectbox(

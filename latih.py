@@ -112,7 +112,19 @@ def main():
     prev,m = None,None
     for nama in args.varian:
         var=VARIAN[nama]
-        cfg=Konfigurasi(freeze=var.freeze,dropout=var.dropout,smoothing=var.smoothing)
+        cfg=Konfigurasi(
+            seed=var.seed,
+            freeze=var.freeze,
+            dropout=var.dropout,
+            classifier_dropout=var.classifier_dropout,
+            smoothing=var.smoothing,
+            lr=var.lr,
+            weight_decay=var.weight_decay,
+            weight_exponent=var.weight_exponent,
+            llrd=var.llrd,
+            epochs=var.epochs,
+            patience=var.patience,
+        )
         for f in range(1,6):
             out = LOKAL/"model"/nama/f"fold_{f}"
             rep = HASIL/"latih"/nama/f"fold_{f}"
@@ -127,7 +139,7 @@ def main():
             if all(p.is_file() for p in [out/"konfig.json",out/"outer.csv",out/"delta.safetensors",
                                           rep/"terpilih.json",rep/"epoch.csv"]):
                 continue
-            if prev!=(var.freeze,var.dropout):
+            if prev!=(var.freeze,var.dropout,var.classifier_dropout):
                 del m
                 gc.collect()
                 if torch.cuda.is_available():
@@ -136,7 +148,7 @@ def main():
                 d=muat(tok)
                 m=Mesin(net,d,cfg,device,cache=not args.tanpa_cache)
                 del net
-                prev=(var.freeze,var.dropout)
+                prev=(var.freeze,var.dropout,var.classifier_dropout)
             m.cfg=cfg
             catat(out/"konfig.json",meta)
             satu(m,nama,f,out,rep)

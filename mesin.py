@@ -36,6 +36,7 @@ class Konfigurasi:
     freeze: int = 10
     smoothing: float = 0.
     weight_exponent: float = 0.5
+    llrd: float = 1.0
     max_length: int = 160
     eval_batch: int = 48
 
@@ -111,12 +112,35 @@ def muat_trainable(net, state):
 
 
 def optimizer_baru(net, cfg, langkah):
-    """L2 terpisah (AdamW), tanpa peluruhan pada bias dan vektor normalisasi."""
-    params = [p for p in net.parameters() if p.requires_grad]
-    kelompok = [
-        {"params": [p for p in params if p.ndim > 1], "weight_decay": cfg.weight_decay},
-        {"params": [p for p in params if p.ndim <= 1], "weight_decay": 0.0},
-    ]
+    """AdamW dengan dukungan LLRD (layer-wise learning rate decay) dan tanpa decay pada bias/LayerNorm."""
+    params = []
+    kelompok = []
+
+    def tambah(named_params, lr_val):
+        decay, no_decay = [], []
+        for _, p in named_params:
+            if not p.requires_grad:
+                continue
+            params.append(p)
+            if p.ndim > 1:
+                decay.append(p)
+            else:
+                no_decay.append(p)
+        if decay:
+            kelompok.append({"params": decay, "lr": lr_val, "weight_decay": cfg.weight_decay})
+        if no_decay:
+            kelompok.append({"params": no_decay, "lr": lr_val, "weight_decay": 0.0})
+
+    # Kepala klasifikasi + pooler selalu memakai LR penuh
+    tambah(list(net.bert.pooler.named_parameters()) + list(net.classifier.named_parameters()), cfg.lr)
+
+    # Layer transformer teratas ke bawah mendapat decay LR = cfg.llrd ** depth
+    n_layers = len(net.bert.encoder.layer)
+    for idx in range(n_layers - 1, cfg.freeze - 1, -1):
+        depth = (n_layers - 1) - idx
+        lr_layer = cfg.lr * (cfg.llrd ** (depth + 1)) if cfg.llrd < 1.0 else cfg.lr
+        tambah(net.bert.encoder.layer[idx].named_parameters(), lr_layer)
+
     opt = torch.optim.AdamW(kelompok, lr=cfg.lr, fused=params[0].is_cuda)
     sched = get_linear_schedule_with_warmup(opt, round(cfg.warmup * langkah), langkah)
     return opt, sched, params
