@@ -1,0 +1,16 @@
+{
+  "fold": 5,
+  "n_train": 7201,
+  "n_netral": 170,
+  "ambang_sulit": 0.35,
+  "ambang_audit": 0.8,
+  "pengali": 1.25,
+  "jangkar_tanpa_kecocokan": 0,
+  "pasangan_ambigu": 0,
+  "nonnetral_ambigu_unik": 0,
+  "pasangan_tinjau_manual": 10,
+  "pasangan_sulit": 9,
+  "n_sulit_unik": 9,
+  "sulit_negatif": 5,
+  "sulit_positif": 4
+}

@@ -1,0 +1,13 @@
+﻿name,aktual,Negatif,Netral,Positif
+P0_raw,Negatif,806,18,110
+P0_raw,Netral,112,32,122
+P0_raw,Positif,133,47,9871
+P1_temperature,Negatif,806,18,110
+P1_temperature,Netral,112,32,122
+P1_temperature,Positif,133,47,9871
+P2_neutral,Negatif,798,38,98
+P2_neutral,Netral,103,49,114
+P2_neutral,Positif,127,88,9836
+P3_temperature_neutral,Negatif,797,39,98
+P3_temperature_neutral,Netral,102,50,114
+P3_temperature_neutral,Positif,128,87,9836

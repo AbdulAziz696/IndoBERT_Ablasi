@@ -1,0 +1,22 @@
+{
+  "ulasan_oof": 11251,
+  "netral": 266,
+  "salah_netral": {
+    "jumlah": 234,
+    "diprediksi_negatif": 112,
+    "diprediksi_positif": 122,
+    "indikasi_label_noise": 29,
+    "indikasi_sarkasme": 1,
+    "duplikat_eksak_lintas_fold": 0,
+    "mirip_lintas_fold": 0
+  },
+  "sampel": {
+    "jumlah": 40,
+    "diprediksi_negatif": 20,
+    "diprediksi_positif": 20,
+    "indikasi_label_noise": 2,
+    "indikasi_sarkasme": 1,
+    "duplikat_eksak_lintas_fold": 0,
+    "mirip_lintas_fold": 0
+  }
+}

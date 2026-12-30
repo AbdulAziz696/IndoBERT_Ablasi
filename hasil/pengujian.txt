@@ -1,0 +1,19 @@
+test_bersih (__main__.TesMetode.test_bersih) ... ok
+test_bootstrap_berpasangan (__main__.TesMetode.test_bootstrap_berpasangan) ... ok
+test_gradien_semua_varian (__main__.TesMetode.test_gradien_semua_varian) ... ok
+test_kalibrasi (__main__.TesMetode.test_kalibrasi) ... ok
+test_kriteria (__main__.TesMetode.test_kriteria) ... ok
+test_mining_sebatas_train (__main__.TesMetode.test_mining_sebatas_train) ... ok
+test_ordinal (__main__.TesMetode.test_ordinal) ... ok
+test_pooling_padding (__main__.TesMetode.test_pooling_padding) ... ok
+test_review_tidak_mengubah_label (__main__.TesMetode.test_review_tidak_mengubah_label) ... ok
+test_supcon_tanpa_pasangan (__main__.TesMetode.test_supcon_tanpa_pasangan) ... ok
+test_tolak_irisan (__main__.TesMetode.test_tolak_irisan) ... ok
+test_p3 (__main__.TesProyek.test_p3) ... ok
+test_pemisahan (__main__.TesProyek.test_pemisahan) ... ok
+test_seluruh_checkpoint (__main__.TesProyek.test_seluruh_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 10.833s
+
+OK
