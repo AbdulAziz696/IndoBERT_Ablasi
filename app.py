@@ -272,6 +272,8 @@ audit_data = data["audit"]
 
 f1_makro_map = dict(zip(perbandingan_df["name"], perbandingan_df["f1_macro"]))
 daftar_varian = varian_tersedia()
+inferensi_tersedia = len(daftar_varian) > 0
+opsi_varian = daftar_varian if inferensi_tersedia else perbandingan_df["name"].tolist()
 
 if "riwayat" not in st.session_state:
     st.session_state.riwayat = []
@@ -279,14 +281,17 @@ if "riwayat" not in st.session_state:
 with st.sidebar:
     st.markdown("### :material/tune: Pengaturan model")
 
-    if not daftar_varian:
-        st.error("Checkpoint model tidak ditemukan di folder `lokal/model` maupun `../IndoBERT_CV/hasil`.")
-        st.stop()
+    if not inferensi_tersedia:
+        st.info(
+            "Mode **analitik & hasil** aktif. Checkpoint bobot model (`*.safetensors`) tidak disimpan di GitHub "
+            "sehingga inferensi langsung dinonaktifkan di server ini.",
+            icon=":material/cloud:",
+        )
 
-    default_idx = daftar_varian.index("R3_freeze8") if "R3_freeze8" in daftar_varian else 0
+    default_idx = opsi_varian.index("R3_freeze8") if "R3_freeze8" in opsi_varian else 0
     varian_aktif = st.selectbox(
         "Varian model",
-        options=daftar_varian,
+        options=opsi_varian,
         index=default_idx,
         format_func=lambda x: format_opsi_varian(x, f1_makro_map),
         help="P0–P3 menggunakan checkpoint lama dengan pascaproses. L0–R4 adalah varian eksperimen ablasi.",
@@ -362,6 +367,13 @@ tab_uji, tab_batch, tab_banding, tab_diag = st.tabs(
 # ---------------------------------------------------------------------------
 if tab_uji.open:
     with tab_uji:
+        if not inferensi_tersedia:
+            st.warning(
+                "Inferensi teks langsung memerlukan bobot lokal di `lokal/model/` atau `../IndoBERT_CV/hasil/` "
+                "(dikecualikan dari GitHub karena ukuran & privasi). Kamu tetap dapat menjelajahi seluruh hasil eksperimen "
+                "secara interaktif di tab **Perbandingan model** dan **Diagnostik & kalibrasi**.",
+                icon=":material/info:",
+            )
         col_input, col_hasil = st.columns([1.05, 1.15], gap="large")
 
         with col_input:
@@ -407,6 +419,7 @@ if tab_uji.open:
                     "Analisis sentimen",
                     type="primary",
                     icon=":material/play_arrow:",
+                    disabled=not inferensi_tersedia,
                     width="stretch",
                 )
 
@@ -702,6 +715,12 @@ if tab_uji.open:
 if tab_batch.open:
     with tab_batch:
         st.subheader("Prediksi banyak ulasan sekaligus")
+        if not inferensi_tersedia:
+            st.warning(
+                "Prediksi batch memerlukan bobot model lokal di `lokal/model/` atau `../IndoBERT_CV/hasil/`. "
+                "Jelajahi seluruh grafik dan evaluasi eksperimen di tab **Perbandingan model** dan **Diagnostik & kalibrasi**.",
+                icon=":material/info:",
+            )
         sumber_batch = st.segmented_control(
             "Sumber masukan",
             options=["Tempel teks (1 baris per ulasan)", "Unggah file CSV"],
@@ -733,7 +752,7 @@ if tab_batch.open:
             "Jalankan prediksi batch",
             type="primary",
             icon=":material/play_arrow:",
-            disabled=len(raw_list) == 0,
+            disabled=(len(raw_list) == 0) or (not inferensi_tersedia),
             width="stretch",
         )
 
