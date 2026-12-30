@@ -3,8 +3,8 @@ from __future__ import annotations
 
 import json
 import os
+from pathlib import Path
 
-os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
 os.environ.setdefault("OMP_NUM_THREADS", "2")
 os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
@@ -18,7 +18,7 @@ import streamlit as st
 import torch
 from safetensors.torch import load_file
 from scipy.special import log_softmax
-from transformers import AutoModelForSequenceClassification, AutoTokenizer
+from transformers import AutoConfig, AutoModelForSequenceClassification, AutoTokenizer
 
 from data_dev import HASIL, LABELS, LAMA, LOKAL, bersihkan, kunci
 from kalibrasi import P0, P1, P2, P3, Aturan
@@ -84,20 +84,105 @@ def muat_tabel_hasil() -> dict:
     }
 
 
-def varian_tersedia() -> list[str]:
+def ambil_konfig_hf() -> tuple[str | None, str | None, list[str]]:
+    """Baca konfigurasi Hugging Face Hub dari st.secrets atau env var jika tersedia."""
+    repo_id = os.environ.get("HF_REPO_ID")
+    token = os.environ.get("HF_TOKEN")
+    raw_varian = os.environ.get("HF_VARIAN", "R3_freeze8")
+    try:
+        if "HF_REPO_ID" in st.secrets:
+            repo_id = str(st.secrets["HF_REPO_ID"]).strip()
+        if "HF_TOKEN" in st.secrets:
+            token = str(st.secrets["HF_TOKEN"]).strip()
+        if "HF_VARIAN" in st.secrets:
+            raw_varian = st.secrets["HF_VARIAN"]
+    except Exception:
+        pass
+    if isinstance(raw_varian, str):
+        varian_hf = [v.strip() for v in raw_varian.split(",") if v.strip()]
+    else:
+        varian_hf = [str(v).strip() for v in raw_varian if str(v).strip()]
+    return (repo_id or None), (token or None), varian_hf
+
+
+def varian_tersedia() -> tuple[list[str], str]:
+    """Kembalikan (daftar_varian, sumber) dengan sumber 'lokal', 'hf', atau 'none'."""
     daftar = []
     if all((LAMA / f"fold_{f}").is_dir() for f in range(1, 6)):
         daftar.extend([P0, P1, P2, P3])
     for nama in VARIAN:
         if all((LOKAL / "model" / nama / f"fold_{f}" / "delta.safetensors").is_file() for f in range(1, 6)):
             daftar.append(nama)
-    return daftar
+    if daftar:
+        return daftar, "lokal"
+
+    repo_id, _, varian_hf = ambil_konfig_hf()
+    if repo_id:
+        daftar_hf = [v for v in varian_hf if v in VARIAN]
+        if daftar_hf:
+            return daftar_hf, "hf"
+    return [], "none"
+
+
+def _muat_dari_hf(kunci_model: str, f: int, device: torch.device, repo_id: str, token: str | None):
+    """Unduh delta.safetensors + konfig.json dari HF Hub lalu gabungkan dengan IndoBERT base."""
+    from huggingface_hub import hf_hub_download
+
+    konfig_path = hf_hub_download(
+        repo_id=repo_id,
+        filename=f"{kunci_model}/fold_{f}/konfig.json",
+        repo_type="model",
+        token=token,
+    )
+    delta_path = hf_hub_download(
+        repo_id=repo_id,
+        filename=f"{kunci_model}/fold_{f}/delta.safetensors",
+        repo_type="model",
+        token=token,
+    )
+    config_json = json.loads(Path(konfig_path).read_text(encoding="utf8"))
+    cfg = Konfigurasi(**config_json["settings"])
+
+    base_name = "indobenchmark/indobert-base-p1"
+    tok = AutoTokenizer.from_pretrained(base_name)
+    hf_cfg = AutoConfig.from_pretrained(
+        base_name,
+        hidden_dropout_prob=cfg.dropout,
+        attention_probs_dropout_prob=cfg.dropout,
+        classifier_dropout=cfg.classifier_dropout,
+    )
+    hf_cfg.num_labels = len(LABELS)
+    hf_cfg.id2label = dict(enumerate(LABELS))
+    hf_cfg.label2id = {s: i for i, s in enumerate(LABELS)}
+    if hasattr(hf_cfg, "_num_labels"):
+        hf_cfg._num_labels = len(LABELS)
+
+    net = AutoModelForSequenceClassification.from_pretrained(
+        base_name, config=hf_cfg, use_safetensors=True, attn_implementation="sdpa"
+    )
+    net.bert.embeddings.requires_grad_(False)
+    for blok in net.bert.encoder.layer[: cfg.freeze]:
+        blok.requires_grad_(False)
+
+    net = net.to(device)
+    state = load_file(str(delta_path), device=str(device))
+    muat_trainable(net, state)
+    del state
+    net.eval()
+    return net, tok, VARIAN[kunci_model]
 
 
 @st.cache_resource(max_entries=2, show_spinner=False)
-def muat_bundle_varian(kunci_model: str, device_str: str, folds: tuple[int, ...]):
+def muat_bundle_varian(kunci_model: str, device_str: str, folds: tuple[int, ...], sumber: str = "lokal"):
     device = torch.device(device_str)
     bundle = {}
+    if sumber == "hf":
+        repo_id, token, _ = ambil_konfig_hf()
+        for f in folds:
+            bundle[f] = _muat_dari_hf(kunci_model, f, device, str(repo_id), token)
+        return bundle
+
+    os.environ["HF_HUB_OFFLINE"] = "1"
     if kunci_model == "__CV_LAMA__":
         for f in folds:
             base = LAMA / f"fold_{f}"
@@ -142,7 +227,7 @@ def prediksi_teks(
     """Kembalikan (probs_rata2, probs_per_fold, logits_per_fold, contoh_token_teks_pertama)."""
     kunci_model = nama if nama in VARIAN else "__CV_LAMA__"
     device = torch.device(device_str)
-    bundle = muat_bundle_varian(kunci_model, device_str, folds)
+    bundle = muat_bundle_varian(kunci_model, device_str, folds, sumber_model)
     per_fold_probs: dict[int, np.ndarray] = {}
     per_fold_logits: dict[int, np.ndarray] = {}
     sample_tokens: list[str] = []
@@ -271,7 +356,7 @@ selektif_df = data["selektif"]
 audit_data = data["audit"]
 
 f1_makro_map = dict(zip(perbandingan_df["name"], perbandingan_df["f1_macro"]))
-daftar_varian = varian_tersedia()
+daftar_varian, sumber_model = varian_tersedia()
 inferensi_tersedia = len(daftar_varian) > 0
 opsi_varian = daftar_varian if inferensi_tersedia else perbandingan_df["name"].tolist()
 
@@ -283,10 +368,13 @@ with st.sidebar:
 
     if not inferensi_tersedia:
         st.info(
-            "Mode **analitik & hasil** aktif. Checkpoint bobot model (`*.safetensors`) tidak disimpan di GitHub "
-            "sehingga inferensi langsung dinonaktifkan di server ini.",
+            "Mode **analitik & hasil** aktif. Untuk mengaktifkan inferensi di cloud, unggah bobot via `upload_hf.py` "
+            "lalu set `HF_REPO_ID` di Streamlit Secrets.",
             icon=":material/cloud:",
         )
+    elif sumber_model == "hf":
+        repo_id_info, _, _ = ambil_konfig_hf()
+        st.caption(f":material/cloud_done: Sumber bobot: **Hugging Face** (`{repo_id_info}`)")
 
     default_idx = opsi_varian.index("R3_freeze8") if "R3_freeze8" in opsi_varian else 0
     varian_aktif = st.selectbox(
@@ -297,10 +385,11 @@ with st.sidebar:
         help="P0–P3 menggunakan checkpoint lama dengan pascaproses. L0–R4 adalah varian eksperimen ablasi.",
     )
 
+    default_mode_fold = "1 fold" if sumber_model == "hf" else "Ensemble 5 fold"
     mode_fold = st.segmented_control(
         "Mode inferensi",
         options=["Ensemble 5 fold", "1 fold"],
-        default="Ensemble 5 fold",
+        default=default_mode_fold,
     )
     if mode_fold == "1 fold":
         fold_pilihan = st.slider("Nomor fold", min_value=1, max_value=5, value=1)
