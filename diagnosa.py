@@ -18,7 +18,7 @@ from sklearn.feature_extraction.text import CountVectorizer
 from sklearn.metrics import confusion_matrix, precision_recall_fscore_support
 from sklearn.preprocessing import normalize
 
-from data_dev import INPUT, LAMA, HASIL, LOKAL, LABELS, bersihkan, kunci, perlu
+from data_dev import INPUT, OOF_REF, HASIL, LOKAL, LABELS, bersihkan, kunci, perlu
 
 PROB = [f"p_{k.lower()}" for k in LABELS]
 KELAS = np.arange(3)
@@ -210,7 +210,7 @@ def diagnosis(oof: Path, parquet: Path):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--oof", type=Path, default=LAMA/"oof.csv")
+    ap.add_argument("--oof", type=Path, default=OOF_REF)
     ap.add_argument("--data", type=Path, default=INPUT)
     args = ap.parse_args()
     diagnosis(args.oof, args.data)

@@ -481,7 +481,7 @@ if tab_uji.open:
     with tab_uji:
         if not inferensi_tersedia:
             st.warning(
-                "Inferensi teks langsung memerlukan bobot lokal di `lokal/model/` atau `../IndoBERT_CV/hasil/` "
+                "Inferensi teks langsung memerlukan bobot lokal di `lokal/model/` atau `lokal/cv_lama/` "
                 "(dikecualikan dari GitHub karena ukuran & privasi). Kamu tetap dapat menjelajahi seluruh hasil eksperimen "
                 "secara interaktif di tab **Perbandingan model** dan **Diagnostik & kalibrasi**.",
                 icon=":material/info:",
@@ -829,7 +829,7 @@ if tab_batch.open:
         st.subheader("Prediksi banyak ulasan sekaligus")
         if not inferensi_tersedia:
             st.warning(
-                "Prediksi batch memerlukan bobot model lokal di `lokal/model/` atau `../IndoBERT_CV/hasil/`. "
+                "Prediksi batch memerlukan bobot model lokal di `lokal/model/` atau `lokal/cv_lama/`. "
                 "Jelajahi seluruh grafik dan evaluasi eksperimen di tab **Perbandingan model** dan **Diagnostik & kalibrasi**.",
                 icon=":material/info:",
             )

@@ -11,9 +11,12 @@ import pyarrow.parquet as pq
 import pyarrow.dataset as ds
 
 ROOT = Path(__file__).resolve().parent
-INPUT = ROOT.parents[1] / "data/clean/umkm_reviews_clean.parquet"
-LAMA = ROOT.parent / "IndoBERT_CV/hasil"
+DATA = ROOT / "data"
+INPUT = DATA / "umkm_reviews_clean.parquet"
+OOF_REF = DATA / "oof.csv"
+PARTISI_REF = DATA / "partisi.csv"
 LOKAL = ROOT / "lokal"
+LAMA = LOKAL / "cv_lama"
 HASIL = ROOT / "hasil"
 LABELS = ("Negatif", "Netral", "Positif")
 NILAI = r"(?:[1-5](?:[.,]0)?|satu|dua|tiga|empat|lima)"
@@ -44,12 +47,12 @@ def perlu(syarat: bool, pesan: str):
 
 def muat(tokenizer=None):
     """Daftar izin hanya berisi ID OOF. Jangan membuka prediksi atau label uji akhir."""
-    ids = pd.read_csv(LAMA/"oof.csv", usecols=["id_ulasan"]).id_ulasan
+    ids = pd.read_csv(OOF_REF, usecols=["id_ulasan"]).id_ulasan
     perlu(ids.is_unique and len(ids) == 11251, "Daftar pengembangan berbeda dari protokol")
     fields = ["id_ulasan", "id_tempat", "rating_bintang", "teks_minimal"]
     d = pq.read_table(INPUT, columns=fields, filters=[("id_ulasan","in",ids.tolist())]).to_pandas()
     cols = [f"fold_{f}" for f in range(1,6)]
-    manifest = ds.dataset(str(LAMA/"partisi.csv"), format="csv").to_table(
+    manifest = ds.dataset(str(PARTISI_REF), format="csv").to_table(
         filter=ds.field("id_ulasan").isin(ids.tolist()),
         columns=["id_ulasan","id_tempat","y"]+cols).to_pandas()
     d = d.merge(manifest, on=["id_ulasan", "id_tempat"], validate="1:1")
