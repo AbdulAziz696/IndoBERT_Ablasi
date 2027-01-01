@@ -562,21 +562,25 @@ if tab_uji:
                     placeholder="Contoh: Pelayanan ramah, tempat bersih, tapi antreannya lumayan lama...",
                 )
 
+                opsi_pembanding = [v for v in daftar_varian if v != varian_aktif]
                 banding_toggle = st.toggle(
                     "Bandingkan dengan varian lain sekaligus",
                     value=False,
+                    disabled=len(opsi_pembanding) == 0,
                     help="Menjalankan teks yang sama pada beberapa varian model untuk melihat perbedaan prediksi.",
                 )
+                if len(opsi_pembanding) == 0:
+                    st.caption(":material/info: Di server ini hanya tersedia 1 varian bobot model (`" + varian_aktif + "`). Untuk membandingkan langsung beberapa varian sekaligus, jalankan lokal atau unggah varian lain ke Hugging Face Hub.")
                 varian_pembanding = []
-                if banding_toggle:
+                if banding_toggle and opsi_pembanding:
                     default_cmp = [
                         v
                         for v in ["P0_raw", "P3_temperature_neutral", "R3_freeze8"]
-                        if v in daftar_varian and v != varian_aktif
+                        if v in opsi_pembanding
                     ]
                     varian_pembanding = st.multiselect(
                         "Pilih varian pembanding",
-                        options=[v for v in daftar_varian if v != varian_aktif],
+                        options=opsi_pembanding,
                         default=default_cmp[:2],
                         format_func=lambda x: INFO_VARIAN[x]["label"],
                         max_selections=3,
