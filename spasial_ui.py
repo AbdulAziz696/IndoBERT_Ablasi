@@ -130,6 +130,7 @@ def buat_peta_leaflet(
     pakai_klaster: bool = False,
     pakai_kampus: bool = True,
     pakai_radius_kampus: bool = False,
+    radius_kampus_m: float = RADIUS_KAMPUS_M,
 ) -> "folium.Map":
     """Bangun peta interaktif Leaflet (open-source, gratis, tanpa API key)."""
     lat_mean = float(sub["latitude"].mean())
@@ -241,14 +242,14 @@ def buat_peta_leaflet(
             if pakai_radius_kampus:
                 folium.Circle(
                     location=[k["latitude"], k["longitude"]],
-                    radius=RADIUS_KAMPUS_M,
+                    radius=radius_kampus_m,
                     color=warna_lingkar,
                     weight=1.5,
                     dash_array="5 5",
                     fill=True,
                     fill_color=warna_lingkar,
                     fill_opacity=0.08,
-                    tooltip=f"Radius {int(RADIUS_KAMPUS_M)} m — {k['singkat']}",
+                    tooltip=f"Radius {int(radius_kampus_m)} m — {k['singkat']}",
                 ).add_to(fg_kampus)
 
             popup_k = (
@@ -312,8 +313,12 @@ def tampilkan_spasial() -> None:
     c3.metric("K-Means++ (k=3)", f"Sil {info['kmeans']['silhouette']:.3f}", f"DBI {info['kmeans']['dbi']:.3f}", delta_color="off", border=True)
     c4.metric("Beda zona (gab vs pisah)", f"{info['beda_zona_gab_vs_terpisah']:,}".replace(",", "."), "UMKM bergeser zona", delta_color="off", border=True)
 
-    tab_peta, tab_peluang = st.tabs(
-        [":material/map: Peta sebaran & zonasi", ":material/trending_up: Skor peluang S(a,k)"],
+    tab_peta, tab_peluang, tab_kelola = st.tabs(
+        [
+            ":material/map: Peta sebaran & zonasi",
+            ":material/trending_up: Skor peluang S(a,k)",
+            ":material/add_location_alt: Wilayah & kategori (lokal)",
+        ],
         on_change="ignore",
     )
 
@@ -347,14 +352,26 @@ def tampilkan_spasial() -> None:
             key="sp_mode_peta",
         ) or opsi_mode[0]
         lapisan = []
+        radius_kampus_m = RADIUS_KAMPUS_M
         if mode_peta == "Peta interaktif (Leaflet)":
             lapisan = g3.pills(
                 "Lapisan tambahan",
-                options=["Kampus acuan", "Radius 500 m kampus", "Heatmap kepadatan", "Klaster marker"],
+                options=["Kampus acuan", "Lingkaran radius", "Heatmap kepadatan", "Klaster marker"],
                 selection_mode="multi",
                 default=["Kampus acuan"],
                 key="sp_lapisan",
             ) or []
+            if "Kampus acuan" in lapisan or "Lingkaran radius" in lapisan:
+                radius_kampus_m = float(
+                    st.slider(
+                        "Radius jangkauan kampus mahasiswa (meter)",
+                        min_value=250,
+                        max_value=1500,
+                        value=1000,
+                        step=50,
+                        key="sp_radius_kampus",
+                    )
+                )
 
         kol_zona = "zona_gabungan" if mode_zona == "Gabungan" else "zona_terpisah"
         sub = titik.copy()
@@ -370,7 +387,7 @@ def tampilkan_spasial() -> None:
         if sub.empty:
             st.warning("Tidak ada titik UMKM untuk filter ini. Pilih minimal satu zona atau ubah filter kelurahan/kategori.")
         elif mode_peta == "Peta interaktif (Leaflet)":
-            pakai_radius = "Radius 500 m kampus" in lapisan
+            pakai_radius = "Lingkaran radius" in lapisan
             pakai_kampus = ("Kampus acuan" in lapisan) or pakai_radius
             peta = buat_peta_leaflet(
                 sub,
@@ -379,6 +396,7 @@ def tampilkan_spasial() -> None:
                 pakai_klaster="Klaster marker" in lapisan,
                 pakai_kampus=pakai_kampus,
                 pakai_radius_kampus=pakai_radius,
+                radius_kampus_m=radius_kampus_m,
             )
             st_folium(peta, width=None, height=520, returned_objects=[], key="sp_folium_map")
             st.caption(
@@ -422,13 +440,13 @@ def tampilkan_spasial() -> None:
         st.dataframe(vc, hide_index=True)
 
         if punya_latlon and not sub.empty:
-            st.subheader("Jangkauan UMKM dari kampus acuan (radius 500 m)", anchor=False)
-            df_k = ringkas_umkm_sekitar_kampus(sub, kol_zona=kol_zona, radius_m=RADIUS_KAMPUS_M)
+            st.subheader(f"Jangkauan UMKM dari kampus acuan (radius {int(radius_kampus_m)} m)", anchor=False)
+            df_k = ringkas_umkm_sekitar_kampus(sub, kol_zona=kol_zona, radius_m=radius_kampus_m)
             st.dataframe(
                 df_k,
                 hide_index=True,
                 column_config={
-                    f"UMKM ≤ {int(RADIUS_KAMPUS_M)} m": st.column_config.NumberColumn(format="%d"),
+                    f"UMKM ≤ {int(radius_kampus_m)} m": st.column_config.NumberColumn(format="%d"),
                     "Zona Hijau": st.column_config.NumberColumn(format="%d"),
                     "Zona Merah": st.column_config.NumberColumn(format="%d"),
                     "Jarak terdekat (m)": st.column_config.NumberColumn(format="%.0f m"),
@@ -503,3 +521,148 @@ def tampilkan_spasial() -> None:
             on_click="ignore",
             key="sp_unduh",
         )
+
+    with tab_kelola:
+        _tampilkan_kelola_wilayah()
+
+
+def _tampilkan_kelola_wilayah() -> None:
+    """Kelola wilayah target, kategori/kata kunci usaha, & generator perintah scraping lokal."""
+    root = Path(__file__).resolve().parent
+    data_dir = root / "data"
+    cfg_path = data_dir / "target_kustom.json"
+    geojson_path = data_dir / "wilayah_sarijadi_sukarasa.geojson"
+
+    st.subheader("Kelola wilayah, kategori usaha & perintah scraping lokal", anchor=False)
+    st.caption(
+        "Versi ringan untuk Streamlit tanpa Docker/Celery/Redis. Perubahan disimpan lokal di "
+        "`data/target_kustom.json` sehingga tidak merusak dataset utama maupun hasil evaluasi IndoBERT."
+    )
+
+    try:
+        import importlib.util
+
+        punya_playwright = importlib.util.find_spec("playwright") is not None
+    except Exception:
+        punya_playwright = False
+
+    if not punya_playwright:
+        st.info(
+            "Mode **Streamlit Cloud** terdeteksi (Playwright/Chromium tidak tersedia). "
+            "Kamu tetap bisa menyiapkan konfigurasi dan perintah scraping, lalu menjalankannya di komputer lokal.",
+            title="Scraping hanya berjalan lokal",
+        )
+
+    # Muat konfigurasi bawaan dari src/umkm_config.py jika tersedia
+    default_areas: list[dict[str, str]] = [
+        {"wilayah": "Sarijadi", "lokasi": "Kelurahan Sarijadi, Bandung"},
+        {"wilayah": "Sukarasa", "lokasi": "Kelurahan Sukarasa, Bandung"},
+    ]
+    default_keywords: list[str] = []
+    try:
+        from src.umkm_config import TARGET_AREAS, UMKM_KEYWORDS
+
+        default_areas = list(TARGET_AREAS)
+        default_keywords = list(UMKM_KEYWORDS)
+    except Exception:
+        pass
+
+    # Muat tambahan kustom
+    kustom = {"wilayah_tambahan": [], "kata_kunci_tambahan": []}
+    if cfg_path.is_file():
+        try:
+            kustom_raw = json.loads(cfg_path.read_text(encoding="utf-8"))
+            if isinstance(kustom_raw, dict):
+                kustom["wilayah_tambahan"] = list(kustom_raw.get("wilayah_tambahan", []))
+                kustom["kata_kunci_tambahan"] = list(kustom_raw.get("kata_kunci_tambahan", []))
+        except Exception:
+            pass
+
+    def _simpan_kustom(obj: dict) -> None:
+        data_dir.mkdir(parents=True, exist_ok=True)
+        cfg_path.write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding="utf-8")
+
+    col_w, col_k = st.columns(2)
+    with col_w:
+        st.markdown("**Wilayah target**")
+        semua_wilayah = default_areas + kustom["wilayah_tambahan"]
+        st.dataframe(pd.DataFrame(semua_wilayah), hide_index=True)
+
+        with st.form("form_tambah_wilayah", clear_on_submit=True):
+            nama_w = st.text_input("Nama kelurahan / wilayah", placeholder="mis. Gegerkalong")
+            lok_w = st.text_input("Label pencarian Google Maps", placeholder="mis. Kelurahan Gegerkalong, Bandung")
+            simpan_w = st.form_submit_button("Tambah wilayah", icon=":material/add:")
+            if simpan_w:
+                if not nama_w.strip() or not lok_w.strip():
+                    st.warning("Isi nama wilayah dan label pencarian.")
+                elif any(a["wilayah"].lower() == nama_w.strip().lower() for a in semua_wilayah):
+                    st.warning(f"Wilayah **{nama_w.strip()}** sudah ada.")
+                else:
+                    kustom["wilayah_tambahan"].append({"wilayah": nama_w.strip(), "lokasi": lok_w.strip()})
+                    _simpan_kustom(kustom)
+                    st.success(f"Wilayah **{nama_w.strip()}** disimpan ke `data/target_kustom.json`.")
+                    st.rerun()
+
+    with col_k:
+        st.markdown(f"**Kategori / kata kunci usaha** ({len(default_keywords)} bawaan + {len(kustom['kata_kunci_tambahan'])} tambahan)")
+        with st.form("form_tambah_kat", clear_on_submit=True):
+            kw_baru = st.text_input("Kata kunci usaha baru", placeholder="mis. Fotocopy print 24 jam, Angkringan")
+            simpan_k = st.form_submit_button("Tambah kategori", icon=":material/add:")
+            if simpan_k:
+                calon = [x.strip() for x in kw_baru.split(",") if x.strip()]
+                ada_low = {x.lower() for x in default_keywords + kustom["kata_kunci_tambahan"]}
+                masuk = [x for x in calon if x.lower() not in ada_low]
+                if not masuk:
+                    st.warning("Masukkan kata kunci baru yang belum terdaftar.")
+                else:
+                    kustom["kata_kunci_tambahan"].extend(masuk)
+                    _simpan_kustom(kustom)
+                    st.success(f"Menambahkan **{len(masuk)}** kata kunci baru.")
+                    st.rerun()
+
+        if kustom["kata_kunci_tambahan"]:
+            st.caption("Tambahan kustom: " + ", ".join(f"`{x}`" for x in kustom["kata_kunci_tambahan"]))
+            if st.button("Reset tambahan kustom", key="sp_reset_kustom"):
+                _simpan_kustom({"wilayah_tambahan": [], "kata_kunci_tambahan": []})
+                st.rerun()
+        elif default_keywords:
+            with st.expander(f"Lihat {len(default_keywords)} kata kunci bawaan"):
+                st.caption(", ".join(default_keywords))
+
+    st.divider()
+    st.markdown("**Periksa batas poligon GeoJSON & perintah scraping lokal**")
+    if geojson_path.is_file():
+        try:
+            g = json.loads(geojson_path.read_text(encoding="utf-8"))
+            baris_g = [
+                {
+                    "Wilayah": f.get("properties", {}).get("wilayah", "-"),
+                    "Tipe": f.get("geometry", {}).get("type", "-"),
+                    "Bounding box [lat_min, lat_max, lon_min, lon_max]": str(f.get("properties", {}).get("boundingbox", [])),
+                }
+                for f in g.get("features", [])
+            ]
+            st.dataframe(pd.DataFrame(baris_g), hide_index=True)
+        except Exception as exc:
+            st.warning(f"Gagal membaca GeoJSON: {exc}")
+    else:
+        st.caption("File `data/wilayah_sarijadi_sukarasa.geojson` tidak ditemukan (wajar di Streamlit Cloud).")
+
+    c_p1, c_p2, c_p3 = st.columns(3)
+    mode_scr = c_p1.selectbox("Mode output", ["active", "sample", "full"], key="sp_scr_mode")
+    max_rev = c_p2.number_input("Maks ulasan / tempat (0 = semua)", min_value=0, max_value=500, value=20, key="sp_scr_rev")
+    conc = c_p3.number_input("Tab paralel (concurrency)", min_value=1, max_value=4, value=2, key="sp_scr_conc")
+
+    cmd_disc = f"python -m src.discovery --concurrency {int(conc)}"
+    cmd_scr = f"python -m src.scraper --mode {mode_scr} --max-reviews {int(max_rev)} --concurrency {int(conc)}"
+    st.code(
+        f"# Tahap 1 — Discovery daftar UMKM (di dalam poligon GeoJSON)\n{cmd_disc}\n\n"
+        f"# Tahap 2 — Ambil detail lokasi, UTM 48S & ulasan\n{cmd_scr}\n\n"
+        f"# Tahap 3 — Perbarui peta zonasi & skor peluang S(a,k)\npython spasial.py",
+        language="powershell",
+    )
+    st.caption(
+        "Catatan: untuk memperluas area ke **Gegerkalong / Isola** (sekitar UPI, Unpas IV, Poltekpar NHI), "
+        "tambahkan dulu poligon kelurahan tersebut ke `data/wilayah_sarijadi_sukarasa.geojson` dan `TARGET_AREAS` di `src/umkm_config.py`. "
+        "Perintah di atas dijalankan manual di terminal lokal agar proses browser, jeda anti-bot, dan resume tetap terkendali."
+    )
