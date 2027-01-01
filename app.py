@@ -466,25 +466,71 @@ st.caption(
     "BERTopic mengelompokkan hal yang dibahas dalam ulasan."
 )
 
-tab_uji, tab_batch, tab_banding, tab_diag, tab_topik, tab_layanan = st.tabs(
-    [
-        ":material/chat: Uji ulasan",
-        ":material/upload_file: Batch",
-        ":material/analytics: Model",
-        ":material/biotech: Diagnostik",
-        ":material/topic: Topik",
-        ":material/storefront: Layanan",
-    ],
-    key="halaman_umkm",
-    on_change="rerun",
-)
+# Navigasi utama dikelompokkan berdasarkan fungsi & bagian
+bagian_utama = st.segmented_control(
+    "Bagian aplikasi",
+    options=["Prediksi", "Evaluasi IndoBERT", "Topik & Layanan"],
+    default="Prediksi",
+    format_func=lambda x: {
+        "Prediksi": ":material/play_circle: Prediksi",
+        "Evaluasi IndoBERT": ":material/analytics: Evaluasi IndoBERT",
+        "Topik & Layanan": ":material/hub: Topik & Layanan",
+    }[x],
+    label_visibility="collapsed",
+    key="nav_bagian_utama",
+) or "Prediksi"
+
+tab_uji = tab_batch = tab_banding = tab_diag = tab_topik = tab_layanan = False
+
+if bagian_utama == "Prediksi":
+    sub = st.segmented_control(
+        "Fitur prediksi",
+        options=["Uji ulasan", "Prediksi batch"],
+        default="Uji ulasan",
+        format_func=lambda x: {
+            "Uji ulasan": ":material/chat: Uji ulasan tunggal",
+            "Prediksi batch": ":material/upload_file: Prediksi batch (CSV / teks)",
+        }[x],
+        label_visibility="collapsed",
+        key="nav_sub_prediksi",
+    ) or "Uji ulasan"
+    tab_uji = sub == "Uji ulasan"
+    tab_batch = sub == "Prediksi batch"
+elif bagian_utama == "Evaluasi IndoBERT":
+    sub = st.segmented_control(
+        "Fitur evaluasi IndoBERT",
+        options=["Perbandingan model", "Diagnostik & kalibrasi"],
+        default="Perbandingan model",
+        format_func=lambda x: {
+            "Perbandingan model": ":material/leaderboard: Perbandingan & balancing",
+            "Diagnostik & kalibrasi": ":material/biotech: Diagnostik & kalibrasi",
+        }[x],
+        label_visibility="collapsed",
+        key="nav_sub_eval",
+    ) or "Perbandingan model"
+    tab_banding = sub == "Perbandingan model"
+    tab_diag = sub == "Diagnostik & kalibrasi"
+else:
+    sub = st.segmented_control(
+        "Fitur topik dan layanan",
+        options=["Topik BERTopic", "Layanan UMKM"],
+        default="Topik BERTopic",
+        format_func=lambda x: {
+            "Topik BERTopic": ":material/topic: Topik BERTopic",
+            "Layanan UMKM": ":material/storefront: Layanan UMKM (ISO)",
+        }[x],
+        label_visibility="collapsed",
+        key="nav_sub_topik",
+    ) or "Topik BERTopic"
+    tab_topik = sub == "Topik BERTopic"
+    tab_layanan = sub == "Layanan UMKM"
 
 
 # ---------------------------------------------------------------------------
 # TAB 1: Uji ulasan tunggal (+ What-If + Pengaruh Kata + Tokenisasi)
 # ---------------------------------------------------------------------------
-if tab_uji.open:
-    with tab_uji:
+if tab_uji:
+    with st.container():
         if not inferensi_tersedia:
             st.warning(
                 "Inferensi teks langsung memerlukan bobot lokal di `lokal/model/` atau `lokal/cv_lama/` "
@@ -830,8 +876,8 @@ if tab_uji.open:
 # ---------------------------------------------------------------------------
 # TAB 2: Prediksi batch
 # ---------------------------------------------------------------------------
-if tab_batch.open:
-    with tab_batch:
+if tab_batch:
+    with st.container():
         st.subheader("Prediksi banyak ulasan sekaligus")
         if not inferensi_tersedia:
             st.warning(
@@ -988,8 +1034,8 @@ if tab_batch.open:
 # ---------------------------------------------------------------------------
 # TAB 3: Perbandingan model (+ Bootstrap 95% CI Forest Plot)
 # ---------------------------------------------------------------------------
-if tab_banding.open:
-    with tab_banding:
+if tab_banding:
+    with st.container():
         best_macro = perbandingan_df.loc[perbandingan_df["f1_macro"].idxmax()]
         best_neu = perbandingan_df.loc[perbandingan_df["f1_neu"].idxmax()]
         p0_row = perbandingan_df[perbandingan_df["name"] == "P0_raw"].iloc[0]
@@ -1253,8 +1299,8 @@ if tab_banding.open:
 # ---------------------------------------------------------------------------
 # TAB 4: Diagnostik, Kalibrasi & Kurva Latih
 # ---------------------------------------------------------------------------
-if tab_diag.open:
-    with tab_diag:
+if tab_diag:
+    with st.container():
         # Ringkasan diagnostik kesalahan kelas Netral (P0)
         if audit_data:
             sn = audit_data.get("salah_netral", {})
@@ -1396,15 +1442,15 @@ if tab_diag.open:
             st.plotly_chart(fig_box, width="stretch")
 
 
-if tab_topik.open:
-    with tab_topik:
+if tab_topik:
+    with st.container():
         from topik_ui import tampilkan_topik
 
         tampilkan_topik()
 
 
-if tab_layanan.open:
-    with tab_layanan:
+if tab_layanan:
+    with st.container():
         from layanan_ui import tampilkan_layanan
 
         tampilkan_layanan()
