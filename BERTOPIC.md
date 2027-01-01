@@ -6,6 +6,8 @@
 
 ## Menggunakan aplikasi
 
+Tab **Layanan UMKM** menyajikan [analisis sepuluh aspek layanan](LAYANAN_UMKM.md). Pemetaan memanfaatkan hasil akhir BERTopic dan dilakukan setelah pelatihan. Kamus aspek tidak mengubah pemilihan jumlah kelompok, keanggotaan topik atau ambang penolakan. Sebanyak 114 dari 182 indikasi masalah waktu tunggu berada dalam topik *Waktu tunggu dan layanan*. Sisanya tersebar pada tema lain dan pada ulasan yang belum mendapat topik.
+
 Buka folder ini, pasang dependensi satu kali bila diperlukan dan jalankan aplikasi.
 
 ```powershell

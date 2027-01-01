@@ -2,6 +2,8 @@
 
 ## Aplikasi dan analisis topik
 
+Tab **Layanan UMKM** menghubungkan enam topik dengan sepuluh aspek layanan, rating pelanggan dan sentimen keseluruhan dari IndoBERT P0. Pilih aspek untuk melihat indikasi keluhan, apresiasi, tindakan yang diusulkan serta ukuran yang masih perlu dikumpulkan. Unduh [Excel berformula](outputs/layanan_iso/Layanan_UMKM.xlsx) atau baca [analisis layanan dan prosedur telaah](LAYANAN_UMKM.md). Ketujuh acuan layanan melengkapi lima acuan mutu data dan AI dalam [pemetaan ISO](ISO_BERTOPIC.md). Jalankan `python layanan_uji.py` untuk memeriksa keluaran. Paket agregat dapat digunakan tanpa melatih model.
+
 Jalankan `python -m streamlit run app.py` dari folder proyek. Tab **Topik BERTopic** memuat enam tema, penyaringan menurut rating, pengukuran generalisasi untuk lima fold dan pemeriksaan ulasan baru. [Panduan dan hasil BERTopic](BERTOPIC.md) menjelaskan sumber data lokal, kebutuhan encoder dan batas hasil. [Pemetaan ISO/IEC](ISO_BERTOPIC.md) mencatat pengendalian mutu dan risiko. Repositori hanya menyertakan hasil agregat untuk fitur ini.
 
 Buka [laporan hasil](HASIL.md), [grafik](hasil/ablasi.png) atau [tabel perbandingan](hasil/perbandingan.csv) untuk melihat hasil. Kode di folder ini berdiri terpisah dari `IndoBERT_CV`. Data uji akhir tidak digunakan. Seluruh hasil merujuk pada 11.251 ulasan pengembangan dari 475 tempat, dengan label proksi berdasarkan bintang.
@@ -12,6 +14,8 @@ Buka [laporan hasil](HASIL.md), [grafik](hasil/ablasi.png) atau [tabel perbandin
 |---|---|
 | `*.py`, `requirements.txt`, `.gitignore`, `*.md` | Kode Python, versi dependensi, aturan Git, prosedur dan dokumentasi. |
 | `excel.mjs` | Pembuat workbook lokal. Membutuhkan Node.js dan `@oai/artifact-tool` hanya jika workbook perlu dibuat ulang. |
+| `layanan_*.py`, `layanan.py`, `layanan_excel.mjs` | Kamus aspek, pemeriksaan data, analisis, telaah, tab aplikasi, pengujian dan pembuat Excel layanan. |
+| `hasil/layanan/`, `outputs/layanan_iso/` | Hasil agregat, Excel dan sidik berkas. Sampel untuk penelaah hanya ada di `lokal/layanan/` pada komputer yang menjalankan analisis. |
 | `hasil/` | Tabel agregat, grafik, log per epoch dan konfigurasi keputusan. Dapat disimpan bersama kode. |
 | `lokal/model/` | Checkpoint parameter terlatih tiap varian dan fold. Diperlukan untuk inferensi varian baru tanpa pelatihan ulang. |
 | `lokal/diagnostik/`, `lokal/mining/`, `lokal/kalibrasi/` | Cuplikan ulasan, pasangan audit dan skor per ID. Simpan privat. |

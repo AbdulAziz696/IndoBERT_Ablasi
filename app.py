@@ -463,14 +463,16 @@ st.caption(
     "BERTopic mengelompokkan hal yang dibahas dalam ulasan."
 )
 
-tab_uji, tab_batch, tab_banding, tab_diag, tab_topik = st.tabs(
+tab_uji, tab_batch, tab_banding, tab_diag, tab_topik, tab_layanan = st.tabs(
     [
         ":material/chat: Uji ulasan",
         ":material/upload_file: Prediksi batch",
         ":material/analytics: Perbandingan model",
         ":material/biotech: Diagnostik & kalibrasi",
         ":material/topic: Topik BERTopic",
+        ":material/storefront: Layanan UMKM",
     ],
+    key="halaman_umkm",
     on_change="rerun",
 )
 
@@ -1369,3 +1371,10 @@ if tab_topik.open:
         from topik_ui import tampilkan_topik
 
         tampilkan_topik()
+
+
+if tab_layanan.open:
+    with tab_layanan:
+        from layanan_ui import tampilkan_layanan
+
+        tampilkan_layanan()

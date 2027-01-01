@@ -1,0 +1,3 @@
+# Konsistensi SHA-256 ringkasan dan unduhan Excel pada Windows maupun Linux.
+hasil/layanan/ringkasan.json text eol=lf
+outputs/layanan_iso/Layanan_UMKM.xlsx binary

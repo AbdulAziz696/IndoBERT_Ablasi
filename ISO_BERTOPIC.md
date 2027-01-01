@@ -1,10 +1,24 @@
-# Mutu dan risiko BERTopic untuk ulasan UMKM
+# Mutu data, model dan layanan pada ulasan UMKM
+
+**Cakupan.** Dua belas acuan digunakan sesuai bukti yang tersedia. Lima acuan mutu dan risiko mengarahkan evaluasi teknis. Tujuh acuan layanan berikut mengarahkan analisis deskriptif setelah pemodelan. [Hasil dan metode layanan](LAYANAN_UMKM.md) memuat indikator, batas dan cara mereproduksi analisis.
 
 **Tujuan penggunaan.** BERTopic membantu peneliti menemukan tema yang berulang dalam ulasan dan memeriksa apakah tema itu juga muncul di tempat lain. Topik menunjukkan apa yang dibicarakan. Sentimen menunjukkan sikap yang disampaikan. Keluhan tentang harga dan pujian terhadap harga dapat masuk ke topik yang sama.
 
 Dokumen ini memetakan rancangan proyek ke ruang lingkup yang dipublikasikan ISO. Tautan pada tabel mengarah ke halaman resmi setiap edisi. Pemetaan terbatas pada ringkasan publik. Penilaian kesesuaian terhadap seluruh persyaratan standar dan sertifikasi berada di luar cakupan eksperimen ini. Tim proyek menentukan sendiri metrik, ambang, serta tindakan korektif sesuai tujuan analisis.
 
-## Pemetaan standar ke pekerjaan penelitian
+## Tujuh acuan layanan dan bukti penerapan
+
+| Acuan resmi dan tujuan | Penerapan serta bukti yang dihasilkan | Batas dan verifikasi lanjutan |
+|---|---|---|
+| [ISO 20488:2018](https://www.iso.org/standard/68193.html) membahas pengumpulan, moderasi dan publikasi ulasan oleh penyelenggara. | [Pemeriksaan sumber](layanan.py) membatasi ID, menelusuri penyaringan teks, memeriksa kesesuaian sidik berkas dan menghitung duplikat. Hanya ringkasan kelompok yang dipublikasikan. | Proyek menganalisis data sekunder. Tidak tersedia bukti mengenai transaksi, keaslian ulasan, atau praktik moderasi penyelenggara. |
+| [ISO/IEC Guide 76:2020](https://www.iso.org/standard/73717.html) memandu perumusan standar layanan berdasarkan kebutuhan konsumen. | [Kamus penelitian](layanan_aspek.py) membedakan sepuluh aspek. [Tabulasi silang](hasil/layanan/silang.csv) memperlihatkan penyebutannya di setiap topik, termasuk ulasan yang belum mendapat topik. | Sepuluh aspek merupakan pilihan penelitian. Uji keterpahaman, keterwakilan kebutuhan dan kelengkapan istilah dengan pelanggan setiap sektor. |
+| [ISO 10004:2018](https://www.iso.org/standard/71582.html) memandu pemantauan dan pengukuran kepuasan pelanggan. | [Tabel aspek](hasil/layanan/aspek.csv) dan [tabel topik](hasil/layanan/topik.csv) memisahkan tiga kelompok bintang dari tiga kelas prediksi sentimen. | Ulasan bersifat sukarela. Tinjau ketidaksesuaian kedua sumber dan lengkapi dengan survei pelanggan sebelum menarik simpulan tentang kepuasan populasi. |
+| [ISO 10002:2018](https://www.iso.org/standard/71580.html) memandu penanganan keluhan. Lampiran B ditujukan bagi usaha kecil. | Aturan menandai ungkapan masalah per aspek, memisahkan indikasi yang juga didukung rating rendah dan prediksi negatif, serta menyiapkan sampel telaah privat. | Konfirmasi isi bersama penelaah sebelum mencatat kasus resmi. Perlu catatan tanggapan, tindak lanjut dan konfirmasi penyelesaian dari usaha. |
+| [ISO 23592:2021](https://www.iso.org/standard/76358.html) membahas prinsip dan model keunggulan pelayanan. | Kolom `apresiasi` pada tabel aspek mengidentifikasi praktik yang layak ditelusuri. Ungkapan positif dan negatif dapat muncul dalam ulasan yang sama. | Verifikasi konteks dan konsistensi praktik dengan observasi serta wawancara. Pujian tunggal belum menunjukkan keunggulan yang berkelanjutan. |
+| [ISO/TS 23686:2022](https://www.iso.org/standard/76657.html) membahas metode dan metrik kinerja keunggulan layanan. | [Buku kerja](outputs/layanan_iso/Layanan_UMKM.xlsx) menghitung proporsi menggunakan jumlah ulasan yang menyebut aspek sebagai penyebut. [Tabel fold](hasil/layanan/fold.csv) mengukur jangkauan aturan menurut kelompok tempat. | Rumus dan prioritas bersifat lokal. Tidak tersedia ambang kelulusan ISO untuk angka penelitian ini. Bandingkan periode dengan komposisi usaha sebanding. |
+| [ISO/TS 24082:2021](https://www.iso.org/standard/77762.html) membahas perancangan layanan unggul. | Setiap aspek memiliki usulan tindakan dan indikator lapangan, ditampilkan pada lembar Tindakan dan tab Layanan UMKM. | Uji satu perubahan dalam lingkup terbatas. Catat nilai awal, nilai sesudah perubahan, konteks serta umpan balik pelanggan sebelum memperluas penerapan. |
+
+## Lima acuan mutu data, model dan risiko
 
 | Acuan dan ruang lingkup | Penerapan pada ulasan UMKM | Bukti yang perlu diperiksa |
 |---|---|---|

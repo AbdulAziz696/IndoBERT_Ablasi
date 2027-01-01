@@ -12,6 +12,8 @@
 *.bin
 *.log
 *.xlsx
+# Buku kerja agregat untuk unduhan Streamlit, tanpa teks atau ID pelanggan.
+!/outputs/layanan_iso/Layanan_UMKM.xlsx
 *.xlsm
 *.zip
 *.tmp

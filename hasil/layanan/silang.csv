@@ -1,0 +1,71 @@
+kode,topik,n,sinyal
+produk,Menu dan cita rasa,2251,58
+produk,Pujian singkat,644,14
+produk,Kenyamanan tempat,941,4
+produk,Layanan kesehatan,76,0
+produk,Waktu tunggu dan layanan,321,22
+produk,Keramahan staf,185,0
+produk,Perlu tinjauan,132,7
+waktu,Menu dan cita rasa,135,23
+waktu,Pujian singkat,59,19
+waktu,Kenyamanan tempat,87,5
+waktu,Layanan kesehatan,115,4
+waktu,Waktu tunggu dan layanan,265,114
+waktu,Keramahan staf,138,8
+waktu,Perlu tinjauan,29,9
+staf,Menu dan cita rasa,273,15
+staf,Pujian singkat,173,16
+staf,Kenyamanan tempat,437,3
+staf,Layanan kesehatan,1078,6
+staf,Waktu tunggu dan layanan,282,89
+staf,Keramahan staf,621,2
+staf,Perlu tinjauan,79,14
+nyaman,Menu dan cita rasa,415,27
+nyaman,Pujian singkat,138,9
+nyaman,Kenyamanan tempat,980,27
+nyaman,Layanan kesehatan,556,3
+nyaman,Waktu tunggu dan layanan,85,35
+nyaman,Keramahan staf,247,1
+nyaman,Perlu tinjauan,49,1
+bersih,Menu dan cita rasa,147,21
+bersih,Pujian singkat,62,4
+bersih,Kenyamanan tempat,496,5
+bersih,Layanan kesehatan,285,0
+bersih,Waktu tunggu dan layanan,72,30
+bersih,Keramahan staf,123,0
+bersih,Perlu tinjauan,32,1
+harga,Menu dan cita rasa,520,26
+harga,Pujian singkat,118,3
+harga,Kenyamanan tempat,573,5
+harga,Layanan kesehatan,147,2
+harga,Waktu tunggu dan layanan,261,41
+harga,Keramahan staf,105,0
+harga,Perlu tinjauan,76,4
+andal,Menu dan cita rasa,18,2
+andal,Pujian singkat,12,0
+andal,Kenyamanan tempat,17,0
+andal,Layanan kesehatan,54,1
+andal,Waktu tunggu dan layanan,38,12
+andal,Keramahan staf,10,0
+andal,Perlu tinjauan,22,2
+akses,Menu dan cita rasa,80,12
+akses,Pujian singkat,17,2
+akses,Kenyamanan tempat,200,6
+akses,Layanan kesehatan,37,0
+akses,Waktu tunggu dan layanan,113,19
+akses,Keramahan staf,12,0
+akses,Perlu tinjauan,23,3
+keluhan,Menu dan cita rasa,4,0
+keluhan,Pujian singkat,0,0
+keluhan,Kenyamanan tempat,0,0
+keluhan,Layanan kesehatan,25,0
+keluhan,Waktu tunggu dan layanan,20,7
+keluhan,Keramahan staf,1,0
+keluhan,Perlu tinjauan,7,1
+umum,Menu dan cita rasa,423,22
+umum,Pujian singkat,390,19
+umum,Kenyamanan tempat,351,3
+umum,Layanan kesehatan,524,4
+umum,Waktu tunggu dan layanan,194,90
+umum,Keramahan staf,450,2
+umum,Perlu tinjauan,180,12
