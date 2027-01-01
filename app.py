@@ -25,8 +25,15 @@ from kalibrasi import P0, P1, P2, P3, Aturan
 from mesin import Konfigurasi, model_dasar, muat_trainable
 from objektif import VARIAN, Varian, kepala, logits_kelas
 
-# Gabungkan varian v2 dengan alias kompatibilitas v1 (mis. R3_freeze8 di HF Hub)
-SEMUA_VARIAN: dict[str, Varian] = {**VARIAN, "R3_freeze8": Varian(freeze=8)}
+# Gabungkan varian v2, balancing, dan alias kompatibilitas v1 (mis. R3_freeze8 di HF Hub)
+SEMUA_VARIAN: dict[str, Varian] = {
+    **VARIAN,
+    "R3_freeze8": Varian(freeze=8),
+    "B1_oversample_ce": Varian(loss="ce", weight=False, freeze=8, dropout=0.25, classifier_dropout=0.35, smoothing=0.02, lr=2.5e-5, weight_decay=0.02, weight_exponent=0.0, llrd=0.90, epochs=3, patience=1, seed=42),
+    "B2_oversample_ord": Varian(loss="ordinal", weight=False, freeze=8, dropout=0.25, classifier_dropout=0.35, smoothing=0.0, lr=2.5e-5, weight_decay=0.02, weight_exponent=0.0, llrd=0.90, epochs=3, patience=1, seed=42),
+    "B4_soft_over_reg": Varian(loss="ce", weight=False, freeze=8, dropout=0.30, classifier_dropout=0.40, smoothing=0.03, lr=2.5e-5, weight_decay=0.02, weight_exponent=0.0, llrd=0.85, epochs=4, patience=2, seed=42),
+    "B5_soft_over_ord": Varian(loss="ordinal", weight=False, freeze=8, dropout=0.30, classifier_dropout=0.40, smoothing=0.0, lr=2.5e-5, weight_decay=0.02, weight_exponent=0.0, llrd=0.85, epochs=4, patience=2, seed=77),
+}
 from prediksi import putuskan
 
 st.set_page_config(
@@ -63,6 +70,11 @@ INFO_VARIAN: dict[str, dict[str, str]] = {
     "E8_f8_ord_w06": {"label": "E8 · Ordinal exp 0,60", "grup": "v2 · Ordinal"},
     "E9_f8_supcon_reg": {"label": "E9 · SupCon + reg", "grup": "v2 · SupCon & Multi-seed"},
     "E10_f8_ce_s77": {"label": "E10 · CE seed 77", "grup": "v2 · SupCon & Multi-seed"},
+    # Varian balancing minoritas (oversampling di train)
+    "B1_oversample_ce": {"label": "B1 · Oversample CE (Netral 0,2946)", "grup": "v3 · Balancing"},
+    "B2_oversample_ord": {"label": "B2 · Oversample Ordinal", "grup": "v3 · Balancing"},
+    "B4_soft_over_reg": {"label": "B4 · Soft Oversample CE (F1 0,6965)", "grup": "v3 · Balancing"},
+    "B5_soft_over_ord": {"label": "B5 · Soft Oversample Ordinal", "grup": "v3 · Balancing"},
 }
 
 WARNA_KELAS = {
