@@ -1,0 +1,53 @@
+{
+  "n_umkm": 2121,
+  "per_kelurahan": {
+    "Sarijadi": 1452,
+    "Sukarasa": 669
+  },
+  "n_kategori": 18,
+  "radius_m": 250.0,
+  "ambang_gabungan": {
+    "p25": 100.0,
+    "p75": 307.0
+  },
+  "ambang_terpisah": {
+    "Sarijadi": {
+      "p25": 189.0,
+      "p75": 330.0,
+      "n": 1452
+    },
+    "Sukarasa": {
+      "p25": 72.0,
+      "p75": 113.0,
+      "n": 669
+    }
+  },
+  "beda_zona_gab_vs_terpisah": 804,
+  "distribusi_zona_gabungan": {
+    "Kuning": 1056,
+    "Merah": 536,
+    "Hijau": 529
+  },
+  "distribusi_zona_terpisah": {
+    "Kuning": 1060,
+    "Merah": 541,
+    "Hijau": 520
+  },
+  "kmeans": {
+    "k": 3,
+    "silhouette": 0.421,
+    "dbi": 0.8772
+  },
+  "dbscan": {
+    "eps_m": 300.0,
+    "min_samples": 5,
+    "k_klaster": 1,
+    "n_noise": 0,
+    "silhouette": null,
+    "dbi": null
+  },
+  "bobot_default": {
+    "w1": 0.6,
+    "w2": 0.4
+  }
+}

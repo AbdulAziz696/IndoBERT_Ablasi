@@ -469,18 +469,19 @@ st.caption(
 # Navigasi utama dikelompokkan berdasarkan fungsi & bagian
 bagian_utama = st.segmented_control(
     "Bagian aplikasi",
-    options=["Prediksi", "Evaluasi IndoBERT", "Topik & Layanan"],
+    options=["Prediksi", "Evaluasi IndoBERT", "Topik & Layanan", "Spasial & Peluang"],
     default="Prediksi",
     format_func=lambda x: {
         "Prediksi": ":material/play_circle: Prediksi",
         "Evaluasi IndoBERT": ":material/analytics: Evaluasi IndoBERT",
         "Topik & Layanan": ":material/hub: Topik & Layanan",
+        "Spasial & Peluang": ":material/map: Spasial & Peluang",
     }[x],
     label_visibility="collapsed",
     key="nav_bagian_utama",
 ) or "Prediksi"
 
-tab_uji = tab_batch = tab_banding = tab_diag = tab_topik = tab_layanan = False
+tab_uji = tab_batch = tab_banding = tab_diag = tab_topik = tab_layanan = tab_spasial = False
 
 if bagian_utama == "Prediksi":
     sub = st.segmented_control(
@@ -510,7 +511,7 @@ elif bagian_utama == "Evaluasi IndoBERT":
     ) or "Perbandingan model"
     tab_banding = sub == "Perbandingan model"
     tab_diag = sub == "Diagnostik & kalibrasi"
-else:
+elif bagian_utama == "Topik & Layanan":
     sub = st.segmented_control(
         "Fitur topik dan layanan",
         options=["Topik BERTopic", "Layanan UMKM"],
@@ -524,6 +525,8 @@ else:
     ) or "Topik BERTopic"
     tab_topik = sub == "Topik BERTopic"
     tab_layanan = sub == "Layanan UMKM"
+else:
+    tab_spasial = True
 
 
 # ---------------------------------------------------------------------------
@@ -1486,3 +1489,10 @@ if tab_layanan:
         from layanan_ui import tampilkan_layanan
 
         tampilkan_layanan()
+
+
+if tab_spasial:
+    with st.container():
+        from spasial_ui import tampilkan_spasial
+
+        tampilkan_spasial()

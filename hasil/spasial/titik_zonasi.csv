@@ -1,0 +1,2122 @@
+﻿id_anon,kelurahan,kategori,utm_x,utm_y,rating_rata,jumlah_ulasan,klaster_kmeans,klaster_dbscan,tetangga_250m,zona_gabungan,zona_terpisah
+U0001,Sarijadi,Jasa & Usaha Lainnya,784560.66,9238855.7,5.0,36,0,0,227,Kuning,Kuning
+U0002,Sarijadi,Fashion & Penjahit,784313.3,9238369.8,4.4,26,0,0,88,Hijau,Hijau
+U0003,Sarijadi,Jasa & Usaha Lainnya,784860.18,9238964.86,5.0,37,0,0,368,Merah,Merah
+U0004,Sarijadi,Jasa & Usaha Lainnya,785102.69,9239618.2,4.8,34,1,0,192,Kuning,Kuning
+U0005,Sarijadi,Jasa & Usaha Lainnya,784964.55,9239185.06,4.5,110,1,0,397,Merah,Merah
+U0006,Sarijadi,Fashion & Penjahit,784920.21,9239824.02,4.8,26,1,0,65,Hijau,Hijau
+U0007,Sarijadi,Jasa & Usaha Lainnya,784545.77,9239211.88,4.1,22,1,0,115,Kuning,Hijau
+U0008,Sarijadi,Fashion & Penjahit,785011.81,9239787.01,5.0,21,1,0,94,Hijau,Hijau
+U0009,Sarijadi,Jasa & Usaha Lainnya,784950.23,9238703.66,4.9,18,0,0,260,Kuning,Kuning
+U0010,Sarijadi,Fashion & Penjahit,784882.32,9240160.73,4.6,170,1,0,26,Hijau,Hijau
+U0011,Sarijadi,Jasa & Usaha Lainnya,784790.77,9238809.09,5.0,16,0,0,331,Merah,Merah
+U0012,Sarijadi,Jasa & Usaha Lainnya,784716.57,9239138.48,4.1,17,1,0,293,Kuning,Kuning
+U0013,Sarijadi,Service & IT,784508.55,9238748.86,4.0,14,0,0,251,Kuning,Kuning
+U0014,Sarijadi,Jasa & Usaha Lainnya,785006.51,9238619.92,4.1,13,0,0,138,Kuning,Hijau
+U0015,Sarijadi,Fashion & Penjahit,785325.13,9240033.97,5.0,9,1,0,84,Hijau,Hijau
+U0016,Sarijadi,Jasa & Usaha Lainnya,785081.27,9239132.53,4.7,11,1,0,373,Merah,Merah
+U0017,Sarijadi,Jasa & Usaha Lainnya,785051.64,9238867.11,4.8,9,0,0,250,Kuning,Kuning
+U0018,Sarijadi,Jasa & Usaha Lainnya,784382.94,9238610.11,4.4,9,0,0,221,Kuning,Kuning
+U0019,Sarijadi,Jasa & Usaha Lainnya,784552.55,9238458.15,4.9,8,0,0,241,Kuning,Kuning
+U0020,Sarijadi,Fashion & Penjahit,785047.5,9239679.03,5.0,7,1,0,154,Kuning,Hijau
+U0021,Sarijadi,Fashion & Penjahit,784557.47,9238817.43,4.9,7,0,0,230,Kuning,Kuning
+U0022,Sarijadi,Fashion & Penjahit,784858.47,9238546.57,2.8,5,0,0,204,Kuning,Kuning
+U0023,Sarijadi,Jasa & Usaha Lainnya,785133.56,9239394.73,4.2,5,1,0,239,Kuning,Kuning
+U0024,Sarijadi,Fashion & Penjahit,785027.17,9238841.68,4.7,3,0,0,244,Kuning,Kuning
+U0025,Sarijadi,Jasa & Usaha Lainnya,784576.15,9238447.4,5.0,3,0,0,242,Kuning,Kuning
+U0026,Sarijadi,Jasa & Usaha Lainnya,784396.48,9238618.34,3.7,3,0,0,238,Kuning,Kuning
+U0027,Sarijadi,Fashion & Penjahit,784872.45,9239579.39,5.0,2,1,0,113,Kuning,Hijau
+U0028,Sarijadi,Jasa & Usaha Lainnya,784874.91,9240160.22,5.0,2,1,0,26,Hijau,Hijau
+U0029,Sarijadi,Fashion & Penjahit,784889.95,9240159.48,5.0,2,1,0,30,Hijau,Hijau
+U0030,Sarijadi,Fashion & Penjahit,784938.59,9238945.51,5.0,2,0,0,364,Merah,Merah
+U0031,Sarijadi,Fashion & Penjahit,784554.81,9238529.84,5.0,2,0,0,299,Kuning,Kuning
+U0032,Sarijadi,Fashion & Penjahit,784880.56,9239483.96,5.0,1,1,0,147,Kuning,Hijau
+U0033,Sarijadi,Fashion & Penjahit,785077.51,9239501.26,5.0,2,1,0,233,Kuning,Kuning
+U0034,Sarijadi,Jasa & Usaha Lainnya,784864.33,9239243.69,5.0,1,1,0,358,Merah,Merah
+U0035,Sarijadi,Jasa & Usaha Lainnya,784677.21,9238935.63,5.0,1,0,0,258,Kuning,Kuning
+U0036,Sarijadi,Fashion & Penjahit,784674.9,9238958.99,5.0,1,0,0,251,Kuning,Kuning
+U0037,Sarijadi,Fashion & Penjahit,784761.57,9238911.39,5.0,1,0,0,303,Kuning,Kuning
+U0038,Sarijadi,Fashion & Penjahit,784448.89,9238718.97,5.0,1,0,0,220,Kuning,Kuning
+U0039,Sarijadi,Fashion & Penjahit,784868.23,9240151.96,5.0,1,1,0,27,Hijau,Hijau
+U0040,Sarijadi,Fashion & Penjahit,784644.63,9238819.84,5.0,1,0,0,278,Kuning,Kuning
+U0041,Sarijadi,Jasa & Usaha Lainnya,785047.26,9239655.24,,0,1,0,157,Kuning,Hijau
+U0042,Sarijadi,Fashion & Penjahit,784884.01,9238729.47,,0,0,0,310,Merah,Kuning
+U0043,Sarijadi,Fashion & Penjahit,784279.48,9238618.75,5.0,1,0,0,144,Kuning,Hijau
+U0044,Sarijadi,Jasa & Usaha Lainnya,785083.79,9239189.84,,0,1,0,371,Merah,Merah
+U0045,Sarijadi,Fashion & Penjahit,784456.04,9238608.61,,0,0,0,266,Kuning,Kuning
+U0046,Sarijadi,Fashion & Penjahit,784747.62,9239031.08,,0,0,0,323,Merah,Kuning
+U0047,Sarijadi,Fashion & Penjahit,785065.62,9239142.57,,0,1,0,374,Merah,Merah
+U0048,Sarijadi,Jasa & Usaha Lainnya,784921.82,9239260.87,,0,1,0,369,Merah,Merah
+U0049,Sarijadi,Fashion & Penjahit,784847.62,9238686.84,,0,0,0,301,Kuning,Kuning
+U0050,Sarijadi,Jasa & Usaha Lainnya,784441.34,9238426.1,,0,0,0,202,Kuning,Kuning
+U0051,Sarijadi,Jasa & Usaha Lainnya,784427.34,9238659.78,,0,0,0,228,Kuning,Kuning
+U0052,Sarijadi,Jasa & Usaha Lainnya,784994.32,9239169.29,,0,1,0,407,Merah,Merah
+U0053,Sarijadi,Jasa & Usaha Lainnya,785130.27,9239092.43,,0,1,0,330,Merah,Merah
+U0054,Sarijadi,Jasa & Usaha Lainnya,784580.77,9239365.73,,0,1,0,114,Kuning,Hijau
+U0055,Sarijadi,Fashion & Penjahit,784509.15,9238799.43,,0,0,0,189,Kuning,Kuning
+U0056,Sarijadi,Fashion & Penjahit,785167.62,9239517.04,,0,1,0,213,Kuning,Kuning
+U0057,Sarijadi,Jasa & Usaha Lainnya,784625.98,9238520.27,,0,0,0,290,Kuning,Kuning
+U0058,Sarijadi,Jasa & Usaha Lainnya,784385.46,9238503.09,4.8,107,0,0,214,Kuning,Kuning
+U0059,Sarijadi,Jasa & Usaha Lainnya,784686.77,9238820.61,4.6,27,0,0,293,Kuning,Kuning
+U0060,Sarijadi,Jasa & Usaha Lainnya,784998.7,9238586.21,4.9,63,0,0,130,Kuning,Hijau
+U0061,Sarijadi,Service & IT,784901.26,9238830.4,4.6,22,0,0,313,Merah,Kuning
+U0062,Sarijadi,Jasa & Usaha Lainnya,784685.17,9239305.08,4.8,129,1,0,195,Kuning,Kuning
+U0063,Sarijadi,Jasa & Usaha Lainnya,784524.61,9238568.07,4.1,22,0,0,308,Merah,Kuning
+U0064,Sarijadi,Jasa & Usaha Lainnya,784545.22,9239212.66,4.6,14,1,0,115,Kuning,Hijau
+U0065,Sarijadi,Kos & Penginapan,785022.71,9239101.31,4.9,14,1,0,391,Merah,Merah
+U0066,Sarijadi,Service & IT,784896.44,9239045.55,5.0,10,1,0,403,Merah,Merah
+U0067,Sarijadi,Jasa & Usaha Lainnya,785076.31,9238664.58,5.0,10,0,0,124,Kuning,Hijau
+U0068,Sarijadi,Kos & Penginapan,785051.86,9239297.46,4.3,8,1,0,363,Merah,Merah
+U0069,Sarijadi,Jasa & Usaha Lainnya,785037.31,9239368.25,4.3,6,1,0,339,Merah,Merah
+U0070,Sarijadi,Kos & Penginapan,785009.07,9239340.07,4.3,6,1,0,362,Merah,Merah
+U0071,Sarijadi,Jasa & Usaha Lainnya,784789.25,9238547.06,5.0,7,0,0,239,Kuning,Kuning
+U0072,Sarijadi,Jasa & Usaha Lainnya,784569.89,9238556.87,5.0,400,0,0,319,Merah,Kuning
+U0073,Sarijadi,Service & IT,785186.07,9239390.68,4.8,4,1,0,218,Kuning,Kuning
+U0074,Sarijadi,Kos & Penginapan,784911.07,9239235.14,5.0,6,1,0,379,Merah,Merah
+U0075,Sarijadi,Kos & Penginapan,784625.61,9239169.07,5.0,4,1,0,180,Kuning,Hijau
+U0076,Sarijadi,Kos & Penginapan,784845.07,9239464.67,4.7,3,1,0,179,Kuning,Hijau
+U0077,Sarijadi,Service & IT,784445.43,9238795.57,4.3,4,0,0,143,Kuning,Hijau
+U0078,Sarijadi,Kos & Penginapan,784987.41,9239405.59,5.0,3,1,0,293,Kuning,Kuning
+U0079,Sarijadi,Jasa & Usaha Lainnya,785114.42,9239044.71,4.7,3,1,0,321,Merah,Kuning
+U0080,Sarijadi,Kos & Penginapan,784907.37,9239532.94,4.6,10,1,0,134,Kuning,Hijau
+U0081,Sarijadi,Kos & Penginapan,784910.47,9239000.44,5.0,3,0,0,392,Merah,Merah
+U0082,Sarijadi,Service & IT,784615.81,9238624.13,5.0,3,0,0,369,Merah,Merah
+U0083,Sarijadi,Kos & Penginapan,784927.07,9239166.56,5.0,2,1,0,396,Merah,Merah
+U0084,Sarijadi,Kos & Penginapan,784791.7,9239289.9,4.5,2,1,0,266,Kuning,Kuning
+U0085,Sarijadi,Jasa & Usaha Lainnya,785187.94,9239451.54,4.0,2,1,0,219,Kuning,Kuning
+U0086,Sarijadi,Kos & Penginapan,785191.56,9239015.08,5.0,2,1,0,212,Kuning,Kuning
+U0087,Sarijadi,Jasa & Usaha Lainnya,784576.42,9238866.9,5.0,1,0,0,232,Kuning,Kuning
+U0088,Sarijadi,Jasa & Usaha Lainnya,785165.32,9239521.48,5.0,1,1,0,216,Kuning,Kuning
+U0089,Sarijadi,Jasa & Usaha Lainnya,785021.05,9239182.32,5.0,1,1,0,398,Merah,Merah
+U0090,Sarijadi,Kos & Penginapan,784960.67,9239533.21,5.0,1,1,0,175,Kuning,Hijau
+U0091,Sarijadi,Jasa & Usaha Lainnya,785075.61,9239681.76,4.2,9608,1,0,151,Kuning,Hijau
+U0092,Sarijadi,Fashion & Penjahit,784589.98,9238468.57,5.0,3,0,0,261,Kuning,Kuning
+U0093,Sarijadi,Fashion & Penjahit,785183.26,9239075.32,5.0,2,1,0,251,Kuning,Kuning
+U0094,Sarijadi,Fashion & Penjahit,785053.7,9239536.14,5.0,1,1,0,217,Kuning,Kuning
+U0095,Sarijadi,Fashion & Penjahit,784589.98,9238468.57,5.0,1,0,0,261,Kuning,Kuning
+U0096,Sarijadi,Fashion & Penjahit,784701.99,9238833.69,,0,0,0,288,Kuning,Kuning
+U0097,Sarijadi,Fashion & Penjahit,784350.38,9238641.05,,0,0,0,186,Kuning,Hijau
+U0098,Sarijadi,Fashion & Penjahit,785128.29,9239566.72,,0,1,0,210,Kuning,Kuning
+U0099,Sarijadi,"Foto, Acara & Wisata",784435.92,9238589.91,5.0,4,0,0,258,Kuning,Kuning
+U0100,Sarijadi,Service & IT,784729.5,9238726.76,5.0,12,0,0,350,Merah,Merah
+U0101,Sarijadi,Jasa & Usaha Lainnya,785143.13,9239528.57,5.0,1,1,0,219,Kuning,Kuning
+U0102,Sarijadi,Service & IT,785074.9,9239120.17,,0,1,0,370,Merah,Merah
+U0103,Sarijadi,Jasa & Usaha Lainnya,785144.48,9239410.83,,0,1,0,236,Kuning,Kuning
+U0104,Sarijadi,Jasa & Usaha Lainnya,784906.04,9238999.24,,0,0,0,390,Merah,Merah
+U0105,Sarijadi,Service & IT,784947.35,9238723.92,,0,0,0,268,Kuning,Kuning
+U0106,Sarijadi,Kos & Penginapan,785034.59,9239212.01,,0,1,0,398,Merah,Merah
+U0107,Sarijadi,Service & IT,784685.89,9238800.91,,0,0,0,312,Merah,Kuning
+U0108,Sarijadi,Jasa & Usaha Lainnya,784646.18,9238861.66,,0,0,0,258,Kuning,Kuning
+U0109,Sarijadi,Service & IT,785136.4,9239552.85,,0,1,0,214,Kuning,Kuning
+U0110,Sarijadi,Kos & Penginapan,785151.19,9239137.35,,0,1,0,301,Kuning,Kuning
+U0111,Sarijadi,Service & IT,785134.53,9239349.91,,0,1,0,303,Kuning,Kuning
+U0112,Sarijadi,Jasa & Usaha Lainnya,784778.5,9239035.56,,0,0,0,354,Merah,Merah
+U0113,Sarijadi,Jasa & Usaha Lainnya,785211.27,9239634.0,,0,1,0,174,Kuning,Hijau
+U0114,Sarijadi,Service & IT,785142.84,9239331.27,,0,1,0,308,Merah,Kuning
+U0115,Sarijadi,Jasa & Usaha Lainnya,785025.65,9238785.91,,0,0,0,222,Kuning,Kuning
+U0116,Sarijadi,Jasa & Usaha Lainnya,784929.15,9239080.23,5.0,4,1,0,406,Merah,Merah
+U0117,Sarijadi,Jasa & Usaha Lainnya,784362.93,9239022.2,4.7,14,0,0,19,Hijau,Hijau
+U0118,Sarijadi,Jasa & Usaha Lainnya,785007.46,9239022.16,4.2,159,1,0,394,Merah,Merah
+U0119,Sarijadi,Service & IT,785184.61,9239345.43,4.9,10,1,0,240,Kuning,Kuning
+U0120,Sarijadi,Jasa & Usaha Lainnya,784903.29,9238653.45,5.0,14,0,0,249,Kuning,Kuning
+U0121,Sarijadi,Jasa & Usaha Lainnya,784927.61,9239821.32,4.7,6,1,0,66,Hijau,Hijau
+U0122,Sarijadi,Jasa & Usaha Lainnya,785335.03,9240024.07,3.7,9,1,0,83,Hijau,Hijau
+U0123,Sarijadi,Jasa & Usaha Lainnya,784932.15,9239433.33,4.6,5,1,0,248,Kuning,Kuning
+U0124,Sarijadi,Jasa & Usaha Lainnya,785189.09,9239499.33,5.0,5,1,0,218,Kuning,Kuning
+U0125,Sarijadi,Service & IT,784925.75,9238982.98,5.0,2,0,0,377,Merah,Merah
+U0126,Sarijadi,Jasa & Usaha Lainnya,785219.39,9239315.14,4.8,4,1,0,253,Kuning,Kuning
+U0127,Sarijadi,Jasa & Usaha Lainnya,784628.62,9238620.85,4.5,2,0,0,367,Merah,Merah
+U0128,Sarijadi,Jasa & Usaha Lainnya,784994.31,9239720.82,5.0,1,1,0,120,Kuning,Hijau
+U0129,Sarijadi,Jasa & Usaha Lainnya,784698.41,9238745.18,4.0,1,0,0,333,Merah,Merah
+U0130,Sarijadi,Service & IT,784810.7,9239407.98,,0,1,0,198,Kuning,Kuning
+U0131,Sarijadi,Jasa & Usaha Lainnya,784655.84,9238808.27,5.0,1,0,0,304,Kuning,Kuning
+U0132,Sarijadi,Jasa & Usaha Lainnya,784790.55,9238911.12,,0,0,0,314,Merah,Kuning
+U0133,Sarijadi,Service & IT,784531.71,9238593.48,5.0,1,0,0,317,Merah,Kuning
+U0134,Sarijadi,Service & IT,784697.25,9238836.48,,0,0,0,280,Kuning,Kuning
+U0135,Sarijadi,Jasa & Usaha Lainnya,785067.96,9239617.73,4.7,78,1,0,189,Kuning,Kuning
+U0136,Sarijadi,Service & IT,784511.5,9238599.35,4.3,81,0,0,313,Merah,Kuning
+U0137,Sarijadi,Service & IT,784227.71,9238451.6,4.6,43,0,0,79,Hijau,Hijau
+U0138,Sarijadi,Service & IT,785213.87,9238702.46,3.2,323,0,0,94,Hijau,Hijau
+U0139,Sarijadi,Service & IT,784936.66,9239201.81,1.8,25,1,0,382,Merah,Merah
+U0140,Sarijadi,Service & IT,784854.9,9238867.95,4.4,18,0,0,321,Merah,Kuning
+U0141,Sarijadi,Service & IT,784511.53,9238624.58,4.1,15,0,0,320,Merah,Kuning
+U0142,Sarijadi,Service & IT,784694.32,9238641.3,4.6,8,0,0,355,Merah,Merah
+U0143,Sarijadi,Service & IT,784848.16,9238644.34,4.3,3,0,0,283,Kuning,Kuning
+U0144,Sarijadi,Jasa & Usaha Lainnya,785081.72,9239338.79,5.0,2,1,0,350,Merah,Merah
+U0145,Sarijadi,Service & IT,784683.57,9238844.08,4.5,2,0,0,270,Kuning,Kuning
+U0146,Sarijadi,Service & IT,785029.78,9239140.22,5.0,2,1,0,391,Merah,Merah
+U0147,Sarijadi,Service & IT,785033.95,9239135.33,2.3,3,1,0,389,Merah,Merah
+U0148,Sarijadi,Service & IT,784530.14,9238795.11,5.0,1,0,0,241,Kuning,Kuning
+U0149,Sarijadi,Service & IT,784974.97,9238923.74,5.0,2,0,0,322,Merah,Kuning
+U0150,Sarijadi,Service & IT,784510.97,9238624.25,5.0,1,0,0,317,Merah,Kuning
+U0151,Sarijadi,Service & IT,784337.64,9238596.74,5.0,1,0,0,187,Kuning,Hijau
+U0152,Sarijadi,Service & IT,784423.33,9238798.12,,0,0,0,126,Kuning,Hijau
+U0153,Sarijadi,Service & IT,784965.23,9239168.68,,0,1,0,404,Merah,Merah
+U0154,Sarijadi,Service & IT,785029.74,9239297.36,,0,1,0,373,Merah,Merah
+U0155,Sarijadi,Service & IT,784616.27,9238668.17,,0,0,0,375,Merah,Merah
+U0156,Sarijadi,Jasa & Usaha Lainnya,784512.92,9238616.49,4.0,41,0,0,317,Merah,Kuning
+U0157,Sarijadi,Jasa & Usaha Lainnya,784629.13,9238570.94,5.0,912,0,0,324,Merah,Kuning
+U0158,Sarijadi,Jasa & Usaha Lainnya,784757.09,9238777.18,5.0,1156,0,0,324,Merah,Kuning
+U0159,Sarijadi,Jasa & Usaha Lainnya,784993.86,9238591.1,4.9,442,0,0,133,Kuning,Hijau
+U0160,Sarijadi,Jasa & Usaha Lainnya,784738.19,9238738.11,4.3,470,0,0,341,Merah,Merah
+U0161,Sarijadi,Jasa & Usaha Lainnya,784895.35,9238719.0,4.9,189,0,0,299,Kuning,Kuning
+U0162,Sarijadi,Jasa & Usaha Lainnya,784571.79,9238560.62,4.9,281,0,0,320,Merah,Kuning
+U0163,Sarijadi,Jasa & Usaha Lainnya,785238.62,9238903.17,4.4,164,1,0,155,Kuning,Hijau
+U0164,Sarijadi,Jasa & Usaha Lainnya,784762.99,9239009.53,4.4,118,0,0,343,Merah,Merah
+U0165,Sarijadi,Jasa & Usaha Lainnya,784506.36,9238630.25,4.5,69,0,0,315,Merah,Kuning
+U0166,Sarijadi,Jasa & Usaha Lainnya,784596.05,9238568.02,4.3,65,0,0,320,Merah,Kuning
+U0167,Sarijadi,Jasa & Usaha Lainnya,784902.64,9239108.15,5.0,17,1,0,405,Merah,Merah
+U0168,Sarijadi,Jasa & Usaha Lainnya,785173.32,9239426.27,5.0,52,1,0,218,Kuning,Kuning
+U0169,Sarijadi,Jasa & Usaha Lainnya,784908.33,9239116.97,4.9,41,1,0,403,Merah,Merah
+U0170,Sarijadi,Jasa & Usaha Lainnya,784623.33,9238868.86,4.6,37,0,0,253,Kuning,Kuning
+U0171,Sarijadi,Jasa & Usaha Lainnya,785066.69,9239218.26,4.6,30,1,0,382,Merah,Merah
+U0172,Sarijadi,Jasa & Usaha Lainnya,785068.98,9238904.31,5.0,31,0,0,289,Kuning,Kuning
+U0173,Sarijadi,Jasa & Usaha Lainnya,784571.79,9238560.62,4.8,18,0,0,320,Merah,Kuning
+U0174,Sarijadi,Jasa & Usaha Lainnya,785180.43,9240088.09,4.1,27,1,0,79,Hijau,Hijau
+U0175,Sarijadi,Jasa & Usaha Lainnya,785150.17,9239337.21,5.0,9,1,0,300,Kuning,Kuning
+U0176,Sarijadi,Jasa & Usaha Lainnya,785232.43,9240031.48,5.0,15,1,0,80,Hijau,Hijau
+U0177,Sarijadi,Jasa & Usaha Lainnya,784752.47,9238617.08,4.9,8,0,0,320,Merah,Kuning
+U0178,Sarijadi,Jasa & Usaha Lainnya,784919.7,9239091.9,4.6,58,1,0,414,Merah,Merah
+U0179,Sarijadi,Kesehatan & Apotek,784515.87,9238650.34,5.0,8,0,0,321,Merah,Kuning
+U0180,Sarijadi,Jasa & Usaha Lainnya,784624.93,9238714.82,4.3,6,0,0,362,Merah,Merah
+U0181,Sarijadi,Jasa & Usaha Lainnya,784981.34,9239120.23,5.0,5,1,0,414,Merah,Merah
+U0182,Sarijadi,Jasa & Usaha Lainnya,785103.73,9239236.43,4.7,3,1,0,362,Merah,Merah
+U0183,Sarijadi,Service & IT,784534.16,9238515.24,5.0,3,0,0,280,Kuning,Kuning
+U0184,Sarijadi,Jasa & Usaha Lainnya,785202.48,9240075.46,5.0,2,1,0,81,Hijau,Hijau
+U0185,Sarijadi,Jasa & Usaha Lainnya,785091.35,9238992.05,5.0,1,1,0,320,Merah,Kuning
+U0186,Sarijadi,Jasa & Usaha Lainnya,785202.95,9239650.42,,0,1,0,170,Kuning,Hijau
+U0187,Sarijadi,Jasa & Usaha Lainnya,784552.26,9239348.95,,0,1,0,100,Kuning,Hijau
+U0188,Sarijadi,Jasa & Usaha Lainnya,784235.78,9238493.16,5.0,1,0,0,90,Hijau,Hijau
+U0189,Sarijadi,Jasa & Usaha Lainnya,785247.31,9239858.11,3.6,23,1,0,108,Kuning,Hijau
+U0190,Sarijadi,Jasa & Usaha Lainnya,785078.13,9239246.52,4.7,3,1,0,369,Merah,Merah
+U0191,Sarijadi,"Keuangan, Legal & Konsultan",785319.92,9240032.56,5.0,2,1,0,83,Hijau,Hijau
+U0192,Sarijadi,Jasa & Usaha Lainnya,784766.61,9238595.1,,0,0,0,298,Kuning,Kuning
+U0193,Sarijadi,Jasa & Usaha Lainnya,784649.63,9238558.77,4.9,313,0,0,312,Merah,Kuning
+U0194,Sarijadi,Kos & Penginapan,785092.89,9240118.1,4.4,68,1,0,63,Hijau,Hijau
+U0195,Sarijadi,Kos & Penginapan,785038.37,9238662.68,3.6,187,0,0,133,Kuning,Hijau
+U0196,Sarijadi,Jasa & Usaha Lainnya,784634.24,9239067.88,4.7,41,0,0,194,Kuning,Kuning
+U0197,Sarijadi,Jasa & Usaha Lainnya,784819.91,9239250.13,5.0,33,1,0,328,Merah,Kuning
+U0198,Sarijadi,Jasa & Usaha Lainnya,784278.71,9238497.47,4.5,31,0,0,110,Kuning,Hijau
+U0199,Sarijadi,Kos & Penginapan,785164.62,9239391.68,4.1,26,1,0,230,Kuning,Kuning
+U0200,Sarijadi,Kos & Penginapan,784922.17,9239467.8,5.0,26,1,0,177,Kuning,Hijau
+U0201,Sarijadi,Kos & Penginapan,784676.64,9238829.73,4.6,25,0,0,273,Kuning,Kuning
+U0202,Sarijadi,Kos & Penginapan,785144.73,9238985.34,4.8,26,1,0,247,Kuning,Kuning
+U0203,Sarijadi,Jasa & Usaha Lainnya,784820.44,9240107.62,4.1,20,1,0,26,Hijau,Hijau
+U0204,Sarijadi,Jasa & Usaha Lainnya,784657.04,9239153.52,5.0,22,1,0,216,Kuning,Kuning
+U0205,Sarijadi,Jasa & Usaha Lainnya,785219.46,9239307.07,4.5,18,1,0,261,Kuning,Kuning
+U0206,Sarijadi,Jasa & Usaha Lainnya,784789.67,9239200.27,4.7,18,1,0,319,Merah,Kuning
+U0207,Sarijadi,Jasa & Usaha Lainnya,784813.35,9238688.57,4.5,14,0,0,319,Merah,Kuning
+U0208,Sarijadi,Kos & Penginapan,784953.6,9239512.89,4.9,14,1,0,173,Kuning,Hijau
+U0209,Sarijadi,Kos & Penginapan,784618.78,9239154.83,4.7,13,0,0,183,Kuning,Hijau
+U0210,Sarijadi,Jasa & Usaha Lainnya,784743.64,9239319.04,4.6,13,1,0,228,Kuning,Kuning
+U0211,Sarijadi,Jasa & Usaha Lainnya,784444.9,9238717.23,4.5,12,0,0,220,Kuning,Kuning
+U0212,Sarijadi,Jasa & Usaha Lainnya,784673.42,9239279.03,4.2,12,1,0,193,Kuning,Kuning
+U0213,Sarijadi,Kos & Penginapan,785141.21,9239029.07,4.7,12,1,0,278,Kuning,Kuning
+U0214,Sarijadi,Jasa & Usaha Lainnya,784800.51,9239302.35,4.5,11,1,0,263,Kuning,Kuning
+U0215,Sarijadi,Jasa & Usaha Lainnya,784544.96,9239266.99,5.0,10,1,0,107,Kuning,Hijau
+U0216,Sarijadi,Kos & Penginapan,785189.26,9239161.49,4.6,10,1,0,282,Kuning,Kuning
+U0217,Sarijadi,Jasa & Usaha Lainnya,784818.42,9239485.95,5.0,9,1,0,156,Kuning,Hijau
+U0218,Sarijadi,Jasa & Usaha Lainnya,784340.02,9238606.69,4.1,9,0,0,189,Kuning,Kuning
+U0219,Sarijadi,Kos & Penginapan,784574.6,9238918.81,4.9,9,0,0,193,Kuning,Kuning
+U0220,Sarijadi,Jasa & Usaha Lainnya,784870.8,9238782.21,4.8,9,0,0,320,Merah,Kuning
+U0221,Sarijadi,Jasa & Usaha Lainnya,784755.56,9239232.11,4.1,9,1,0,292,Kuning,Kuning
+U0222,Sarijadi,Kos & Penginapan,784994.26,9239424.36,4.8,9,1,0,271,Kuning,Kuning
+U0223,Sarijadi,Jasa & Usaha Lainnya,785076.49,9239005.41,4.9,9,1,0,339,Merah,Merah
+U0224,Sarijadi,Kos & Penginapan,784771.3,9239217.64,4.9,8,1,0,298,Kuning,Kuning
+U0225,Sarijadi,Jasa & Usaha Lainnya,784621.38,9238733.32,5.0,8,0,0,343,Merah,Merah
+U0226,Sarijadi,Jasa & Usaha Lainnya,785197.82,9239149.6,4.9,7,1,0,267,Kuning,Kuning
+U0227,Sarijadi,Kos & Penginapan,785078.06,9239522.18,4.9,7,1,0,220,Kuning,Kuning
+U0228,Sarijadi,Jasa & Usaha Lainnya,784864.83,9239150.52,4.7,7,1,0,371,Merah,Merah
+U0229,Sarijadi,Service & IT,784304.82,9238396.74,3.9,7,0,0,100,Kuning,Hijau
+U0230,Sarijadi,Jasa & Usaha Lainnya,785182.63,9239328.29,5.0,7,1,0,272,Kuning,Kuning
+U0231,Sarijadi,Jasa & Usaha Lainnya,784607.19,9239321.76,4.3,8,1,0,142,Kuning,Hijau
+U0232,Sarijadi,Jasa & Usaha Lainnya,785180.34,9239866.99,4.3,6,1,0,133,Kuning,Hijau
+U0233,Sarijadi,Kos & Penginapan,784899.79,9239502.33,4.8,6,1,0,137,Kuning,Hijau
+U0234,Sarijadi,Jasa & Usaha Lainnya,785054.88,9239406.77,4.8,5,1,0,293,Kuning,Kuning
+U0235,Sarijadi,Jasa & Usaha Lainnya,784805.15,9239178.28,4.4,5,1,0,336,Merah,Merah
+U0236,Sarijadi,Jasa & Usaha Lainnya,785108.12,9239004.57,4.6,5,1,0,311,Merah,Kuning
+U0237,Sarijadi,Jasa & Usaha Lainnya,784677.66,9239183.61,4.8,5,1,0,230,Kuning,Kuning
+U0238,Sarijadi,Jasa & Usaha Lainnya,785117.22,9239666.48,4.8,5,1,0,162,Kuning,Hijau
+U0239,Sarijadi,Jasa & Usaha Lainnya,784824.36,9239378.03,4.8,5,1,0,237,Kuning,Kuning
+U0240,Sarijadi,Kos & Penginapan,784565.16,9238932.36,5.0,5,0,0,160,Kuning,Hijau
+U0241,Sarijadi,Kos & Penginapan,785189.18,9239066.33,5.0,5,1,0,243,Kuning,Kuning
+U0242,Sarijadi,Kos & Penginapan,784679.7,9239192.9,4.8,5,1,0,226,Kuning,Kuning
+U0243,Sarijadi,Jasa & Usaha Lainnya,784942.84,9239199.01,5.0,4,1,0,384,Merah,Merah
+U0244,Sarijadi,Kos & Penginapan,784556.9,9239286.85,4.8,5,1,0,116,Kuning,Hijau
+U0245,Sarijadi,Jasa & Usaha Lainnya,784969.94,9238852.61,4.5,4,0,0,291,Kuning,Kuning
+U0246,Sarijadi,Kos & Penginapan,784560.97,9238934.16,5.0,3,0,0,157,Kuning,Hijau
+U0247,Sarijadi,Jasa & Usaha Lainnya,785081.78,9239473.24,4.7,3,1,0,241,Kuning,Kuning
+U0248,Sarijadi,Kos & Penginapan,784814.78,9239302.94,5.0,3,1,0,276,Kuning,Kuning
+U0249,Sarijadi,Jasa & Usaha Lainnya,784851.18,9239490.42,4.7,3,1,0,150,Kuning,Hijau
+U0250,Sarijadi,Jasa & Usaha Lainnya,784675.57,9239000.82,5.0,3,0,0,246,Kuning,Kuning
+U0251,Sarijadi,Kos & Penginapan,784708.54,9239105.66,5.0,3,0,0,296,Kuning,Kuning
+U0252,Sarijadi,Kos & Penginapan,785035.39,9239443.73,4.7,3,1,0,245,Kuning,Kuning
+U0253,Sarijadi,Kos & Penginapan,784326.79,9238656.0,5.0,3,0,0,164,Kuning,Hijau
+U0254,Sarijadi,Jasa & Usaha Lainnya,784912.54,9239426.68,4.5,2,1,0,224,Kuning,Kuning
+U0255,Sarijadi,Jasa & Usaha Lainnya,785166.76,9239543.28,4.7,3,1,0,206,Kuning,Kuning
+U0256,Sarijadi,Kos & Penginapan,784779.5,9239056.8,5.0,2,0,0,340,Merah,Merah
+U0257,Sarijadi,Jasa & Usaha Lainnya,785089.45,9239623.37,5.0,2,1,0,192,Kuning,Kuning
+U0258,Sarijadi,Kos & Penginapan,784906.99,9239237.71,5.0,2,1,0,375,Merah,Merah
+U0259,Sarijadi,Kos & Penginapan,785064.97,9239145.56,4.5,2,1,0,373,Merah,Merah
+U0260,Sarijadi,Jasa & Usaha Lainnya,784953.36,9238916.11,4.5,2,0,0,314,Merah,Kuning
+U0261,Sarijadi,Kos & Penginapan,784824.04,9238662.73,5.0,2,0,0,299,Kuning,Kuning
+U0262,Sarijadi,Jasa & Usaha Lainnya,784791.19,9239215.65,5.0,2,1,0,311,Merah,Kuning
+U0263,Sarijadi,Jasa & Usaha Lainnya,785037.04,9239216.31,5.0,2,1,0,397,Merah,Merah
+U0264,Sarijadi,Jasa & Usaha Lainnya,784903.35,9239526.44,4.5,2,1,0,135,Kuning,Hijau
+U0265,Sarijadi,Jasa & Usaha Lainnya,785038.49,9239402.66,4.5,2,1,0,305,Kuning,Kuning
+U0266,Sarijadi,Jasa & Usaha Lainnya,784811.4,9239415.61,5.0,2,1,0,194,Kuning,Kuning
+U0267,Sarijadi,Jasa & Usaha Lainnya,785104.79,9239105.29,5.0,2,1,0,358,Merah,Merah
+U0268,Sarijadi,Kos & Penginapan,784620.01,9239218.89,5.0,2,1,0,166,Kuning,Hijau
+U0269,Sarijadi,Jasa & Usaha Lainnya,785188.45,9239114.8,5.0,1,1,0,254,Kuning,Kuning
+U0270,Sarijadi,Jasa & Usaha Lainnya,784889.23,9239122.28,5.0,1,1,0,391,Merah,Merah
+U0271,Sarijadi,Jasa & Usaha Lainnya,785114.83,9239264.14,5.0,1,1,0,341,Merah,Merah
+U0272,Sarijadi,Jasa & Usaha Lainnya,784407.08,9238759.48,5.0,1,0,0,132,Kuning,Hijau
+U0273,Sarijadi,Jasa & Usaha Lainnya,784935.38,9238903.37,5.0,1,0,0,298,Kuning,Kuning
+U0274,Sarijadi,Kos & Penginapan,784835.93,9239308.47,5.0,1,1,0,290,Kuning,Kuning
+U0275,Sarijadi,Jasa & Usaha Lainnya,784827.42,9239124.6,4.0,1,1,0,367,Merah,Merah
+U0276,Sarijadi,Jasa & Usaha Lainnya,784398.75,9238752.22,5.0,1,0,0,133,Kuning,Hijau
+U0277,Sarijadi,Jasa & Usaha Lainnya,784461.1,9238603.6,5.0,1,0,0,266,Kuning,Kuning
+U0278,Sarijadi,Jasa & Usaha Lainnya,784957.08,9239296.53,5.0,1,1,0,370,Merah,Merah
+U0279,Sarijadi,Jasa & Usaha Lainnya,785124.18,9239563.76,5.0,1,1,0,212,Kuning,Kuning
+U0280,Sarijadi,Kos & Penginapan,784888.53,9238971.9,5.0,1,0,0,392,Merah,Merah
+U0281,Sarijadi,Jasa & Usaha Lainnya,784981.51,9238947.05,4.6,10,0,0,355,Merah,Merah
+U0282,Sarijadi,Jasa & Usaha Lainnya,785109.27,9239034.44,5.0,1,1,0,316,Merah,Kuning
+U0283,Sarijadi,Kos & Penginapan,784558.83,9238926.64,5.0,1,0,0,163,Kuning,Hijau
+U0284,Sarijadi,Jasa & Usaha Lainnya,784812.44,9239135.97,5.0,1,1,0,350,Merah,Merah
+U0285,Sarijadi,Jasa & Usaha Lainnya,784465.69,9238532.87,4.0,1,0,0,262,Kuning,Kuning
+U0286,Sarijadi,Jasa & Usaha Lainnya,784620.2,9239131.03,5.0,1,0,0,180,Kuning,Hijau
+U0287,Sarijadi,Kos & Penginapan,785152.66,9239143.76,5.0,1,1,0,307,Merah,Kuning
+U0288,Sarijadi,Service & IT,784773.78,9239308.92,4.6,0,1,0,250,Kuning,Kuning
+U0289,Sarijadi,Service & IT,785206.13,9239378.4,,0,1,0,210,Kuning,Kuning
+U0290,Sarijadi,Jasa & Usaha Lainnya,784854.97,9239414.93,,0,1,0,219,Kuning,Kuning
+U0291,Sarijadi,Jasa & Usaha Lainnya,784853.79,9239195.28,5.0,1,1,0,369,Merah,Merah
+U0292,Sarijadi,Jasa & Usaha Lainnya,784924.01,9238967.94,,0,0,0,384,Merah,Merah
+U0293,Sarijadi,Jasa & Usaha Lainnya,784665.68,9239114.85,,0,0,0,242,Kuning,Kuning
+U0294,Sarijadi,Kos & Penginapan,784793.64,9239299.96,,0,1,0,263,Kuning,Kuning
+U0295,Sarijadi,Kos & Penginapan,784852.13,9239400.67,,0,1,0,233,Kuning,Kuning
+U0296,Sarijadi,Kos & Penginapan,784565.8,9238701.3,4.6,25,0,0,340,Merah,Merah
+U0297,Sarijadi,Kos & Penginapan,785201.95,9239382.85,,0,1,0,206,Kuning,Kuning
+U0298,Sarijadi,Kos & Penginapan,784566.36,9238702.08,,0,0,0,339,Merah,Merah
+U0299,Sarijadi,Kos & Penginapan,784659.7,9239093.08,,0,0,0,247,Kuning,Kuning
+U0300,Sarijadi,Jasa & Usaha Lainnya,785100.83,9239109.18,,0,1,0,362,Merah,Merah
+U0301,Sarijadi,Jasa & Usaha Lainnya,784879.16,9239141.36,,0,1,0,368,Merah,Merah
+U0302,Sarijadi,Laundry,784755.2,9238795.89,5.0,1,0,0,321,Merah,Kuning
+U0303,Sarijadi,Kos & Penginapan,784876.95,9239163.62,4.6,20,1,0,362,Merah,Merah
+U0304,Sarijadi,Laundry,784751.73,9239261.01,4.9,255,1,0,270,Kuning,Kuning
+U0305,Sarijadi,Laundry,784726.35,9238715.93,4.9,301,0,0,348,Merah,Merah
+U0306,Sarijadi,Laundry,785240.82,9238737.17,4.2,115,0,0,85,Hijau,Hijau
+U0307,Sarijadi,Laundry,784904.83,9239062.1,5.0,85,1,0,403,Merah,Merah
+U0308,Sarijadi,Laundry,784822.14,9239232.52,4.8,54,1,0,330,Merah,Merah
+U0309,Sarijadi,Laundry,784990.16,9239054.56,5.0,54,1,0,405,Merah,Merah
+U0310,Sarijadi,Laundry,784902.85,9239372.73,5.0,46,1,0,290,Kuning,Kuning
+U0311,Sarijadi,Laundry,784777.64,9238773.42,5.0,39,0,0,337,Merah,Merah
+U0312,Sarijadi,Laundry,784757.65,9238777.84,3.3,38,0,0,323,Merah,Kuning
+U0313,Sarijadi,Laundry,784666.69,9238953.06,4.5,36,0,0,251,Kuning,Kuning
+U0314,Sarijadi,Laundry,784427.91,9238396.74,5.0,32,0,0,173,Kuning,Hijau
+U0315,Sarijadi,Laundry,784563.84,9238728.2,5.0,19,0,0,311,Merah,Kuning
+U0316,Sarijadi,Laundry,785294.64,9239877.55,4.7,15,1,0,93,Hijau,Hijau
+U0317,Sarijadi,Laundry,784946.77,9240154.85,4.1,15,1,0,42,Hijau,Hijau
+U0318,Sarijadi,Laundry,784468.95,9238644.84,5.0,15,0,0,272,Kuning,Kuning
+U0319,Sarijadi,Laundry,784707.92,9239297.87,4.0,14,1,0,207,Kuning,Kuning
+U0320,Sarijadi,Laundry,784604.9,9238568.52,3.3,13,0,0,322,Merah,Kuning
+U0321,Sarijadi,Laundry,784993.55,9238923.86,5.0,13,0,0,330,Merah,Merah
+U0322,Sarijadi,Laundry,784789.01,9239323.66,4.6,11,1,0,253,Kuning,Kuning
+U0323,Sarijadi,Laundry,785029.78,9239140.22,3.2,9,1,0,391,Merah,Merah
+U0324,Sarijadi,Laundry,784507.27,9238634.01,4.4,9,0,0,317,Merah,Kuning
+U0325,Sarijadi,Laundry,784729.5,9238726.76,5.0,8,0,0,350,Merah,Merah
+U0326,Sarijadi,Laundry,784885.24,9239202.86,4.0,8,1,0,382,Merah,Merah
+U0327,Sarijadi,Laundry,785090.14,9238992.94,5.0,7,1,0,324,Merah,Kuning
+U0328,Sarijadi,Laundry,784614.72,9239324.38,5.0,3,1,0,144,Kuning,Hijau
+U0329,Sarijadi,Laundry,785183.47,9238643.53,5.0,3,0,0,84,Hijau,Hijau
+U0330,Sarijadi,Laundry,785124.38,9238697.96,4.3,3,0,0,118,Kuning,Hijau
+U0331,Sarijadi,Laundry,784748.45,9238775.24,3.7,3,0,0,320,Merah,Kuning
+U0332,Sarijadi,Jasa & Usaha Lainnya,785087.39,9239549.01,4.3,3,1,0,214,Kuning,Kuning
+U0333,Sarijadi,Laundry,784941.39,9239198.24,3.6,5,1,0,382,Merah,Merah
+U0334,Sarijadi,Jasa & Usaha Lainnya,784731.97,9239245.51,5.0,37,1,0,259,Kuning,Kuning
+U0335,Sarijadi,Laundry,784576.99,9238868.56,5.0,2,0,0,232,Kuning,Kuning
+U0336,Sarijadi,Laundry,784434.99,9238745.83,3.0,2,0,0,177,Kuning,Hijau
+U0337,Sarijadi,Laundry,785169.74,9239686.01,4.5,2,1,0,158,Kuning,Hijau
+U0338,Sarijadi,Laundry,784885.42,9238868.22,5.0,2,0,0,319,Merah,Kuning
+U0339,Sarijadi,Laundry,784942.2,9239204.54,5.0,2,1,0,379,Merah,Merah
+U0340,Sarijadi,Laundry,785170.59,9239411.35,5.0,2,1,0,224,Kuning,Kuning
+U0341,Sarijadi,Laundry,785115.68,9239258.71,3.0,2,1,0,340,Merah,Merah
+U0342,Sarijadi,Laundry,784938.29,9239175.9,5.0,1,1,0,392,Merah,Merah
+U0343,Sarijadi,Laundry,784932.19,9239172.84,1.0,1,1,0,391,Merah,Merah
+U0344,Sarijadi,Laundry,785114.02,9239318.7,5.0,1,1,0,336,Merah,Merah
+U0345,Sarijadi,Laundry,785174.54,9239099.38,5.0,1,1,0,270,Kuning,Kuning
+U0346,Sarijadi,Laundry,784945.9,9239828.53,,0,1,0,69,Hijau,Hijau
+U0347,Sarijadi,Laundry,784774.55,9238814.93,5.0,1,0,0,331,Merah,Merah
+U0348,Sarijadi,Jasa & Usaha Lainnya,784766.42,9238744.38,4.5,4,0,0,335,Merah,Merah
+U0349,Sarijadi,Laundry,784381.92,9238482.08,,0,0,0,200,Kuning,Kuning
+U0350,Sarijadi,Jasa & Usaha Lainnya,784731.04,9238519.27,,0,0,0,247,Kuning,Kuning
+U0351,Sarijadi,Jasa & Usaha Lainnya,784733.65,9238511.39,,0,0,0,235,Kuning,Kuning
+U0352,Sarijadi,Jasa & Usaha Lainnya,785103.84,9239011.9,5.0,37,1,0,322,Merah,Kuning
+U0353,Sarijadi,Jasa & Usaha Lainnya,785060.91,9239212.09,,0,1,0,387,Merah,Merah
+U0354,Sarijadi,Laundry,785033.3,9239137.77,,0,1,0,388,Merah,Merah
+U0355,Sarijadi,Laundry,785140.11,9239173.6,5.0,1,1,0,334,Merah,Merah
+U0356,Sarijadi,Olahraga & Hiburan,785269.16,9238680.36,4.6,1307,0,0,65,Hijau,Hijau
+U0357,Sarijadi,Jasa & Usaha Lainnya,784940.54,9238610.09,4.9,10806,0,0,208,Kuning,Kuning
+U0358,Sarijadi,Jasa & Usaha Lainnya,784742.21,9238703.56,4.3,916,0,0,344,Merah,Merah
+U0359,Sarijadi,Jasa & Usaha Lainnya,785058.7,9238659.03,4.6,1143,0,0,127,Kuning,Hijau
+U0360,Sarijadi,Jasa & Usaha Lainnya,785074.9,9239120.17,4.5,669,1,0,370,Merah,Merah
+U0361,Sarijadi,Jasa & Usaha Lainnya,784975.08,9238738.05,4.6,816,0,0,251,Kuning,Kuning
+U0362,Sarijadi,Jasa & Usaha Lainnya,785119.29,9238718.79,4.8,651,0,0,130,Kuning,Hijau
+U0363,Sarijadi,Jasa & Usaha Lainnya,784751.82,9238763.71,4.6,575,0,0,328,Merah,Kuning
+U0364,Sarijadi,Makanan,785045.5,9238897.35,4.3,474,0,0,302,Kuning,Kuning
+U0365,Sarijadi,Jasa & Usaha Lainnya,784919.71,9238662.88,4.8,517,0,0,253,Kuning,Kuning
+U0366,Sarijadi,Jasa & Usaha Lainnya,784791.96,9238864.97,4.7,323,0,0,315,Merah,Kuning
+U0367,Sarijadi,Jasa & Usaha Lainnya,784794.01,9238855.33,4.5,471,0,0,321,Merah,Kuning
+U0368,Sarijadi,Jasa & Usaha Lainnya,785140.53,9239067.25,4.4,444,1,0,312,Merah,Kuning
+U0369,Sarijadi,Jasa & Usaha Lainnya,784717.0,9238540.7,5.0,385,0,0,278,Kuning,Kuning
+U0370,Sarijadi,Jasa & Usaha Lainnya,785253.7,9239872.68,4.3,368,1,0,104,Kuning,Hijau
+U0371,Sarijadi,Jasa & Usaha Lainnya,784721.46,9238711.64,4.3,374,0,0,354,Merah,Merah
+U0372,Sarijadi,Jasa & Usaha Lainnya,785039.29,9238607.9,4.5,358,0,0,122,Kuning,Hijau
+U0373,Sarijadi,Jasa & Usaha Lainnya,785173.32,9240081.82,4.3,365,1,0,81,Hijau,Hijau
+U0374,Sarijadi,Jasa & Usaha Lainnya,784885.74,9239069.84,4.7,346,1,0,410,Merah,Merah
+U0375,Sarijadi,Jasa & Usaha Lainnya,785038.14,9239132.98,4.6,344,1,0,389,Merah,Merah
+U0376,Sarijadi,Jasa & Usaha Lainnya,784547.27,9238546.7,4.5,306,0,0,308,Merah,Kuning
+U0377,Sarijadi,Makanan,784688.61,9238587.66,4.9,303,0,0,332,Merah,Merah
+U0378,Sarijadi,Jasa & Usaha Lainnya,784777.91,9239275.59,4.6,282,1,0,283,Kuning,Kuning
+U0379,Sarijadi,Jasa & Usaha Lainnya,784478.04,9238505.91,4.5,237,0,0,252,Kuning,Kuning
+U0380,Sarijadi,Makanan,784791.26,9238633.58,4.6,270,0,0,297,Kuning,Kuning
+U0381,Sarijadi,Jasa & Usaha Lainnya,784587.23,9239333.27,4.8,229,1,0,129,Kuning,Hijau
+U0382,Sarijadi,Jasa & Usaha Lainnya,784837.53,9238968.96,4.4,209,0,0,342,Merah,Merah
+U0383,Sarijadi,Jasa & Usaha Lainnya,784753.37,9238498.23,4.5,194,0,0,219,Kuning,Kuning
+U0384,Sarijadi,Jasa & Usaha Lainnya,784806.0,9238844.31,4.4,183,0,0,322,Merah,Kuning
+U0385,Sarijadi,Jasa & Usaha Lainnya,785048.35,9239159.82,4.3,182,1,0,387,Merah,Merah
+U0386,Sarijadi,Jasa & Usaha Lainnya,784815.63,9239235.77,4.5,179,1,0,322,Merah,Kuning
+U0387,Sarijadi,Makanan,784509.64,9238685.34,4.5,175,0,0,305,Kuning,Kuning
+U0388,Sarijadi,Jasa & Usaha Lainnya,784214.43,9238471.03,4.4,175,0,0,75,Hijau,Hijau
+U0389,Sarijadi,Jasa & Usaha Lainnya,784819.78,9238917.82,4.5,160,0,0,314,Merah,Kuning
+U0390,Sarijadi,Jasa & Usaha Lainnya,784762.01,9238787.45,4.5,163,0,0,319,Merah,Kuning
+U0391,Sarijadi,Jasa & Usaha Lainnya,784804.14,9238888.25,4.5,145,0,0,325,Merah,Kuning
+U0392,Sarijadi,Makanan,784397.73,9238481.22,4.8,131,0,0,210,Kuning,Kuning
+U0393,Sarijadi,Jasa & Usaha Lainnya,785099.04,9239309.38,4.3,123,1,0,343,Merah,Merah
+U0394,Sarijadi,Jasa & Usaha Lainnya,784796.51,9238827.1,4.5,86,0,0,322,Merah,Kuning
+U0395,Sarijadi,Jasa & Usaha Lainnya,784477.86,9238532.69,4.8,131,0,0,268,Kuning,Kuning
+U0396,Sarijadi,Makanan,784746.16,9238534.23,4.7,116,0,0,257,Kuning,Kuning
+U0397,Sarijadi,Jasa & Usaha Lainnya,784713.05,9238814.38,4.4,116,0,0,298,Kuning,Kuning
+U0398,Sarijadi,Jasa & Usaha Lainnya,784365.88,9238439.35,4.6,115,0,0,167,Kuning,Hijau
+U0399,Sarijadi,Jasa & Usaha Lainnya,784963.8,9238677.03,4.5,114,0,0,235,Kuning,Kuning
+U0400,Sarijadi,Jasa & Usaha Lainnya,785330.33,9240035.38,4.9,108,1,0,82,Hijau,Hijau
+U0401,Sarijadi,Makanan,784721.42,9238642.92,4.5,105,0,0,346,Merah,Merah
+U0402,Sarijadi,Jasa & Usaha Lainnya,784361.58,9238442.36,4.4,101,0,0,166,Kuning,Hijau
+U0403,Sarijadi,Jasa & Usaha Lainnya,785150.17,9239337.21,3.4,111,1,0,300,Kuning,Kuning
+U0404,Sarijadi,Jasa & Usaha Lainnya,784930.43,9239175.61,3.6,94,1,0,392,Merah,Merah
+U0405,Sarijadi,Makanan,785234.06,9239923.14,4.5,92,1,0,96,Hijau,Hijau
+U0406,Sarijadi,Jasa & Usaha Lainnya,784817.64,9238911.64,4.5,86,0,0,318,Merah,Kuning
+U0407,Sarijadi,Jasa & Usaha Lainnya,784794.71,9238821.57,4.7,78,0,0,325,Merah,Kuning
+U0408,Sarijadi,Jasa & Usaha Lainnya,784719.57,9238546.22,4.6,72,0,0,286,Kuning,Kuning
+U0409,Sarijadi,Makanan,785014.86,9239162.32,4.9,72,1,0,407,Merah,Merah
+U0410,Sarijadi,Makanan,784652.13,9238468.46,4.6,67,0,0,248,Kuning,Kuning
+U0411,Sarijadi,Jasa & Usaha Lainnya,784668.27,9238487.84,3.9,69,0,0,262,Kuning,Kuning
+U0412,Sarijadi,Jasa & Usaha Lainnya,784885.39,9238984.08,5.0,66,0,0,394,Merah,Merah
+U0413,Sarijadi,Jasa & Usaha Lainnya,785136.79,9239091.28,4.7,65,1,0,323,Merah,Kuning
+U0414,Sarijadi,Jasa & Usaha Lainnya,784705.84,9238563.11,3.0,1,0,0,304,Kuning,Kuning
+U0415,Sarijadi,Jasa & Usaha Lainnya,784717.36,9238833.61,5.0,67,0,0,298,Kuning,Kuning
+U0416,Sarijadi,Jasa & Usaha Lainnya,784815.24,9240086.51,5.0,61,1,0,25,Hijau,Hijau
+U0417,Sarijadi,Jasa & Usaha Lainnya,785095.21,9239851.29,4.2,57,1,0,120,Kuning,Hijau
+U0418,Sarijadi,Jasa & Usaha Lainnya,785173.43,9240081.93,5.0,56,1,0,81,Hijau,Hijau
+U0419,Sarijadi,Jasa & Usaha Lainnya,784769.75,9238766.38,4.2,56,0,0,329,Merah,Kuning
+U0420,Sarijadi,Jasa & Usaha Lainnya,784528.13,9238524.67,5.0,52,0,0,283,Kuning,Kuning
+U0421,Sarijadi,Jasa & Usaha Lainnya,784964.35,9239169.01,2.9,51,1,0,405,Merah,Merah
+U0422,Sarijadi,Jasa & Usaha Lainnya,784774.95,9238767.79,4.8,49,0,0,334,Merah,Merah
+U0423,Sarijadi,Jasa & Usaha Lainnya,785167.2,9238701.38,4.7,47,0,0,109,Kuning,Hijau
+U0424,Sarijadi,Jasa & Usaha Lainnya,784397.72,9238500.26,4.6,48,0,0,217,Kuning,Kuning
+U0425,Sarijadi,Jasa & Usaha Lainnya,785010.85,9239116.42,4.3,46,1,0,399,Merah,Merah
+U0426,Sarijadi,Jasa & Usaha Lainnya,785270.04,9240053.3,4.7,44,1,0,79,Hijau,Hijau
+U0427,Sarijadi,Jasa & Usaha Lainnya,784689.74,9239187.09,4.7,44,1,0,254,Kuning,Kuning
+U0428,Sarijadi,Makanan,785137.21,9239210.24,4.8,44,1,0,341,Merah,Merah
+U0429,Sarijadi,Makanan,784387.46,9238483.94,5.0,40,0,0,205,Kuning,Kuning
+U0430,Sarijadi,Jasa & Usaha Lainnya,784540.03,9239378.56,4.4,43,1,0,82,Hijau,Hijau
+U0431,Sarijadi,Jasa & Usaha Lainnya,784686.87,9238573.17,4.7,43,0,0,315,Merah,Kuning
+U0432,Sarijadi,Jasa & Usaha Lainnya,784521.85,9238589.78,5.0,42,0,0,320,Merah,Kuning
+U0433,Sarijadi,Jasa & Usaha Lainnya,784562.74,9239345.24,4.5,42,1,0,105,Kuning,Hijau
+U0434,Sarijadi,Jasa & Usaha Lainnya,785100.84,9239151.46,5.0,41,1,0,353,Merah,Merah
+U0435,Sarijadi,Makanan,785001.17,9238799.1,4.7,40,0,0,250,Kuning,Kuning
+U0436,Sarijadi,Jasa & Usaha Lainnya,784392.09,9238480.81,5.0,40,0,0,207,Kuning,Kuning
+U0437,Sarijadi,Makanan,784444.15,9238516.38,5.0,40,0,0,248,Kuning,Kuning
+U0438,Sarijadi,Jasa & Usaha Lainnya,784436.39,9238717.71,4.4,40,0,0,216,Kuning,Kuning
+U0439,Sarijadi,Jasa & Usaha Lainnya,784860.85,9238967.06,3.9,38,0,0,372,Merah,Merah
+U0440,Sarijadi,Jasa & Usaha Lainnya,784882.74,9239066.98,4.2,38,1,0,408,Merah,Merah
+U0441,Sarijadi,Makanan,784600.17,9238450.03,4.5,37,0,0,247,Kuning,Kuning
+U0442,Sarijadi,Jasa & Usaha Lainnya,785170.36,9239411.35,5.0,37,1,0,224,Kuning,Kuning
+U0443,Sarijadi,Jasa & Usaha Lainnya,784871.87,9239040.81,4.9,35,0,0,391,Merah,Merah
+U0444,Sarijadi,Jasa & Usaha Lainnya,784677.5,9239071.63,4.7,35,0,0,270,Kuning,Kuning
+U0445,Sarijadi,Jasa & Usaha Lainnya,784734.55,9238493.13,4.8,35,0,0,224,Kuning,Kuning
+U0446,Sarijadi,Jasa & Usaha Lainnya,785236.88,9240057.02,4.9,34,1,0,78,Hijau,Hijau
+U0447,Sarijadi,Jasa & Usaha Lainnya,784623.79,9238853.37,4.5,34,0,0,256,Kuning,Kuning
+U0448,Sarijadi,Jasa & Usaha Lainnya,784347.88,9238506.5,4.3,33,0,0,192,Kuning,Kuning
+U0449,Sarijadi,Jasa & Usaha Lainnya,784810.59,9238853.91,2.8,33,0,0,316,Merah,Kuning
+U0450,Sarijadi,Makanan,784562.98,9238813.53,4.8,32,0,0,239,Kuning,Kuning
+U0451,Sarijadi,Makanan,784626.89,9239242.32,4.7,35,1,0,160,Kuning,Hijau
+U0452,Sarijadi,Jasa & Usaha Lainnya,784594.03,9238768.99,4.7,31,0,0,302,Kuning,Kuning
+U0453,Sarijadi,Jasa & Usaha Lainnya,784698.95,9239050.71,4.3,31,0,0,282,Kuning,Kuning
+U0454,Sarijadi,Jasa & Usaha Lainnya,784708.29,9238670.1,4.3,31,0,0,360,Merah,Merah
+U0455,Sarijadi,Jasa & Usaha Lainnya,784696.67,9238482.49,4.3,30,0,0,239,Kuning,Kuning
+U0456,Sarijadi,Jasa & Usaha Lainnya,785139.4,9239063.16,4.7,30,1,0,309,Merah,Kuning
+U0457,Sarijadi,Jasa & Usaha Lainnya,784505.62,9238513.84,4.4,30,0,0,273,Kuning,Kuning
+U0458,Sarijadi,Minuman,784922.35,9239153.3,4.7,1603,1,0,399,Merah,Merah
+U0459,Sarijadi,Jasa & Usaha Lainnya,784794.64,9239384.27,4.3,27,1,0,220,Kuning,Kuning
+U0460,Sarijadi,Jasa & Usaha Lainnya,784812.39,9238901.82,3.8,27,0,0,319,Merah,Kuning
+U0461,Sarijadi,Makanan,784862.49,9239393.53,4.9,27,1,0,242,Kuning,Kuning
+U0462,Sarijadi,Makanan,784910.78,9238975.65,4.7,26,0,0,389,Merah,Merah
+U0463,Sarijadi,Jasa & Usaha Lainnya,784662.93,9239323.57,4.8,26,1,0,167,Kuning,Hijau
+U0464,Sarijadi,Jasa & Usaha Lainnya,784935.45,9239183.22,4.6,25,1,0,393,Merah,Merah
+U0465,Sarijadi,Jasa & Usaha Lainnya,784437.05,9238492.52,4.1,24,0,0,233,Kuning,Kuning
+U0466,Sarijadi,Jasa & Usaha Lainnya,784917.45,9239188.3,5.0,23,1,0,387,Merah,Merah
+U0467,Sarijadi,Jasa & Usaha Lainnya,784905.62,9239065.64,4.1,25,1,0,407,Merah,Merah
+U0468,Sarijadi,Makanan,784749.26,9238760.96,4.6,23,0,0,330,Merah,Merah
+U0469,Sarijadi,Jasa & Usaha Lainnya,785111.23,9240053.49,4.3,23,1,0,78,Hijau,Hijau
+U0470,Sarijadi,Jasa & Usaha Lainnya,784801.58,9239255.65,4.6,23,1,0,306,Kuning,Kuning
+U0471,Sarijadi,Jasa & Usaha Lainnya,784840.92,9238962.75,4.6,23,0,0,341,Merah,Merah
+U0472,Sarijadi,Jasa & Usaha Lainnya,785053.95,9239049.79,5.0,22,1,0,377,Merah,Merah
+U0473,Sarijadi,Jasa & Usaha Lainnya,784713.63,9238551.56,5.0,22,0,0,296,Kuning,Kuning
+U0474,Sarijadi,Jasa & Usaha Lainnya,784779.07,9238772.19,5.0,21,0,0,337,Merah,Merah
+U0475,Sarijadi,Jasa & Usaha Lainnya,784794.64,9239239.09,4.7,20,1,0,305,Kuning,Kuning
+U0476,Sarijadi,Jasa & Usaha Lainnya,784715.76,9238599.24,4.6,21,0,0,321,Merah,Kuning
+U0477,Sarijadi,Makanan,784827.61,9238933.6,4.8,19,0,0,321,Merah,Kuning
+U0478,Sarijadi,Jasa & Usaha Lainnya,785218.19,9238724.45,4.6,20,0,0,98,Hijau,Hijau
+U0479,Sarijadi,Jasa & Usaha Lainnya,784697.61,9238985.87,5.0,19,0,0,269,Kuning,Kuning
+U0480,Sarijadi,Makanan,784619.16,9238568.56,4.8,32,0,0,322,Merah,Kuning
+U0481,Sarijadi,Jasa & Usaha Lainnya,785201.18,9238749.0,4.5,19,0,0,113,Kuning,Hijau
+U0482,Sarijadi,Jasa & Usaha Lainnya,784560.08,9238439.52,2.9,18,0,0,231,Kuning,Kuning
+U0483,Sarijadi,Jasa & Usaha Lainnya,785125.44,9239119.01,4.8,18,1,0,339,Merah,Merah
+U0484,Sarijadi,Jasa & Usaha Lainnya,784897.27,9239097.0,3.9,17,1,0,400,Merah,Merah
+U0485,Sarijadi,Jasa & Usaha Lainnya,784779.07,9238772.19,4.8,17,0,0,337,Merah,Merah
+U0486,Sarijadi,Jasa & Usaha Lainnya,784862.55,9239015.63,3.8,17,0,0,387,Merah,Merah
+U0487,Sarijadi,Jasa & Usaha Lainnya,784874.25,9238989.57,4.9,17,0,0,396,Merah,Merah
+U0488,Sarijadi,Jasa & Usaha Lainnya,785129.63,9240102.97,4.4,17,1,0,69,Hijau,Hijau
+U0489,Sarijadi,Jasa & Usaha Lainnya,784439.71,9238493.61,4.4,16,0,0,235,Kuning,Kuning
+U0490,Sarijadi,Jasa & Usaha Lainnya,784895.79,9239047.99,4.6,15,1,0,405,Merah,Merah
+U0491,Sarijadi,Makanan,785183.41,9240086.96,4.2,15,1,0,79,Hijau,Hijau
+U0492,Sarijadi,Jasa & Usaha Lainnya,785164.62,9239391.68,4.1,14,1,0,230,Kuning,Kuning
+U0493,Sarijadi,Jasa & Usaha Lainnya,784306.13,9238577.88,4.9,15,0,0,168,Kuning,Hijau
+U0494,Sarijadi,Jasa & Usaha Lainnya,784905.57,9238727.69,4.8,15,0,0,298,Kuning,Kuning
+U0495,Sarijadi,Jasa & Usaha Lainnya,784778.37,9238970.94,4.9,14,0,0,312,Merah,Kuning
+U0496,Sarijadi,Jasa & Usaha Lainnya,785038.84,9239160.53,4.6,14,1,0,390,Merah,Merah
+U0497,Sarijadi,Jasa & Usaha Lainnya,784834.3,9238637.56,4.5,111,0,0,289,Kuning,Kuning
+U0498,Sarijadi,Jasa & Usaha Lainnya,784806.05,9239283.95,5.0,14,1,0,286,Kuning,Kuning
+U0499,Sarijadi,Jasa & Usaha Lainnya,784516.17,9238521.42,4.9,14,0,0,275,Kuning,Kuning
+U0500,Sarijadi,Jasa & Usaha Lainnya,785254.02,9238702.79,5.0,14,0,0,67,Hijau,Hijau
+U0501,Sarijadi,Jasa & Usaha Lainnya,784747.69,9238796.93,3.9,15,0,0,316,Merah,Kuning
+U0502,Sarijadi,Jasa & Usaha Lainnya,784659.7,9239297.69,4.1,14,1,0,175,Kuning,Hijau
+U0503,Sarijadi,Makanan,784365.76,9238458.05,5.0,14,0,0,183,Kuning,Hijau
+U0504,Sarijadi,Jasa & Usaha Lainnya,784911.63,9239359.41,4.6,13,1,0,309,Merah,Kuning
+U0505,Sarijadi,Jasa & Usaha Lainnya,784356.09,9238489.64,4.9,13,0,0,190,Kuning,Kuning
+U0506,Sarijadi,Jasa & Usaha Lainnya,784792.53,9239094.8,4.8,13,1,0,342,Merah,Merah
+U0507,Sarijadi,Jasa & Usaha Lainnya,784761.9,9238787.0,2.6,13,0,0,319,Merah,Kuning
+U0508,Sarijadi,Jasa & Usaha Lainnya,784520.93,9238521.73,4.8,14,0,0,281,Kuning,Kuning
+U0509,Sarijadi,Jasa & Usaha Lainnya,784328.66,9238592.03,5.0,2,0,0,186,Kuning,Hijau
+U0510,Sarijadi,Jasa & Usaha Lainnya,785021.17,9239143.7,4.8,13,1,0,393,Merah,Merah
+U0511,Sarijadi,Jasa & Usaha Lainnya,784734.51,9238610.1,4.6,13,0,0,326,Merah,Kuning
+U0512,Sarijadi,Jasa & Usaha Lainnya,784560.71,9238556.37,4.4,12,0,0,317,Merah,Kuning
+U0513,Sarijadi,Jasa & Usaha Lainnya,785124.35,9239286.66,4.8,12,1,0,336,Merah,Merah
+U0514,Sarijadi,Jasa & Usaha Lainnya,784766.85,9238945.66,4.8,12,0,0,306,Kuning,Kuning
+U0515,Sarijadi,Jasa & Usaha Lainnya,784682.97,9239305.97,4.3,12,1,0,193,Kuning,Kuning
+U0516,Sarijadi,Makanan,784384.83,9238466.69,4.6,12,0,0,196,Kuning,Kuning
+U0517,Sarijadi,Jasa & Usaha Lainnya,785118.06,9239023.11,5.0,12,1,0,310,Merah,Kuning
+U0518,Sarijadi,Jasa & Usaha Lainnya,785268.71,9240052.97,5.0,12,1,0,79,Hijau,Hijau
+U0519,Sarijadi,Makanan,784749.81,9238759.74,4.5,11,0,0,330,Merah,Merah
+U0520,Sarijadi,Jasa & Usaha Lainnya,784928.88,9239071.82,5.0,11,1,0,407,Merah,Merah
+U0521,Sarijadi,Jasa & Usaha Lainnya,784973.06,9239183.57,4.2,11,1,0,399,Merah,Merah
+U0522,Sarijadi,Jasa & Usaha Lainnya,784930.36,9238895.43,4.7,11,0,0,294,Kuning,Kuning
+U0523,Sarijadi,Jasa & Usaha Lainnya,784762.01,9238787.45,4.5,11,0,0,319,Merah,Kuning
+U0524,Sarijadi,Jasa & Usaha Lainnya,784889.13,9239227.18,5.0,10,1,0,381,Merah,Merah
+U0525,Sarijadi,Jasa & Usaha Lainnya,784560.42,9238523.73,4.5,10,0,0,299,Kuning,Kuning
+U0526,Sarijadi,Jasa & Usaha Lainnya,785048.35,9239159.82,4.5,10,1,0,387,Merah,Merah
+U0527,Sarijadi,Makanan,784633.3,9238462.36,4.1,10,0,0,250,Kuning,Kuning
+U0528,Sarijadi,Jasa & Usaha Lainnya,784666.58,9238583.24,4.9,10,0,0,323,Merah,Kuning
+U0529,Sarijadi,Makanan,784420.83,9238518.95,3.9,10,0,0,244,Kuning,Kuning
+U0530,Sarijadi,Jasa & Usaha Lainnya,784791.22,9238810.3,5.0,10,0,0,330,Merah,Merah
+U0531,Sarijadi,Jasa & Usaha Lainnya,784591.56,9238556.87,4.8,10,0,0,311,Merah,Kuning
+U0532,Sarijadi,Jasa & Usaha Lainnya,784711.35,9239360.49,4.8,10,1,0,187,Kuning,Hijau
+U0533,Sarijadi,Jasa & Usaha Lainnya,784818.65,9239015.54,5.0,9,0,0,365,Merah,Merah
+U0534,Sarijadi,Jasa & Usaha Lainnya,784908.47,9239533.16,4.8,9,1,0,134,Kuning,Hijau
+U0535,Sarijadi,Jasa & Usaha Lainnya,784629.61,9238537.85,4.6,9,0,0,302,Kuning,Kuning
+U0536,Sarijadi,Jasa & Usaha Lainnya,784811.71,9238631.92,4.8,9,0,0,289,Kuning,Kuning
+U0537,Sarijadi,Jasa & Usaha Lainnya,784992.61,9238606.16,4.1,9,0,0,139,Kuning,Hijau
+U0538,Sarijadi,Jasa & Usaha Lainnya,785001.31,9239151.66,4.2,17,1,0,405,Merah,Merah
+U0539,Sarijadi,Jasa & Usaha Lainnya,784893.52,9239097.69,4.6,8,1,0,398,Merah,Merah
+U0540,Sarijadi,Jasa & Usaha Lainnya,784467.31,9238503.87,4.5,8,0,0,247,Kuning,Kuning
+U0541,Sarijadi,Jasa & Usaha Lainnya,784526.52,9239374.76,4.5,8,1,0,73,Hijau,Hijau
+U0542,Sarijadi,Jasa & Usaha Lainnya,784783.29,9238591.46,4.9,8,0,0,271,Kuning,Kuning
+U0543,Sarijadi,Jasa & Usaha Lainnya,785197.07,9239010.29,4.8,8,1,0,213,Kuning,Kuning
+U0544,Sarijadi,Jasa & Usaha Lainnya,784372.62,9238499.73,4.4,7,0,0,202,Kuning,Kuning
+U0545,Sarijadi,Jasa & Usaha Lainnya,784895.34,9239435.96,4.6,7,1,0,219,Kuning,Kuning
+U0546,Sarijadi,Makanan,785212.45,9239812.15,5.0,7,1,0,122,Kuning,Hijau
+U0547,Sarijadi,Jasa & Usaha Lainnya,784697.55,9239323.82,4.7,7,1,0,194,Kuning,Kuning
+U0548,Sarijadi,Jasa & Usaha Lainnya,784954.51,9238902.38,5.0,7,0,0,307,Merah,Kuning
+U0549,Sarijadi,Jasa & Usaha Lainnya,784475.96,9238488.55,5.0,7,0,0,240,Kuning,Kuning
+U0550,Sarijadi,Jasa & Usaha Lainnya,785072.69,9239140.76,3.1,7,1,0,372,Merah,Merah
+U0551,Sarijadi,Makanan,784728.77,9238508.65,4.3,7,0,0,237,Kuning,Kuning
+U0552,Sarijadi,Makanan,784339.26,9238691.68,5.0,7,0,0,153,Kuning,Hijau
+U0553,Sarijadi,Jasa & Usaha Lainnya,784525.57,9238561.76,4.7,6,0,0,304,Kuning,Kuning
+U0554,Sarijadi,Makanan,784409.67,9238726.6,5.0,6,0,0,183,Kuning,Hijau
+U0555,Sarijadi,Jasa & Usaha Lainnya,784799.85,9238626.68,5.0,6,0,0,292,Kuning,Kuning
+U0556,Sarijadi,Jasa & Usaha Lainnya,784771.76,9238770.68,3.7,6,0,0,333,Merah,Merah
+U0557,Sarijadi,Jasa & Usaha Lainnya,784792.11,9238812.07,5.0,6,0,0,326,Merah,Kuning
+U0558,Sarijadi,Jasa & Usaha Lainnya,784704.98,9239347.68,5.0,6,1,0,189,Kuning,Kuning
+U0559,Sarijadi,Jasa & Usaha Lainnya,784835.25,9238915.75,3.8,6,0,0,308,Merah,Kuning
+U0560,Sarijadi,Jasa & Usaha Lainnya,784939.17,9239175.9,4.6,5,1,0,390,Merah,Merah
+U0561,Sarijadi,Jasa & Usaha Lainnya,784556.78,9238731.67,4.7,6,0,0,306,Kuning,Kuning
+U0562,Sarijadi,Makanan,784971.92,9238809.88,4.8,6,0,0,270,Kuning,Kuning
+U0563,Sarijadi,Jasa & Usaha Lainnya,784834.29,9239251.27,4.3,6,1,0,331,Merah,Merah
+U0564,Sarijadi,Jasa & Usaha Lainnya,785063.59,9240119.81,4.5,774,1,0,60,Hijau,Hijau
+U0565,Sarijadi,Jasa & Usaha Lainnya,784934.08,9240159.9,4.3,6,1,0,35,Hijau,Hijau
+U0566,Sarijadi,Jasa & Usaha Lainnya,784640.52,9238838.45,4.2,6,0,0,265,Kuning,Kuning
+U0567,Sarijadi,Jasa & Usaha Lainnya,785062.55,9238860.96,5.0,6,0,0,229,Kuning,Kuning
+U0568,Sarijadi,Jasa & Usaha Lainnya,784715.03,9238831.85,3.7,6,0,0,301,Kuning,Kuning
+U0569,Sarijadi,Jasa & Usaha Lainnya,784638.22,9238575.65,4.7,6,0,0,337,Merah,Merah
+U0570,Sarijadi,Jasa & Usaha Lainnya,785145.29,9239110.16,4.2,5,1,0,310,Merah,Kuning
+U0571,Sarijadi,Makanan,785246.15,9239437.06,4.6,5,1,0,193,Kuning,Kuning
+U0572,Sarijadi,Makanan,784771.76,9238770.68,5.0,5,0,0,333,Merah,Merah
+U0573,Sarijadi,Jasa & Usaha Lainnya,784355.22,9238493.74,4.8,5,0,0,189,Kuning,Kuning
+U0574,Sarijadi,Jasa & Usaha Lainnya,784433.7,9238444.51,4.6,5,0,0,209,Kuning,Kuning
+U0575,Sarijadi,Jasa & Usaha Lainnya,784855.09,9238945.07,2.6,5,0,0,332,Merah,Merah
+U0576,Sarijadi,Jasa & Usaha Lainnya,785091.37,9238995.48,4.2,5,1,0,322,Merah,Kuning
+U0577,Sarijadi,Jasa & Usaha Lainnya,784463.32,9238687.69,4.2,5,0,0,247,Kuning,Kuning
+U0578,Sarijadi,Jasa & Usaha Lainnya,784558.92,9238471.61,5.0,5,0,0,254,Kuning,Kuning
+U0579,Sarijadi,Jasa & Usaha Lainnya,785289.87,9238828.42,5.0,5,0,0,92,Hijau,Hijau
+U0580,Sarijadi,Jasa & Usaha Lainnya,784727.12,9238716.48,3.8,4,0,0,348,Merah,Merah
+U0581,Sarijadi,Makanan,784950.24,9239198.86,4.0,5,1,0,385,Merah,Merah
+U0582,Sarijadi,Jasa & Usaha Lainnya,784667.24,9238768.26,4.0,4,0,0,328,Merah,Kuning
+U0583,Sarijadi,Jasa & Usaha Lainnya,784623.86,9238537.88,5.0,4,0,0,305,Kuning,Kuning
+U0584,Sarijadi,Jasa & Usaha Lainnya,785180.71,9240079.45,3.3,4,1,0,81,Hijau,Hijau
+U0585,Sarijadi,Makanan,784750.96,9238871.83,5.0,4,0,0,301,Kuning,Kuning
+U0586,Sarijadi,Jasa & Usaha Lainnya,784415.55,9238503.26,5.0,4,0,0,232,Kuning,Kuning
+U0587,Sarijadi,Makanan,784572.26,9238443.66,4.0,4,0,0,240,Kuning,Kuning
+U0588,Sarijadi,Makanan,784644.87,9238577.27,4.0,4,0,0,334,Merah,Merah
+U0589,Sarijadi,Jasa & Usaha Lainnya,784882.52,9238986.76,5.0,4,0,0,393,Merah,Merah
+U0590,Sarijadi,Jasa & Usaha Lainnya,785131.56,9239107.14,4.3,4,1,0,325,Merah,Kuning
+U0591,Sarijadi,Jasa & Usaha Lainnya,784983.52,9238929.33,4.8,4,0,0,327,Merah,Kuning
+U0592,Sarijadi,Jasa & Usaha Lainnya,784820.23,9239514.16,5.0,4,1,0,120,Kuning,Hijau
+U0593,Sarijadi,Jasa & Usaha Lainnya,784930.43,9239175.61,3.0,4,1,0,392,Merah,Merah
+U0594,Sarijadi,Jasa & Usaha Lainnya,784504.2,9238516.39,5.0,4,0,0,273,Kuning,Kuning
+U0595,Sarijadi,Jasa & Usaha Lainnya,784682.87,9239309.18,4.3,4,1,0,193,Kuning,Kuning
+U0596,Sarijadi,Jasa & Usaha Lainnya,784928.81,9239079.79,5.0,4,1,0,406,Merah,Merah
+U0597,Sarijadi,Jasa & Usaha Lainnya,785049.6,9239063.54,5.0,4,1,0,372,Merah,Merah
+U0598,Sarijadi,Jasa & Usaha Lainnya,784568.61,9238524.9,4.0,4,0,0,303,Kuning,Kuning
+U0599,Sarijadi,Jasa & Usaha Lainnya,785213.52,9239764.78,5.0,4,1,0,128,Kuning,Hijau
+U0600,Sarijadi,Makanan,784840.77,9239241.94,5.0,3,1,0,349,Merah,Merah
+U0601,Sarijadi,Makanan,784837.6,9238961.77,4.7,3,0,0,340,Merah,Merah
+U0602,Sarijadi,Jasa & Usaha Lainnya,784702.06,9239278.65,5.0,3,1,0,205,Kuning,Kuning
+U0603,Sarijadi,Jasa & Usaha Lainnya,784688.64,9238942.98,5.0,3,0,0,270,Kuning,Kuning
+U0604,Sarijadi,Jasa & Usaha Lainnya,785191.22,9239278.89,5.0,3,1,0,288,Kuning,Kuning
+U0605,Sarijadi,Jasa & Usaha Lainnya,785107.15,9239194.03,4.7,3,1,0,368,Merah,Merah
+U0606,Sarijadi,Jasa & Usaha Lainnya,785287.88,9238828.87,5.0,3,0,0,94,Hijau,Hijau
+U0607,Sarijadi,Jasa & Usaha Lainnya,784343.76,9238460.82,4.3,3,0,0,168,Kuning,Hijau
+U0608,Sarijadi,Jasa & Usaha Lainnya,785084.1,9240108.74,4.3,3,1,0,62,Hijau,Hijau
+U0609,Sarijadi,Jasa & Usaha Lainnya,784710.24,9239298.52,5.0,3,1,0,207,Kuning,Kuning
+U0610,Sarijadi,Jasa & Usaha Lainnya,785255.55,9239867.14,4.3,3,1,0,105,Kuning,Hijau
+U0611,Sarijadi,Jasa & Usaha Lainnya,785098.04,9239780.35,5.0,3,1,0,127,Kuning,Hijau
+U0612,Sarijadi,Jasa & Usaha Lainnya,785074.56,9239138.21,5.0,3,1,0,373,Merah,Merah
+U0613,Sarijadi,Jasa & Usaha Lainnya,784792.11,9238812.07,3.7,3,0,0,326,Merah,Kuning
+U0614,Sarijadi,Jasa & Usaha Lainnya,785144.44,9239177.11,5.0,3,1,0,338,Merah,Merah
+U0615,Sarijadi,Jasa & Usaha Lainnya,785028.23,9239160.37,5.0,3,1,0,401,Merah,Merah
+U0616,Sarijadi,Makanan,784940.02,9239147.79,5.0,3,1,0,402,Merah,Merah
+U0617,Sarijadi,Jasa & Usaha Lainnya,784626.24,9238567.75,4.6,5,0,0,327,Merah,Kuning
+U0618,Sarijadi,Jasa & Usaha Lainnya,785081.27,9239440.71,5.0,3,1,0,258,Kuning,Kuning
+U0619,Sarijadi,Jasa & Usaha Lainnya,785271.05,9240055.73,5.0,3,1,0,78,Hijau,Hijau
+U0620,Sarijadi,Jasa & Usaha Lainnya,784837.6,9238961.77,4.3,3,0,0,340,Merah,Merah
+U0621,Sarijadi,Jasa & Usaha Lainnya,784668.1,9238947.41,5.0,3,0,0,252,Kuning,Kuning
+U0622,Sarijadi,Jasa & Usaha Lainnya,784653.56,9239163.83,5.0,3,1,0,207,Kuning,Kuning
+U0623,Sarijadi,Jasa & Usaha Lainnya,784966.12,9239168.23,5.0,3,1,0,406,Merah,Merah
+U0624,Sarijadi,Jasa & Usaha Lainnya,785057.41,9239650.76,4.0,3,1,0,168,Kuning,Hijau
+U0625,Sarijadi,Jasa & Usaha Lainnya,784898.05,9239199.36,4.3,3,1,0,389,Merah,Merah
+U0626,Sarijadi,Jasa & Usaha Lainnya,785267.06,9240053.2,4.3,3,1,0,80,Hijau,Hijau
+U0627,Sarijadi,Makanan,784497.74,9238652.21,5.0,3,0,0,311,Merah,Kuning
+U0628,Sarijadi,Jasa & Usaha Lainnya,784730.7,9238519.16,5.0,2,0,0,247,Kuning,Kuning
+U0629,Sarijadi,Makanan,785219.84,9240075.37,5.0,4,1,0,76,Hijau,Hijau
+U0630,Sarijadi,Jasa & Usaha Lainnya,784965.59,9238988.74,5.0,2,0,0,389,Merah,Merah
+U0631,Sarijadi,Jasa & Usaha Lainnya,784552.26,9239348.95,2.5,2,1,0,100,Kuning,Hijau
+U0632,Sarijadi,Makanan,784741.4,9238799.51,4.3,6,0,0,315,Merah,Kuning
+U0633,Sarijadi,Jasa & Usaha Lainnya,784837.6,9238961.77,5.0,2,0,0,340,Merah,Merah
+U0634,Sarijadi,Makanan,784721.42,9238520.09,5.0,2,0,0,258,Kuning,Kuning
+U0635,Sarijadi,Jasa & Usaha Lainnya,784771.76,9238770.68,5.0,2,0,0,333,Merah,Merah
+U0636,Sarijadi,Jasa & Usaha Lainnya,784718.84,9239294.05,5.0,2,1,0,228,Kuning,Kuning
+U0637,Sarijadi,Jasa & Usaha Lainnya,784536.49,9238515.89,4.5,2,0,0,279,Kuning,Kuning
+U0638,Sarijadi,Jasa & Usaha Lainnya,784594.98,9238984.99,5.0,2,0,0,152,Kuning,Hijau
+U0639,Sarijadi,Jasa & Usaha Lainnya,784867.16,9239645.59,3.0,2,1,0,100,Kuning,Hijau
+U0640,Sarijadi,Jasa & Usaha Lainnya,785272.49,9240056.61,5.0,2,1,0,78,Hijau,Hijau
+U0641,Sarijadi,Jasa & Usaha Lainnya,784950.57,9239196.97,5.0,2,1,0,391,Merah,Merah
+U0642,Sarijadi,Jasa & Usaha Lainnya,784789.42,9238702.98,5.0,2,0,0,324,Merah,Kuning
+U0643,Sarijadi,Makanan,784995.08,9239268.22,4.5,2,1,0,391,Merah,Merah
+U0644,Sarijadi,Jasa & Usaha Lainnya,784592.93,9238994.62,5.0,2,0,0,146,Kuning,Hijau
+U0645,Sarijadi,Jasa & Usaha Lainnya,784714.28,9239370.87,5.0,2,1,0,183,Kuning,Hijau
+U0646,Sarijadi,Jasa & Usaha Lainnya,784391.6,9238471.52,5.0,2,0,0,202,Kuning,Kuning
+U0647,Sarijadi,Jasa & Usaha Lainnya,785134.12,9239130.36,4.5,2,1,0,320,Merah,Kuning
+U0648,Sarijadi,Jasa & Usaha Lainnya,784380.77,9238760.62,5.0,2,0,0,112,Kuning,Hijau
+U0649,Sarijadi,Jasa & Usaha Lainnya,784735.6,9238585.53,4.6,48,0,0,312,Merah,Kuning
+U0650,Sarijadi,Jasa & Usaha Lainnya,784422.3,9238504.66,5.0,2,0,0,235,Kuning,Kuning
+U0651,Sarijadi,Jasa & Usaha Lainnya,784872.43,9238550.26,4.5,2,0,0,199,Kuning,Kuning
+U0652,Sarijadi,Jasa & Usaha Lainnya,785038.23,9239129.55,4.0,1,1,0,390,Merah,Merah
+U0653,Sarijadi,Makanan,785125.64,9239628.59,5.0,2,1,0,187,Kuning,Hijau
+U0654,Sarijadi,Makanan,784565.73,9238605.81,5.0,2,0,0,347,Merah,Merah
+U0655,Sarijadi,Makanan,784819.63,9239053.49,5.0,2,0,0,361,Merah,Merah
+U0656,Sarijadi,Jasa & Usaha Lainnya,784668.32,9238721.44,5.0,2,0,0,357,Merah,Merah
+U0657,Sarijadi,Makanan,784541.25,9238496.5,5.0,2,0,0,269,Kuning,Kuning
+U0658,Sarijadi,Jasa & Usaha Lainnya,785067.49,9239120.87,5.0,2,1,0,372,Merah,Merah
+U0659,Sarijadi,Jasa & Usaha Lainnya,784880.69,9239468.02,5.0,2,1,0,178,Kuning,Hijau
+U0660,Sarijadi,Jasa & Usaha Lainnya,784809.97,9239436.42,5.0,2,1,0,185,Kuning,Hijau
+U0661,Sarijadi,Jasa & Usaha Lainnya,784509.69,9238591.39,5.0,2,0,0,313,Merah,Kuning
+U0662,Sarijadi,Jasa & Usaha Lainnya,784558.09,9238973.79,5.0,2,0,0,124,Kuning,Hijau
+U0663,Sarijadi,Jasa & Usaha Lainnya,784457.31,9238577.4,5.0,2,0,0,266,Kuning,Kuning
+U0664,Sarijadi,Jasa & Usaha Lainnya,785100.22,9238975.95,5.0,1,1,0,304,Kuning,Kuning
+U0665,Sarijadi,Makanan,784798.39,9239053.6,4.0,1,0,0,344,Merah,Merah
+U0666,Sarijadi,Jasa & Usaha Lainnya,784553.61,9238532.84,5.0,1,0,0,300,Kuning,Kuning
+U0667,Sarijadi,Makanan,784495.71,9238418.62,3.0,1,0,0,207,Kuning,Kuning
+U0668,Sarijadi,Jasa & Usaha Lainnya,785007.85,9239770.76,5.0,1,1,0,103,Kuning,Hijau
+U0669,Sarijadi,Makanan,784720.5,9239273.13,5.0,1,1,0,239,Kuning,Kuning
+U0670,Sarijadi,Jasa & Usaha Lainnya,784792.06,9238515.51,5.0,1,0,0,211,Kuning,Kuning
+U0671,Sarijadi,Jasa & Usaha Lainnya,785090.91,9239565.82,5.0,1,1,0,213,Kuning,Kuning
+U0672,Sarijadi,Jasa & Usaha Lainnya,784368.89,9238484.59,5.0,1,0,0,196,Kuning,Kuning
+U0673,Sarijadi,Jasa & Usaha Lainnya,784851.96,9238548.82,5.0,1,0,0,210,Kuning,Kuning
+U0674,Sarijadi,Jasa & Usaha Lainnya,784679.18,9239321.04,5.0,1,1,0,182,Kuning,Hijau
+U0675,Sarijadi,Makanan,784432.19,9238493.43,5.0,1,0,0,232,Kuning,Kuning
+U0676,Sarijadi,Jasa & Usaha Lainnya,784919.7,9239091.9,4.0,1,1,0,414,Merah,Merah
+U0677,Sarijadi,Jasa & Usaha Lainnya,785090.71,9239263.5,5.0,1,1,0,356,Merah,Merah
+U0678,Sarijadi,Jasa & Usaha Lainnya,785065.19,9239287.98,5.0,1,1,0,360,Merah,Merah
+U0679,Sarijadi,Jasa & Usaha Lainnya,784631.66,9238569.38,4.4,1072,0,0,321,Merah,Kuning
+U0680,Sarijadi,Jasa & Usaha Lainnya,784852.88,9239026.64,5.0,1,0,0,375,Merah,Merah
+U0681,Sarijadi,Jasa & Usaha Lainnya,784971.28,9238772.15,5.0,1,0,0,256,Kuning,Kuning
+U0682,Sarijadi,Jasa & Usaha Lainnya,785062.17,9239405.63,5.0,1,1,0,286,Kuning,Kuning
+U0683,Sarijadi,Jasa & Usaha Lainnya,784484.14,9238507.54,5.0,1,0,0,259,Kuning,Kuning
+U0684,Sarijadi,Jasa & Usaha Lainnya,784884.47,9239203.97,5.0,1,1,0,382,Merah,Merah
+U0685,Sarijadi,Jasa & Usaha Lainnya,784452.09,9238739.21,5.0,1,0,0,203,Kuning,Kuning
+U0686,Sarijadi,Jasa & Usaha Lainnya,785160.82,9239098.24,5.0,1,1,0,291,Kuning,Kuning
+U0687,Sarijadi,Jasa & Usaha Lainnya,785113.1,9239046.6,5.0,1,1,0,320,Merah,Kuning
+U0688,Sarijadi,Jasa & Usaha Lainnya,784772.85,9239464.29,5.0,1,1,0,153,Kuning,Hijau
+U0689,Sarijadi,Jasa & Usaha Lainnya,784942.77,9239145.34,5.0,1,1,0,405,Merah,Merah
+U0690,Sarijadi,Jasa & Usaha Lainnya,784697.45,9239306.01,5.0,1,1,0,200,Kuning,Kuning
+U0691,Sarijadi,Jasa & Usaha Lainnya,784695.64,9239503.1,5.0,1,1,0,113,Kuning,Hijau
+U0692,Sarijadi,Jasa & Usaha Lainnya,784924.27,9239159.82,5.0,1,1,0,396,Merah,Merah
+U0693,Sarijadi,Jasa & Usaha Lainnya,784810.43,9239214.33,5.0,1,1,0,319,Merah,Kuning
+U0694,Sarijadi,Jasa & Usaha Lainnya,784930.43,9239175.61,5.0,1,1,0,392,Merah,Merah
+U0695,Sarijadi,Jasa & Usaha Lainnya,784906.74,9239191.57,5.0,1,1,0,383,Merah,Merah
+U0696,Sarijadi,Jasa & Usaha Lainnya,784914.76,9238628.05,5.0,1,0,0,234,Kuning,Kuning
+U0697,Sarijadi,Jasa & Usaha Lainnya,785006.31,9239751.07,5.0,1,1,0,114,Kuning,Hijau
+U0698,Sarijadi,Jasa & Usaha Lainnya,784888.97,9239567.02,5.0,1,1,0,130,Kuning,Hijau
+U0699,Sarijadi,Jasa & Usaha Lainnya,784386.9,9238481.84,5.0,1,0,0,205,Kuning,Kuning
+U0700,Sarijadi,Jasa & Usaha Lainnya,785114.83,9239264.14,5.0,1,1,0,341,Merah,Merah
+U0701,Sarijadi,Jasa & Usaha Lainnya,785054.86,9239649.23,5.0,1,1,0,168,Kuning,Hijau
+U0702,Sarijadi,Jasa & Usaha Lainnya,784470.65,9238693.3,5.0,1,0,0,252,Kuning,Kuning
+U0703,Sarijadi,Jasa & Usaha Lainnya,784792.82,9238778.98,5.0,1,0,0,342,Merah,Merah
+U0704,Sarijadi,Jasa & Usaha Lainnya,784785.3,9238594.44,5.0,1,0,0,274,Kuning,Kuning
+U0705,Sarijadi,Jasa & Usaha Lainnya,784745.31,9238581.16,4.5,669,0,0,306,Kuning,Kuning
+U0706,Sarijadi,Jasa & Usaha Lainnya,784424.91,9238475.21,5.0,1,0,0,223,Kuning,Kuning
+U0707,Sarijadi,Jasa & Usaha Lainnya,784944.43,9238838.69,5.0,1,0,0,303,Kuning,Kuning
+U0708,Sarijadi,Jasa & Usaha Lainnya,784355.2,9238489.09,5.0,1,0,0,189,Kuning,Kuning
+U0709,Sarijadi,Jasa & Usaha Lainnya,784372.16,9238497.74,5.0,1,0,0,199,Kuning,Kuning
+U0710,Sarijadi,Makanan,784985.91,9238757.13,5.0,1,0,0,246,Kuning,Kuning
+U0711,Sarijadi,Jasa & Usaha Lainnya,784818.88,9238914.95,3.0,1,0,0,314,Merah,Kuning
+U0712,Sarijadi,Jasa & Usaha Lainnya,784530.18,9238514.15,5.0,1,0,0,279,Kuning,Kuning
+U0713,Sarijadi,Jasa & Usaha Lainnya,785215.78,9240081.15,5.0,1,1,0,76,Hijau,Hijau
+U0714,Sarijadi,Makanan,784872.18,9239036.72,5.0,1,0,0,389,Merah,Merah
+U0715,Sarijadi,Makanan,784532.81,9238428.16,5.0,1,0,0,221,Kuning,Kuning
+U0716,Sarijadi,Jasa & Usaha Lainnya,784507.12,9238709.92,4.0,2,0,0,276,Kuning,Kuning
+U0717,Sarijadi,Makanan,785102.83,9238966.98,5.0,1,1,0,297,Kuning,Kuning
+U0718,Sarijadi,Jasa & Usaha Lainnya,784773.29,9239464.06,5.0,1,1,0,154,Kuning,Hijau
+U0719,Sarijadi,Jasa & Usaha Lainnya,784787.35,9238934.48,5.0,1,0,0,307,Merah,Kuning
+U0720,Sarijadi,Jasa & Usaha Lainnya,784676.81,9239353.92,5.0,1,1,0,165,Kuning,Hijau
+U0721,Sarijadi,Jasa & Usaha Lainnya,784574.94,9238447.07,5.0,1,0,0,242,Kuning,Kuning
+U0722,Sarijadi,Jasa & Usaha Lainnya,784662.76,9238552.61,5.0,1,0,0,303,Kuning,Kuning
+U0723,Sarijadi,Jasa & Usaha Lainnya,785258.58,9238829.69,5.0,1,0,0,114,Kuning,Hijau
+U0724,Sarijadi,Jasa & Usaha Lainnya,784674.02,9239349.07,5.0,1,1,0,166,Kuning,Hijau
+U0725,Sarijadi,Jasa & Usaha Lainnya,784945.25,9240159.84,5.0,1,1,0,41,Hijau,Hijau
+U0726,Sarijadi,Jasa & Usaha Lainnya,785009.56,9238836.57,5.0,1,0,0,261,Kuning,Kuning
+U0727,Sarijadi,Jasa & Usaha Lainnya,784963.09,9239653.59,5.0,1,1,0,138,Kuning,Hijau
+U0728,Sarijadi,Jasa & Usaha Lainnya,784666.64,9238553.81,5.0,1,0,0,302,Kuning,Kuning
+U0729,Sarijadi,Jasa & Usaha Lainnya,785024.05,9238652.02,5.0,1,0,0,140,Kuning,Hijau
+U0730,Sarijadi,Jasa & Usaha Lainnya,785141.65,9239110.96,5.0,1,1,0,314,Merah,Kuning
+U0731,Sarijadi,Jasa & Usaha Lainnya,784876.3,9239166.39,5.0,1,1,0,364,Merah,Merah
+U0732,Sarijadi,Jasa & Usaha Lainnya,784611.98,9238528.43,,0,0,0,298,Kuning,Kuning
+U0733,Sarijadi,Jasa & Usaha Lainnya,785190.94,9239146.54,,0,1,0,274,Kuning,Kuning
+U0734,Sarijadi,Jasa & Usaha Lainnya,784534.16,9238515.24,,0,0,0,280,Kuning,Kuning
+U0735,Sarijadi,Jasa & Usaha Lainnya,784963.57,9239907.55,5.0,1,1,0,58,Hijau,Hijau
+U0736,Sarijadi,Jasa & Usaha Lainnya,785008.99,9239222.55,,0,1,0,405,Merah,Merah
+U0737,Sarijadi,Jasa & Usaha Lainnya,784842.65,9238831.05,,0,0,0,323,Merah,Kuning
+U0738,Sarijadi,Jasa & Usaha Lainnya,784774.09,9239284.68,5.0,3,1,0,267,Kuning,Kuning
+U0739,Sarijadi,Jasa & Usaha Lainnya,784665.34,9238682.4,5.0,13,0,0,372,Merah,Merah
+U0740,Sarijadi,Jasa & Usaha Lainnya,784497.7,9238664.6,,0,0,0,309,Merah,Kuning
+U0741,Sarijadi,Jasa & Usaha Lainnya,784768.38,9238798.81,,0,0,0,323,Merah,Kuning
+U0742,Sarijadi,Jasa & Usaha Lainnya,785211.27,9239634.0,,0,1,0,174,Kuning,Hijau
+U0743,Sarijadi,Jasa & Usaha Lainnya,784905.38,9238917.69,,0,0,0,317,Merah,Kuning
+U0744,Sarijadi,Jasa & Usaha Lainnya,785022.64,9238801.42,,0,0,0,234,Kuning,Kuning
+U0745,Sarijadi,Jasa & Usaha Lainnya,784663.51,9238486.32,,0,0,0,261,Kuning,Kuning
+U0746,Sarijadi,Jasa & Usaha Lainnya,784393.98,9238483.02,,0,0,0,207,Kuning,Kuning
+U0747,Sarijadi,Jasa & Usaha Lainnya,784599.15,9238651.44,4.8,17,0,0,373,Merah,Merah
+U0748,Sarijadi,Jasa & Usaha Lainnya,784774.09,9239284.68,,0,1,0,267,Kuning,Kuning
+U0749,Sarijadi,Jasa & Usaha Lainnya,784369.89,9238753.37,,0,0,0,112,Kuning,Hijau
+U0750,Sarijadi,Jasa & Usaha Lainnya,785073.55,9239402.02,,0,1,0,282,Kuning,Kuning
+U0751,Sarijadi,Jasa & Usaha Lainnya,784595.18,9238572.01,,0,0,0,321,Merah,Kuning
+U0752,Sarijadi,Jasa & Usaha Lainnya,785065.19,9239287.98,4.4,307,1,0,360,Merah,Merah
+U0753,Sarijadi,Jasa & Usaha Lainnya,785022.64,9238801.42,4.7,20,0,0,234,Kuning,Kuning
+U0754,Sarijadi,Jasa & Usaha Lainnya,784423.64,9238508.09,,0,0,0,237,Kuning,Kuning
+U0755,Sarijadi,Jasa & Usaha Lainnya,785130.72,9239093.75,,0,1,0,330,Merah,Merah
+U0756,Sarijadi,Jasa & Usaha Lainnya,785173.43,9240081.93,,0,1,0,81,Hijau,Hijau
+U0757,Sarijadi,Jasa & Usaha Lainnya,784304.55,9238387.11,,0,0,0,95,Hijau,Hijau
+U0758,Sarijadi,Makanan,784851.43,9238840.3,,0,0,0,319,Merah,Kuning
+U0759,Sarijadi,Jasa & Usaha Lainnya,784778.15,9238662.65,,0,0,0,311,Merah,Kuning
+U0760,Sarijadi,Jasa & Usaha Lainnya,784744.26,9238550.95,4.8,396,0,0,279,Kuning,Kuning
+U0761,Sarijadi,Jasa & Usaha Lainnya,784910.67,9238914.34,,0,0,0,311,Merah,Kuning
+U0762,Sarijadi,Jasa & Usaha Lainnya,784303.99,9238385.68,4.8,12,0,0,94,Hijau,Hijau
+U0763,Sarijadi,Jasa & Usaha Lainnya,785317.4,9239954.34,,0,1,0,89,Hijau,Hijau
+U0764,Sarijadi,Jasa & Usaha Lainnya,784988.71,9239051.58,,0,1,0,407,Merah,Merah
+U0765,Sarijadi,Jasa & Usaha Lainnya,784637.48,9239341.52,,0,1,0,150,Kuning,Hijau
+U0766,Sarijadi,Jasa & Usaha Lainnya,784802.32,9238837.58,,0,0,0,324,Merah,Kuning
+U0767,Sarijadi,Makanan,784845.48,9238577.41,,0,0,0,238,Kuning,Kuning
+U0768,Sarijadi,Jasa & Usaha Lainnya,784995.33,9238884.23,,0,0,0,291,Kuning,Kuning
+U0769,Sarijadi,Jasa & Usaha Lainnya,784516.25,9238638.83,,0,0,0,330,Merah,Merah
+U0770,Sarijadi,Jasa & Usaha Lainnya,784669.14,9239345.66,,0,1,0,163,Kuning,Hijau
+U0771,Sarijadi,Jasa & Usaha Lainnya,784905.75,9239068.52,,0,1,0,408,Merah,Merah
+U0772,Sarijadi,Jasa & Usaha Lainnya,785063.94,9239117.24,,0,1,0,372,Merah,Merah
+U0773,Sarijadi,Jasa & Usaha Lainnya,785013.74,9239652.77,,0,1,0,158,Kuning,Hijau
+U0774,Sarijadi,Jasa & Usaha Lainnya,785154.37,9239009.75,,0,1,0,245,Kuning,Kuning
+U0775,Sarijadi,Jasa & Usaha Lainnya,784849.87,9238714.16,,0,0,0,315,Merah,Kuning
+U0776,Sarijadi,Jasa & Usaha Lainnya,784362.91,9238442.57,,0,0,0,169,Kuning,Hijau
+U0777,Sarijadi,Jasa & Usaha Lainnya,785122.06,9239620.98,,0,1,0,189,Kuning,Kuning
+U0778,Sarijadi,Jasa & Usaha Lainnya,784993.43,9239803.48,,0,1,0,84,Hijau,Hijau
+U0779,Sarijadi,Jasa & Usaha Lainnya,784950.07,9239781.59,,0,1,0,83,Hijau,Hijau
+U0780,Sarijadi,Minuman,785175.52,9239076.03,,0,1,0,257,Kuning,Kuning
+U0781,Sarijadi,Jasa & Usaha Lainnya,784849.71,9238911.35,,0,0,0,313,Merah,Kuning
+U0782,Sarijadi,Jasa & Usaha Lainnya,785086.61,9239548.58,,0,1,0,213,Kuning,Kuning
+U0783,Sarijadi,Jasa & Usaha Lainnya,784892.21,9239080.54,4.5,123,1,0,406,Merah,Merah
+U0784,Sarijadi,Jasa & Usaha Lainnya,784681.64,9239059.66,4.8,49,0,0,276,Kuning,Kuning
+U0785,Sarijadi,Jasa & Usaha Lainnya,785213.24,9239322.04,5.0,36,1,0,255,Kuning,Kuning
+U0786,Sarijadi,Jasa & Usaha Lainnya,784738.9,9239033.56,4.7,31,0,0,317,Merah,Kuning
+U0787,Sarijadi,Jasa & Usaha Lainnya,784972.68,9239954.98,4.8,28,1,0,77,Hijau,Hijau
+U0788,Sarijadi,Jasa & Usaha Lainnya,784637.95,9239161.7,4.9,28,1,0,195,Kuning,Kuning
+U0789,Sarijadi,Jasa & Usaha Lainnya,785232.65,9239824.88,3.9,21,1,0,118,Kuning,Hijau
+U0790,Sarijadi,Jasa & Usaha Lainnya,784934.05,9240155.37,5.0,15,1,0,36,Hijau,Hijau
+U0791,Sarijadi,Jasa & Usaha Lainnya,785003.22,9238665.42,4.8,11,0,0,158,Kuning,Hijau
+U0792,Sarijadi,Jasa & Usaha Lainnya,785151.37,9239109.35,4.9,9,1,0,303,Kuning,Kuning
+U0793,Sarijadi,Jasa & Usaha Lainnya,784859.2,9239152.32,4.4,5,1,0,377,Merah,Merah
+U0794,Sarijadi,Jasa & Usaha Lainnya,785126.83,9239111.81,4.2,5,1,0,334,Merah,Merah
+U0795,Sarijadi,Jasa & Usaha Lainnya,785232.65,9239824.88,4.0,5,1,0,118,Kuning,Hijau
+U0796,Sarijadi,Service & IT,784984.52,9238786.58,3.3,4,0,0,256,Kuning,Kuning
+U0797,Sarijadi,Jasa & Usaha Lainnya,784884.6,9239165.68,5.0,4,1,0,369,Merah,Merah
+U0798,Sarijadi,Jasa & Usaha Lainnya,784507.08,9238742.67,3.7,3,0,0,254,Kuning,Kuning
+U0799,Sarijadi,Jasa & Usaha Lainnya,785219.43,9239301.64,5.0,2,1,0,268,Kuning,Kuning
+U0800,Sarijadi,Jasa & Usaha Lainnya,784908.33,9239116.97,4.6,12,1,0,403,Merah,Merah
+U0801,Sarijadi,Jasa & Usaha Lainnya,784458.32,9238725.34,5.0,2,0,0,216,Kuning,Kuning
+U0802,Sarijadi,Jasa & Usaha Lainnya,784952.4,9238901.84,4.6,9191,0,0,299,Kuning,Kuning
+U0803,Sarijadi,Material & Konstruksi,784591.02,9239010.24,5.0,1,0,0,137,Kuning,Hijau
+U0804,Sarijadi,Jasa & Usaha Lainnya,785161.6,9239365.47,5.0,1,1,0,231,Kuning,Kuning
+U0805,Sarijadi,Jasa & Usaha Lainnya,785241.8,9239901.52,5.0,1,1,0,98,Hijau,Hijau
+U0806,Sarijadi,Jasa & Usaha Lainnya,784808.24,9238849.83,5.0,1,0,0,318,Merah,Kuning
+U0807,Sarijadi,Jasa & Usaha Lainnya,784539.37,9238517.64,5.0,1,0,0,282,Kuning,Kuning
+U0808,Sarijadi,Jasa & Usaha Lainnya,784981.34,9239120.23,,0,1,0,414,Merah,Merah
+U0809,Sarijadi,Jasa & Usaha Lainnya,785089.82,9239877.88,,0,1,0,118,Kuning,Hijau
+U0810,Sarijadi,Jasa & Usaha Lainnya,784700.6,9238741.08,,0,0,0,337,Merah,Merah
+U0811,Sarijadi,Material & Konstruksi,784940.95,9239772.78,,0,1,0,86,Hijau,Hijau
+U0812,Sarijadi,Jasa & Usaha Lainnya,785211.27,9239634.0,,0,1,0,174,Kuning,Hijau
+U0813,Sarijadi,Jasa & Usaha Lainnya,784692.93,9238629.8,5.0,1,0,0,353,Merah,Merah
+U0814,Sarijadi,Jasa & Usaha Lainnya,784901.45,9239378.27,,0,1,0,283,Kuning,Kuning
+U0815,Sarijadi,Jasa & Usaha Lainnya,785159.81,9238704.96,,0,0,0,112,Kuning,Hijau
+U0816,Sarijadi,Minuman,784952.99,9238621.09,4.9,2185,0,0,198,Kuning,Kuning
+U0817,Sarijadi,Minuman,785155.53,9240085.56,4.5,2135,1,0,80,Hijau,Hijau
+U0818,Sarijadi,Minuman,785191.1,9238704.02,4.4,615,0,0,107,Kuning,Hijau
+U0819,Sarijadi,Minuman,784724.5,9238661.05,4.6,555,0,0,347,Merah,Merah
+U0820,Sarijadi,Minuman,784846.94,9238642.8,4.9,411,0,0,283,Kuning,Kuning
+U0821,Sarijadi,Minuman,785004.59,9238652.68,4.5,493,0,0,150,Kuning,Hijau
+U0822,Sarijadi,Jasa & Usaha Lainnya,785130.55,9240109.49,4.6,275,1,0,66,Hijau,Hijau
+U0823,Sarijadi,Jasa & Usaha Lainnya,784234.19,9238485.54,4.9,240,0,0,88,Hijau,Hijau
+U0824,Sarijadi,Jasa & Usaha Lainnya,784863.0,9239016.63,4.5,177,0,0,383,Merah,Merah
+U0825,Sarijadi,Minuman,784490.92,9238535.5,4.7,168,0,0,274,Kuning,Kuning
+U0826,Sarijadi,Minuman,785297.65,9240045.29,4.5,139,1,0,81,Hijau,Hijau
+U0827,Sarijadi,Jasa & Usaha Lainnya,785253.47,9239872.57,4.8,113,1,0,104,Kuning,Hijau
+U0828,Sarijadi,Minuman,784711.9,9239442.37,4.7,111,1,0,149,Kuning,Hijau
+U0829,Sarijadi,Minuman,785193.62,9240052.27,4.9,109,1,0,86,Hijau,Hijau
+U0830,Sarijadi,Jasa & Usaha Lainnya,784729.78,9239292.22,4.6,104,1,0,233,Kuning,Kuning
+U0831,Sarijadi,Jasa & Usaha Lainnya,784784.29,9238591.57,4.5,97,0,0,269,Kuning,Kuning
+U0832,Sarijadi,Jasa & Usaha Lainnya,784365.2,9238477.42,4.5,81,0,0,188,Kuning,Hijau
+U0833,Sarijadi,Minuman,784689.73,9239308.93,4.9,83,1,0,195,Kuning,Kuning
+U0834,Sarijadi,Minuman,784385.68,9238502.31,4.8,73,0,0,213,Kuning,Kuning
+U0835,Sarijadi,Jasa & Usaha Lainnya,784725.0,9238711.73,4.9,51,0,0,352,Merah,Merah
+U0836,Sarijadi,Minuman,785028.77,9239138.01,5.0,68,1,0,388,Merah,Merah
+U0837,Sarijadi,Minuman,784532.59,9239250.35,4.8,63,1,0,104,Kuning,Hijau
+U0838,Sarijadi,Minuman,784683.02,9238597.54,4.5,51,0,0,341,Merah,Merah
+U0839,Sarijadi,Jasa & Usaha Lainnya,785096.43,9238969.89,3.8,44,1,0,303,Kuning,Kuning
+U0840,Sarijadi,Minuman,784858.77,9239216.5,3.9,43,1,0,364,Merah,Merah
+U0841,Sarijadi,Minuman,784418.9,9238488.97,5.0,42,0,0,226,Kuning,Kuning
+U0842,Sarijadi,Jasa & Usaha Lainnya,785053.54,9238912.69,4.8,40,0,0,301,Kuning,Kuning
+U0843,Sarijadi,Jasa & Usaha Lainnya,784820.42,9239015.42,4.5,38,0,0,365,Merah,Merah
+U0844,Sarijadi,Jasa & Usaha Lainnya,784778.97,9239267.17,3.6,36,1,0,291,Kuning,Kuning
+U0845,Sarijadi,Jasa & Usaha Lainnya,785124.62,9239563.42,4.6,36,1,0,211,Kuning,Kuning
+U0846,Sarijadi,Minuman,784981.32,9239178.88,4.9,35,1,0,408,Merah,Merah
+U0847,Sarijadi,Jasa & Usaha Lainnya,784601.42,9239092.73,4.3,32,0,0,153,Kuning,Hijau
+U0848,Sarijadi,Minuman,784570.28,9238875.79,4.1,31,0,0,222,Kuning,Kuning
+U0849,Sarijadi,Minuman,784628.87,9238850.24,4.9,28,0,0,256,Kuning,Kuning
+U0850,Sarijadi,Jasa & Usaha Lainnya,784921.26,9239156.74,5.0,27,1,0,396,Merah,Merah
+U0851,Sarijadi,Minuman,784971.76,9240153.83,4.9,26,1,0,45,Hijau,Hijau
+U0852,Sarijadi,Jasa & Usaha Lainnya,785053.65,9238912.58,4.5,25,0,0,301,Kuning,Kuning
+U0853,Sarijadi,Jasa & Usaha Lainnya,784675.56,9238854.2,4.3,24,0,0,264,Kuning,Kuning
+U0854,Sarijadi,Minuman,784742.36,9238794.19,4.1,24,0,0,313,Merah,Kuning
+U0855,Sarijadi,Jasa & Usaha Lainnya,785275.14,9240054.27,4.0,23,1,0,78,Hijau,Hijau
+U0856,Sarijadi,Minuman,784904.08,9239209.62,4.3,24,1,0,387,Merah,Merah
+U0857,Sarijadi,Minuman,784689.73,9239308.93,5.0,22,1,0,195,Kuning,Kuning
+U0858,Sarijadi,Minuman,785131.12,9238697.37,5.0,20,0,0,118,Kuning,Hijau
+U0859,Sarijadi,Minuman,784722.3,9238703.67,5.0,20,0,0,352,Merah,Merah
+U0860,Sarijadi,Minuman,784724.98,9238708.08,4.5,16,0,0,353,Merah,Merah
+U0861,Sarijadi,Jasa & Usaha Lainnya,785084.83,9239115.36,4.5,37,1,0,368,Merah,Merah
+U0862,Sarijadi,Jasa & Usaha Lainnya,784647.42,9238578.14,4.7,16,0,0,336,Merah,Merah
+U0863,Sarijadi,Minuman,784823.67,9239435.13,4.5,12,1,0,189,Kuning,Kuning
+U0864,Sarijadi,Minuman,784790.64,9238600.94,4.5,12,0,0,283,Kuning,Kuning
+U0865,Sarijadi,Jasa & Usaha Lainnya,784729.5,9238726.76,4.9,11,0,0,350,Merah,Merah
+U0866,Sarijadi,Minuman,784513.01,9238591.48,4.5,11,0,0,314,Merah,Kuning
+U0867,Sarijadi,Toko & Retail,785009.19,9239343.17,4.8,10,1,0,362,Merah,Merah
+U0868,Sarijadi,Jasa & Usaha Lainnya,784809.55,9238518.18,4.7,9,0,0,201,Kuning,Kuning
+U0869,Sarijadi,Minuman,785160.22,9238639.01,5.0,9,0,0,88,Hijau,Hijau
+U0870,Sarijadi,Minuman,784998.61,9239739.16,5.0,9,1,0,116,Kuning,Hijau
+U0871,Sarijadi,Minuman,784808.21,9238515.09,4.1,9,0,0,198,Kuning,Kuning
+U0872,Sarijadi,Minuman,785204.95,9238709.25,5.0,9,0,0,99,Hijau,Hijau
+U0873,Sarijadi,Jasa & Usaha Lainnya,784880.66,9239009.67,5.0,9,0,0,384,Merah,Merah
+U0874,Sarijadi,Minuman,784564.16,9238868.63,5.0,8,0,0,226,Kuning,Kuning
+U0875,Sarijadi,Minuman,785124.96,9239563.64,5.0,8,1,0,211,Kuning,Kuning
+U0876,Sarijadi,Minuman,784910.37,9239064.62,5.0,8,1,0,403,Merah,Merah
+U0877,Sarijadi,Minuman,785001.94,9239740.47,5.0,7,1,0,117,Kuning,Hijau
+U0878,Sarijadi,Minuman,784851.7,9238542.07,5.0,7,0,0,203,Kuning,Kuning
+U0879,Sarijadi,Jasa & Usaha Lainnya,784357.61,9238444.81,4.0,7,0,0,167,Kuning,Hijau
+U0880,Sarijadi,Minuman,785076.18,9239132.44,5.0,7,1,0,375,Merah,Merah
+U0881,Sarijadi,Jasa & Usaha Lainnya,784956.77,9238583.0,4.8,6,0,0,155,Kuning,Hijau
+U0882,Sarijadi,Minuman,784510.97,9238438.12,5.0,6,0,0,225,Kuning,Kuning
+U0883,Sarijadi,Minuman,784314.16,9238630.73,5.0,6,0,0,163,Kuning,Hijau
+U0884,Sarijadi,Minuman,784697.15,9238838.03,5.0,5,0,0,279,Kuning,Kuning
+U0885,Sarijadi,Minuman,784381.59,9238482.2,4.2,5,0,0,200,Kuning,Kuning
+U0886,Sarijadi,Jasa & Usaha Lainnya,785119.97,9239275.07,5.0,5,1,0,336,Merah,Merah
+U0887,Sarijadi,Minuman,784961.81,9239189.83,5.0,5,1,0,395,Merah,Merah
+U0888,Sarijadi,Jasa & Usaha Lainnya,785035.08,9239364.16,5.0,5,1,0,353,Merah,Merah
+U0889,Sarijadi,Minuman,784802.61,9239241.26,4.6,5,1,0,308,Merah,Kuning
+U0890,Sarijadi,Minuman,784759.49,9238525.86,5.0,4,0,0,242,Kuning,Kuning
+U0891,Sarijadi,Jasa & Usaha Lainnya,784458.12,9238687.39,4.8,4,0,0,241,Kuning,Kuning
+U0892,Sarijadi,Jasa & Usaha Lainnya,784852.49,9238544.73,5.0,4,0,0,205,Kuning,Kuning
+U0893,Sarijadi,Minuman,784488.58,9238758.16,5.0,4,0,0,216,Kuning,Kuning
+U0894,Sarijadi,Minuman,784871.7,9238640.45,5.0,4,0,0,257,Kuning,Kuning
+U0895,Sarijadi,Jasa & Usaha Lainnya,784560.2,9238523.17,4.7,3,0,0,298,Kuning,Kuning
+U0896,Sarijadi,Minuman,784737.15,9238565.82,5.0,3,0,0,292,Kuning,Kuning
+U0897,Sarijadi,Minuman,784960.79,9240046.67,5.0,3,1,0,55,Hijau,Hijau
+U0898,Sarijadi,Jasa & Usaha Lainnya,784858.44,9238642.07,5.0,3,0,0,270,Kuning,Kuning
+U0899,Sarijadi,Minuman,784973.18,9239186.56,5.0,3,1,0,401,Merah,Merah
+U0900,Sarijadi,Minuman,785000.67,9238787.38,5.0,3,0,0,249,Kuning,Kuning
+U0901,Sarijadi,Jasa & Usaha Lainnya,784863.92,9239350.92,5.0,2,1,0,274,Kuning,Kuning
+U0902,Sarijadi,Minuman,784662.82,9238769.17,5.0,2,0,0,329,Merah,Kuning
+U0903,Sarijadi,Minuman,785225.11,9239370.66,5.0,3,1,0,207,Kuning,Kuning
+U0904,Sarijadi,Minuman,784508.34,9238628.47,5.0,2,0,0,318,Merah,Kuning
+U0905,Sarijadi,Minuman,784663.4,9238486.32,4.5,2,0,0,262,Kuning,Kuning
+U0906,Sarijadi,Jasa & Usaha Lainnya,784904.33,9239215.26,3.0,2,1,0,383,Merah,Merah
+U0907,Sarijadi,Jasa & Usaha Lainnya,784408.48,9238504.96,4.0,2,0,0,228,Kuning,Kuning
+U0908,Sarijadi,Minuman,784876.08,9239206.67,5.0,2,1,0,381,Merah,Merah
+U0909,Sarijadi,Minuman,785215.49,9239493.77,5.0,2,1,0,203,Kuning,Kuning
+U0910,Sarijadi,Minuman,784638.21,9238573.66,5.0,2,0,0,334,Merah,Merah
+U0911,Sarijadi,Minuman,785034.88,9238650.86,5.0,2,0,0,132,Kuning,Hijau
+U0912,Sarijadi,Minuman,784532.59,9239250.35,5.0,2,1,0,104,Kuning,Hijau
+U0913,Sarijadi,Jasa & Usaha Lainnya,785122.59,9239186.42,5.0,2,1,0,364,Merah,Merah
+U0914,Sarijadi,Jasa & Usaha Lainnya,785266.4,9238680.48,5.0,2,0,0,65,Hijau,Hijau
+U0915,Sarijadi,Minuman,785133.89,9238944.68,5.0,2,1,0,247,Kuning,Kuning
+U0916,Sarijadi,Minuman,784386.25,9238752.07,5.0,2,0,0,124,Kuning,Hijau
+U0917,Sarijadi,Minuman,784784.75,9238594.78,5.0,2,0,0,274,Kuning,Kuning
+U0918,Sarijadi,Minuman,785058.14,9239745.48,5.0,2,1,0,129,Kuning,Hijau
+U0919,Sarijadi,Minuman,785145.26,9238734.81,3.0,2,0,0,128,Kuning,Hijau
+U0920,Sarijadi,Jasa & Usaha Lainnya,785105.26,9239151.1,4.0,2,1,0,354,Merah,Merah
+U0921,Sarijadi,Jasa & Usaha Lainnya,784685.18,9238588.34,5.0,2,0,0,335,Merah,Merah
+U0922,Sarijadi,Makanan,785002.88,9238623.04,5.0,1,0,0,141,Kuning,Hijau
+U0923,Sarijadi,Minuman,784837.77,9238911.75,2.0,1,0,0,307,Merah,Kuning
+U0924,Sarijadi,Minuman,784693.47,9238628.25,5.0,1,0,0,351,Merah,Merah
+U0925,Sarijadi,Minuman,785071.76,9239235.6,5.0,1,1,0,383,Merah,Merah
+U0926,Sarijadi,Jasa & Usaha Lainnya,784755.47,9239255.68,5.0,1,1,0,281,Kuning,Kuning
+U0927,Sarijadi,Jasa & Usaha Lainnya,784855.09,9238945.07,5.0,1,0,0,332,Merah,Merah
+U0928,Sarijadi,Minuman,784748.73,9239258.37,5.0,1,1,0,270,Kuning,Kuning
+U0929,Sarijadi,Minuman,784713.68,9238685.13,5.0,1,0,0,351,Merah,Merah
+U0930,Sarijadi,Minuman,785167.83,9239166.14,5.0,1,1,0,306,Kuning,Kuning
+U0931,Sarijadi,Minuman,784939.62,9239855.01,5.0,1,1,0,62,Hijau,Hijau
+U0932,Sarijadi,Minuman,784791.1,9239238.78,5.0,1,1,0,308,Merah,Kuning
+U0933,Sarijadi,Minuman,784758.85,9238591.38,5.0,1,0,0,303,Kuning,Kuning
+U0934,Sarijadi,Minuman,785194.49,9239229.63,5.0,1,1,0,288,Kuning,Kuning
+U0935,Sarijadi,Jasa & Usaha Lainnya,785130.38,9239216.25,5.0,1,1,0,348,Merah,Merah
+U0936,Sarijadi,Minuman,785299.78,9238800.26,5.0,1,0,0,78,Hijau,Hijau
+U0937,Sarijadi,Minuman,785231.84,9238815.01,,0,0,0,121,Kuning,Hijau
+U0938,Sarijadi,Minuman,785274.45,9239905.66,,0,1,0,97,Hijau,Hijau
+U0939,Sarijadi,Jasa & Usaha Lainnya,784530.66,9238767.56,5.0,1,0,0,256,Kuning,Kuning
+U0940,Sarijadi,Minuman,785170.31,9239319.61,,0,1,0,288,Kuning,Kuning
+U0941,Sarijadi,Jasa & Usaha Lainnya,785020.98,9239519.27,,0,1,0,205,Kuning,Kuning
+U0942,Sarijadi,Jasa & Usaha Lainnya,784804.14,9238888.25,,0,0,0,325,Merah,Kuning
+U0943,Sarijadi,Makanan,784793.28,9239377.2,,0,1,0,227,Kuning,Kuning
+U0944,Sarijadi,Makanan,785135.31,9239309.84,,0,1,0,328,Merah,Kuning
+U0945,Sarijadi,Minuman,784849.15,9239238.35,,0,1,0,357,Merah,Merah
+U0946,Sarijadi,Minuman,785097.18,9239374.67,,0,1,0,304,Kuning,Kuning
+U0947,Sarijadi,Minuman,784548.39,9239350.19,,0,1,0,95,Hijau,Hijau
+U0948,Sarijadi,Minuman,784689.73,9239308.93,,0,1,0,195,Kuning,Kuning
+U0949,Sarijadi,Minuman,785060.53,9239120.8,,0,1,0,375,Merah,Merah
+U0950,Sarijadi,Minuman,784620.18,9238571.65,,0,0,0,327,Merah,Kuning
+U0951,Sarijadi,Minuman,785063.3,9239143.69,,0,1,0,373,Merah,Merah
+U0952,Sarijadi,Minuman,784748.73,9239258.37,,0,1,0,270,Kuning,Kuning
+U0953,Sarijadi,Jasa & Usaha Lainnya,784637.62,9238770.63,,0,0,0,326,Merah,Kuning
+U0954,Sarijadi,Jasa & Usaha Lainnya,785203.73,9239794.6,,0,1,0,118,Kuning,Hijau
+U0955,Sarijadi,Minuman,784781.83,9239243.58,,0,1,0,301,Kuning,Kuning
+U0956,Sarijadi,Minuman,784793.31,9238603.69,,0,0,0,284,Kuning,Kuning
+U0957,Sarijadi,Minuman,785001.36,9238834.62,,0,0,0,269,Kuning,Kuning
+U0958,Sarijadi,Olahraga & Hiburan,784710.36,9239299.19,4.8,266,1,0,207,Kuning,Kuning
+U0959,Sarijadi,Olahraga & Hiburan,784949.96,9240007.44,4.7,117,1,0,65,Hijau,Hijau
+U0960,Sarijadi,Olahraga & Hiburan,785189.01,9238706.91,4.9,42,0,0,107,Kuning,Hijau
+U0961,Sarijadi,Olahraga & Hiburan,784990.48,9239359.87,4.5,35,1,0,350,Merah,Merah
+U0962,Sarijadi,Olahraga & Hiburan,785019.68,9238682.26,4.3,28,0,0,157,Kuning,Hijau
+U0963,Sarijadi,Olahraga & Hiburan,784215.61,9238484.86,4.9,26,0,0,79,Hijau,Hijau
+U0964,Sarijadi,Olahraga & Hiburan,784998.08,9239456.32,3.8,5,1,0,218,Kuning,Kuning
+U0965,Sarijadi,Olahraga & Hiburan,784892.02,9239290.79,,0,1,0,356,Merah,Merah
+U0966,Sarijadi,Jasa & Usaha Lainnya,784701.91,9239331.99,,0,1,0,193,Kuning,Kuning
+U0967,Sarijadi,Jasa & Usaha Lainnya,784698.34,9239326.92,5.0,1,1,0,191,Kuning,Kuning
+U0968,Sarijadi,Jasa & Usaha Lainnya,785171.86,9239421.41,4.8,1226,1,0,222,Kuning,Kuning
+U0969,Sarijadi,Jasa & Usaha Lainnya,784505.5,9238551.69,3.7,588,0,0,290,Kuning,Kuning
+U0970,Sarijadi,Jasa & Usaha Lainnya,785026.25,9238691.52,3.9,513,0,0,158,Kuning,Hijau
+U0971,Sarijadi,Jasa & Usaha Lainnya,784921.4,9239099.86,4.1,429,1,0,409,Merah,Merah
+U0972,Sarijadi,Jasa & Usaha Lainnya,784940.27,9240159.43,4.8,278,1,0,38,Hijau,Hijau
+U0973,Sarijadi,Jasa & Usaha Lainnya,785243.33,9238669.54,4.7,394,0,0,72,Hijau,Hijau
+U0974,Sarijadi,Jasa & Usaha Lainnya,785187.59,9238710.34,4.4,250,0,0,108,Kuning,Hijau
+U0975,Sarijadi,Jasa & Usaha Lainnya,784870.67,9238551.49,4.6,96,0,0,199,Kuning,Kuning
+U0976,Sarijadi,Jasa & Usaha Lainnya,785085.19,9239202.11,4.0,47,1,0,377,Merah,Merah
+U0977,Sarijadi,Jasa & Usaha Lainnya,784998.64,9239149.35,4.4,77,1,0,412,Merah,Merah
+U0978,Sarijadi,Jasa & Usaha Lainnya,784985.43,9240146.24,4.1,40,1,0,48,Hijau,Hijau
+U0979,Sarijadi,Jasa & Usaha Lainnya,784904.83,9239062.1,4.7,31,1,0,403,Merah,Merah
+U0980,Sarijadi,Service & IT,785132.71,9239094.18,4.0,25,1,0,326,Merah,Kuning
+U0981,Sarijadi,Jasa & Usaha Lainnya,784749.26,9238760.96,5.0,27,0,0,330,Merah,Merah
+U0982,Sarijadi,Jasa & Usaha Lainnya,785170.75,9239503.08,4.8,24,1,0,221,Kuning,Kuning
+U0983,Sarijadi,Jasa & Usaha Lainnya,784462.66,9238503.12,4.7,24,0,0,247,Kuning,Kuning
+U0984,Sarijadi,Jasa & Usaha Lainnya,785069.73,9239166.89,4.1,24,1,0,366,Merah,Merah
+U0985,Sarijadi,Jasa & Usaha Lainnya,785079.57,9238961.35,2.2,23,1,0,312,Merah,Kuning
+U0986,Sarijadi,Jasa & Usaha Lainnya,784996.45,9238641.44,4.8,23,0,0,149,Kuning,Hijau
+U0987,Sarijadi,Service & IT,785174.07,9239421.07,4.7,15,1,0,219,Kuning,Kuning
+U0988,Sarijadi,Jasa & Usaha Lainnya,785124.42,9239607.02,4.9,19,1,0,197,Kuning,Kuning
+U0989,Sarijadi,Jasa & Usaha Lainnya,784639.46,9238476.05,4.6,15,0,0,257,Kuning,Kuning
+U0990,Sarijadi,Jasa & Usaha Lainnya,784334.42,9238430.77,4.4,14,0,0,144,Kuning,Hijau
+U0991,Sarijadi,Jasa & Usaha Lainnya,784709.15,9238540.96,4.4,13,0,0,285,Kuning,Kuning
+U0992,Sarijadi,Jasa & Usaha Lainnya,785024.81,9239162.82,4.3,11,1,0,403,Merah,Merah
+U0993,Sarijadi,Jasa & Usaha Lainnya,785168.68,9239427.07,4.8,1016,1,0,225,Kuning,Kuning
+U0994,Sarijadi,Service & IT,784732.55,9238513.39,4.9,10,0,0,238,Kuning,Kuning
+U0995,Sarijadi,Jasa & Usaha Lainnya,785042.75,9239249.7,5.0,11,1,0,389,Merah,Merah
+U0996,Sarijadi,Jasa & Usaha Lainnya,785144.79,9239407.06,4.8,8,1,0,236,Kuning,Kuning
+U0997,Sarijadi,Jasa & Usaha Lainnya,784852.55,9238616.43,5.0,8,0,0,261,Kuning,Kuning
+U0998,Sarijadi,Jasa & Usaha Lainnya,784444.15,9238516.38,5.0,7,0,0,248,Kuning,Kuning
+U0999,Sarijadi,Jasa & Usaha Lainnya,784606.73,9239072.23,5.0,7,0,0,145,Kuning,Hijau
+U1000,Sarijadi,Jasa & Usaha Lainnya,784672.09,9239298.73,1.1,7,1,0,189,Kuning,Kuning
+U1001,Sarijadi,Jasa & Usaha Lainnya,784649.94,9238840.94,5.0,6,0,0,268,Kuning,Kuning
+U1002,Sarijadi,Jasa & Usaha Lainnya,784751.75,9239263.89,5.0,6,1,0,265,Kuning,Kuning
+U1003,Sarijadi,Jasa & Usaha Lainnya,785132.74,9239796.98,5.0,6,1,0,123,Kuning,Hijau
+U1004,Sarijadi,Jasa & Usaha Lainnya,785081.6,9239480.44,5.0,5,1,0,239,Kuning,Kuning
+U1005,Sarijadi,Jasa & Usaha Lainnya,784805.08,9240193.57,4.4,5,1,0,21,Hijau,Hijau
+U1006,Sarijadi,Jasa & Usaha Lainnya,784884.6,9239165.68,5.0,5,1,0,369,Merah,Merah
+U1007,Sarijadi,Jasa & Usaha Lainnya,784505.54,9238539.07,4.0,4,0,0,281,Kuning,Kuning
+U1008,Sarijadi,Jasa & Usaha Lainnya,784672.8,9239184.75,5.0,3,1,0,221,Kuning,Kuning
+U1009,Sarijadi,Jasa & Usaha Lainnya,785016.85,9239142.06,2.7,3,1,0,396,Merah,Merah
+U1010,Sarijadi,Jasa & Usaha Lainnya,784728.9,9238511.97,5.0,3,0,0,242,Kuning,Kuning
+U1011,Sarijadi,Jasa & Usaha Lainnya,784660.02,9239296.03,5.0,2,1,0,176,Kuning,Hijau
+U1012,Sarijadi,Jasa & Usaha Lainnya,785194.64,9239092.85,5.0,2,1,0,248,Kuning,Kuning
+U1013,Sarijadi,Jasa & Usaha Lainnya,785165.36,9239508.31,5.0,2,1,0,221,Kuning,Kuning
+U1014,Sarijadi,Jasa & Usaha Lainnya,784974.83,9239267.44,5.0,2,1,0,382,Merah,Merah
+U1015,Sarijadi,Jasa & Usaha Lainnya,785130.45,9239803.52,3.1,38,1,0,123,Kuning,Hijau
+U1016,Sarijadi,Jasa & Usaha Lainnya,785047.2,9239644.51,5.0,1,1,0,169,Kuning,Hijau
+U1017,Sarijadi,Jasa & Usaha Lainnya,785279.94,9239878.63,5.0,1,1,0,99,Hijau,Hijau
+U1018,Sarijadi,Jasa & Usaha Lainnya,784940.86,9239180.65,4.0,1,1,0,392,Merah,Merah
+U1019,Sarijadi,Jasa & Usaha Lainnya,785127.05,9239069.09,5.0,1,1,0,318,Merah,Kuning
+U1020,Sarijadi,Jasa & Usaha Lainnya,785084.14,9239807.42,5.0,1,1,0,116,Kuning,Hijau
+U1021,Sarijadi,Jasa & Usaha Lainnya,784824.58,9238536.47,5.0,1,0,0,216,Kuning,Kuning
+U1022,Sarijadi,Jasa & Usaha Lainnya,784980.44,9238891.95,5.0,1,0,0,300,Kuning,Kuning
+U1023,Sarijadi,Jasa & Usaha Lainnya,784477.42,9238513.0,3.0,1,0,0,254,Kuning,Kuning
+U1024,Sarijadi,Jasa & Usaha Lainnya,784636.64,9239369.08,,0,1,0,145,Kuning,Hijau
+U1025,Sarijadi,Jasa & Usaha Lainnya,785056.13,9239514.55,,0,1,0,218,Kuning,Kuning
+U1026,Sarijadi,Service & IT,784879.92,9239015.65,5.0,1,0,0,382,Merah,Merah
+U1027,Sarijadi,Jasa & Usaha Lainnya,784564.67,9238471.58,,0,0,0,258,Kuning,Kuning
+U1028,Sarijadi,Jasa & Usaha Lainnya,784947.98,9239496.98,,0,1,0,176,Kuning,Hijau
+U1029,Sarijadi,Service & IT,785117.04,9239099.69,,0,1,0,342,Merah,Merah
+U1030,Sarijadi,Jasa & Usaha Lainnya,784696.2,9239053.16,,0,0,0,278,Kuning,Kuning
+U1031,Sarijadi,Jasa & Usaha Lainnya,785089.45,9239623.37,,0,1,0,192,Kuning,Kuning
+U1032,Sarijadi,Otomotif & Bengkel,784857.55,9238620.94,5.0,2,0,0,259,Kuning,Kuning
+U1033,Sarijadi,Jasa & Usaha Lainnya,785112.21,9239312.4,,0,1,0,338,Merah,Merah
+U1034,Sarijadi,Jasa & Usaha Lainnya,784796.88,9239388.13,,0,1,0,216,Kuning,Kuning
+U1035,Sarijadi,Service & IT,785085.19,9239202.11,,0,1,0,377,Merah,Merah
+U1036,Sarijadi,Jasa & Usaha Lainnya,785059.48,9239030.06,,0,1,0,365,Merah,Merah
+U1037,Sarijadi,Jasa & Usaha Lainnya,785178.49,9239543.99,,0,1,0,205,Kuning,Kuning
+U1038,Sarijadi,Jasa & Usaha Lainnya,785171.08,9239420.53,,0,1,0,224,Kuning,Kuning
+U1039,Sarijadi,Jasa & Usaha Lainnya,785138.83,9239204.15,,0,1,0,340,Merah,Merah
+U1040,Sarijadi,Jasa & Usaha Lainnya,784778.23,9239252.57,5.0,2,1,0,300,Kuning,Kuning
+U1041,Sarijadi,Jasa & Usaha Lainnya,785084.7,9238763.13,5.0,212,0,0,164,Kuning,Hijau
+U1042,Sarijadi,Jasa & Usaha Lainnya,785279.88,9240052.69,4.7,32,1,0,79,Hijau,Hijau
+U1043,Sarijadi,Jasa & Usaha Lainnya,784663.09,9238880.27,5.0,31,0,0,255,Kuning,Kuning
+U1044,Sarijadi,Jasa & Usaha Lainnya,785246.9,9239494.49,5.0,31,1,0,185,Kuning,Hijau
+U1045,Sarijadi,Service & IT,785010.2,9239611.4,5.0,3,1,0,173,Kuning,Hijau
+U1046,Sarijadi,Service & IT,784709.16,9238543.62,,0,0,0,291,Kuning,Kuning
+U1047,Sarijadi,Jasa & Usaha Lainnya,784605.13,9238734.62,3.7,3,0,0,335,Merah,Merah
+U1048,Sarijadi,Service & IT,785057.51,9239812.32,,0,1,0,110,Kuning,Hijau
+U1049,Sarijadi,Service & IT,784707.55,9239270.65,,0,1,0,223,Kuning,Kuning
+U1050,Sarijadi,Service & IT,785311.21,9239935.22,4.7,91,1,0,90,Hijau,Hijau
+U1051,Sarijadi,Jasa & Usaha Lainnya,784778.12,9239252.68,4.5,57,1,0,300,Kuning,Kuning
+U1052,Sarijadi,Jasa & Usaha Lainnya,785183.57,9239071.22,4.9,57,1,0,248,Kuning,Kuning
+U1053,Sarijadi,Jasa & Usaha Lainnya,785097.29,9239109.2,4.7,50,1,0,364,Merah,Merah
+U1054,Sarijadi,Jasa & Usaha Lainnya,785057.92,9239128.67,4.4,46,1,0,379,Merah,Merah
+U1055,Sarijadi,Service & IT,785025.24,9239159.94,4.4,22,1,0,402,Merah,Merah
+U1056,Sarijadi,Jasa & Usaha Lainnya,785054.82,9239129.13,4.6,16,1,0,380,Merah,Merah
+U1057,Sarijadi,Jasa & Usaha Lainnya,785155.95,9239424.93,4.5,15,1,0,235,Kuning,Kuning
+U1058,Sarijadi,Service & IT,784710.55,9239335.04,3.9,14,1,0,197,Kuning,Kuning
+U1059,Sarijadi,Jasa & Usaha Lainnya,784917.49,9238949.61,5.0,12,0,0,371,Merah,Merah
+U1060,Sarijadi,Jasa & Usaha Lainnya,784530.79,9238546.13,3.9,7,0,0,294,Kuning,Kuning
+U1061,Sarijadi,Jasa & Usaha Lainnya,785182.96,9239737.28,5.0,5,1,0,145,Kuning,Hijau
+U1062,Sarijadi,Jasa & Usaha Lainnya,785303.51,9238774.01,4.5,4,0,0,70,Hijau,Hijau
+U1063,Sarijadi,Jasa & Usaha Lainnya,784813.5,9239270.64,3.7,3,1,0,300,Kuning,Kuning
+U1064,Sarijadi,Jasa & Usaha Lainnya,784881.93,9239204.65,4.0,3,1,0,386,Merah,Merah
+U1065,Sarijadi,Percetakan & ATK,785185.68,9238641.86,5.0,2,0,0,81,Hijau,Hijau
+U1066,Sarijadi,Jasa & Usaha Lainnya,784936.03,9239454.11,5.0,2,1,0,209,Kuning,Kuning
+U1067,Sarijadi,Jasa & Usaha Lainnya,784906.63,9239068.07,4.0,2,1,0,407,Merah,Merah
+U1068,Sarijadi,Jasa & Usaha Lainnya,784995.64,9239065.16,2.0,1,1,0,406,Merah,Merah
+U1069,Sarijadi,Jasa & Usaha Lainnya,785152.81,9239684.11,5.0,1,1,0,158,Kuning,Hijau
+U1070,Sarijadi,Service & IT,785087.35,9238927.67,,0,0,0,286,Kuning,Kuning
+U1071,Sarijadi,Jasa & Usaha Lainnya,784825.05,9239197.65,,0,1,0,346,Merah,Merah
+U1072,Sarijadi,Jasa & Usaha Lainnya,784921.34,9239212.4,,0,1,0,374,Merah,Merah
+U1073,Sarijadi,Jasa & Usaha Lainnya,784592.86,9238469.44,5.0,1,0,0,261,Kuning,Kuning
+U1074,Sarijadi,Jasa & Usaha Lainnya,784848.16,9238644.34,,0,0,0,283,Kuning,Kuning
+U1075,Sarijadi,Jasa & Usaha Lainnya,784978.57,9239119.69,,0,1,0,419,Merah,Merah
+U1076,Sarijadi,Jasa & Usaha Lainnya,784757.52,9238733.36,4.0,36,0,0,332,Merah,Merah
+U1077,Sarijadi,Jasa & Usaha Lainnya,784847.59,9240138.68,4.9,16,1,0,27,Hijau,Hijau
+U1078,Sarijadi,Jasa & Usaha Lainnya,785091.35,9238992.49,5.0,14,1,0,322,Merah,Kuning
+U1079,Sarijadi,Service & IT,784874.54,9238552.68,4.8,14,0,0,197,Kuning,Kuning
+U1080,Sarijadi,Pet Shop & Hewan,784342.33,9238461.6,4.6,9,0,0,167,Kuning,Hijau
+U1081,Sarijadi,Jasa & Usaha Lainnya,784806.55,9238598.31,4.6,12,0,0,269,Kuning,Kuning
+U1082,Sarijadi,Pet Shop & Hewan,784559.41,9238458.66,4.8,6,0,0,245,Kuning,Kuning
+U1083,Sarijadi,Jasa & Usaha Lainnya,784814.69,9239820.93,4.2,5,1,0,35,Hijau,Hijau
+U1084,Sarijadi,Jasa & Usaha Lainnya,785144.35,9239406.29,4.8,4,1,0,236,Kuning,Kuning
+U1085,Sarijadi,Jasa & Usaha Lainnya,784958.53,9239054.4,5.0,3,1,0,406,Merah,Merah
+U1086,Sarijadi,Jasa & Usaha Lainnya,784684.71,9238992.36,5.0,3,0,0,258,Kuning,Kuning
+U1087,Sarijadi,Jasa & Usaha Lainnya,784814.6,9239249.16,5.0,2,1,0,319,Merah,Kuning
+U1088,Sarijadi,Jasa & Usaha Lainnya,784435.51,9238740.4,,0,0,0,189,Kuning,Kuning
+U1089,Sarijadi,Jasa & Usaha Lainnya,784422.02,9238801.67,,0,0,0,125,Kuning,Hijau
+U1090,Sarijadi,Pet Shop & Hewan,785059.89,9239637.91,1.0,1,1,0,176,Kuning,Hijau
+U1091,Sarijadi,Jasa & Usaha Lainnya,784877.85,9239206.99,,0,1,0,381,Merah,Merah
+U1092,Sarijadi,Jasa & Usaha Lainnya,784759.63,9238592.26,,0,0,0,304,Kuning,Kuning
+U1093,Sarijadi,Jasa & Usaha Lainnya,784980.8,9239759.07,,0,1,0,103,Kuning,Hijau
+U1094,Sarijadi,Salon & Barbershop,784995.36,9240141.65,5.0,503,1,0,49,Hijau,Hijau
+U1095,Sarijadi,Jasa & Usaha Lainnya,785097.09,9239010.5,5.0,330,1,0,325,Merah,Kuning
+U1096,Sarijadi,Salon & Barbershop,785099.88,9239118.04,4.3,222,1,0,358,Merah,Merah
+U1097,Sarijadi,Jasa & Usaha Lainnya,784906.31,9239110.45,4.8,176,1,0,409,Merah,Merah
+U1098,Sarijadi,Salon & Barbershop,785130.71,9238681.66,4.4,160,0,0,110,Kuning,Hijau
+U1099,Sarijadi,Salon & Barbershop,785038.48,9238662.13,4.7,136,0,0,133,Kuning,Hijau
+U1100,Sarijadi,Jasa & Usaha Lainnya,784713.68,9238685.13,4.2,113,0,0,351,Merah,Merah
+U1101,Sarijadi,Jasa & Usaha Lainnya,785024.4,9238655.23,4.6,85,0,0,140,Kuning,Hijau
+U1102,Sarijadi,Salon & Barbershop,785151.79,9240089.24,5.0,72,1,0,77,Hijau,Hijau
+U1103,Sarijadi,Jasa & Usaha Lainnya,784907.73,9239067.07,4.6,63,1,0,406,Merah,Merah
+U1104,Sarijadi,Jasa & Usaha Lainnya,784990.01,9239149.73,4.4,63,1,0,419,Merah,Merah
+U1105,Sarijadi,Jasa & Usaha Lainnya,784766.1,9238622.1,4.6,61,0,0,302,Kuning,Kuning
+U1106,Sarijadi,Salon & Barbershop,784930.51,9238737.85,4.4,57,0,0,282,Kuning,Kuning
+U1107,Sarijadi,Salon & Barbershop,784792.11,9238812.07,3.8,56,0,0,326,Merah,Kuning
+U1108,Sarijadi,Salon & Barbershop,785155.45,9238737.63,4.3,41,0,0,127,Kuning,Hijau
+U1109,Sarijadi,Salon & Barbershop,784574.19,9238862.82,4.8,41,0,0,233,Kuning,Kuning
+U1110,Sarijadi,Salon & Barbershop,785006.83,9238617.81,4.8,40,0,0,138,Kuning,Hijau
+U1111,Sarijadi,Jasa & Usaha Lainnya,784752.62,9239261.34,5.0,31,1,0,271,Kuning,Kuning
+U1112,Sarijadi,Salon & Barbershop,785140.83,9239245.74,5.0,30,1,0,328,Merah,Kuning
+U1113,Sarijadi,Salon & Barbershop,784800.06,9238891.26,5.0,22,0,0,321,Merah,Kuning
+U1114,Sarijadi,Jasa & Usaha Lainnya,784999.31,9238659.13,4.5,21,0,0,159,Kuning,Hijau
+U1115,Sarijadi,Salon & Barbershop,784725.29,9238663.04,4.4,20,0,0,347,Merah,Merah
+U1116,Sarijadi,Salon & Barbershop,784762.01,9238787.45,4.6,19,0,0,319,Merah,Kuning
+U1117,Sarijadi,Salon & Barbershop,784771.19,9239013.14,4.9,17,0,0,347,Merah,Merah
+U1118,Sarijadi,Jasa & Usaha Lainnya,784508.24,9238630.9,3.8,17,0,0,318,Merah,Kuning
+U1119,Sarijadi,Jasa & Usaha Lainnya,785117.43,9239008.06,4.0,15,1,0,301,Kuning,Kuning
+U1120,Sarijadi,Salon & Barbershop,784541.9,9238494.28,5.0,13,0,0,267,Kuning,Kuning
+U1121,Sarijadi,Salon & Barbershop,785054.38,9239129.57,4.5,11,1,0,380,Merah,Merah
+U1122,Sarijadi,Salon & Barbershop,784778.59,9238949.91,5.0,11,0,0,304,Kuning,Kuning
+U1123,Sarijadi,Jasa & Usaha Lainnya,784846.63,9238873.08,5.0,10,0,0,318,Merah,Kuning
+U1124,Sarijadi,Jasa & Usaha Lainnya,785000.14,9239633.59,5.0,10,1,0,158,Kuning,Hijau
+U1125,Sarijadi,Salon & Barbershop,784420.74,9238481.21,4.7,10,0,0,225,Kuning,Kuning
+U1126,Sarijadi,Jasa & Usaha Lainnya,784832.87,9239007.72,5.0,10,0,0,370,Merah,Merah
+U1127,Sarijadi,Jasa & Usaha Lainnya,784802.57,9238884.94,4.3,7,0,0,324,Merah,Kuning
+U1128,Sarijadi,Salon & Barbershop,785008.06,9238620.35,4.9,7,0,0,136,Kuning,Hijau
+U1129,Sarijadi,Jasa & Usaha Lainnya,784800.12,9239024.82,5.0,6,0,0,360,Merah,Merah
+U1130,Sarijadi,Salon & Barbershop,785101.63,9239420.8,5.0,6,1,0,253,Kuning,Kuning
+U1131,Sarijadi,Jasa & Usaha Lainnya,784684.52,9239759.56,5.0,6,1,0,6,Hijau,Hijau
+U1132,Sarijadi,Salon & Barbershop,784812.47,9239019.11,4.0,5,0,0,367,Merah,Merah
+U1133,Sarijadi,Salon & Barbershop,784421.12,9238799.02,5.0,6,0,0,126,Kuning,Hijau
+U1134,Sarijadi,Salon & Barbershop,784585.49,9238867.19,5.0,5,0,0,235,Kuning,Kuning
+U1135,Sarijadi,Salon & Barbershop,784849.0,9238942.67,5.0,5,0,0,329,Merah,Kuning
+U1136,Sarijadi,Salon & Barbershop,784854.98,9238944.63,5.0,3,0,0,330,Merah,Merah
+U1137,Sarijadi,Salon & Barbershop,784802.32,9238837.58,4.0,4,0,0,324,Merah,Kuning
+U1138,Sarijadi,Jasa & Usaha Lainnya,784995.36,9240141.65,3.7,3,1,0,49,Hijau,Hijau
+U1139,Sarijadi,Jasa & Usaha Lainnya,784820.35,9239311.87,3.7,3,1,0,271,Kuning,Kuning
+U1140,Sarijadi,Jasa & Usaha Lainnya,784624.47,9238876.93,2.3,3,0,0,246,Kuning,Kuning
+U1141,Sarijadi,Salon & Barbershop,784827.05,9238891.78,5.0,3,0,0,311,Merah,Kuning
+U1142,Sarijadi,Salon & Barbershop,784552.26,9239348.95,3.5,2,1,0,100,Kuning,Hijau
+U1143,Sarijadi,Jasa & Usaha Lainnya,784994.25,9239175.82,3.0,2,1,0,404,Merah,Merah
+U1144,Sarijadi,Jasa & Usaha Lainnya,785044.15,9238975.7,5.0,66,1,0,353,Merah,Merah
+U1145,Sarijadi,Salon & Barbershop,784641.95,9238959.83,5.0,2,0,0,233,Kuning,Kuning
+U1146,Sarijadi,Salon & Barbershop,784545.6,9238790.6,5.0,2,0,0,255,Kuning,Kuning
+U1147,Sarijadi,Salon & Barbershop,784515.1,9238651.12,5.0,2,0,0,320,Merah,Kuning
+U1148,Sarijadi,Jasa & Usaha Lainnya,784889.32,9239221.32,4.0,2,1,0,380,Merah,Merah
+U1149,Sarijadi,Salon & Barbershop,784762.74,9238593.9,5.0,2,0,0,298,Kuning,Kuning
+U1150,Sarijadi,Salon & Barbershop,785083.1,9238999.17,5.0,1,1,0,333,Merah,Merah
+U1151,Sarijadi,Salon & Barbershop,785273.59,9240054.61,5.0,1,1,0,78,Hijau,Hijau
+U1152,Sarijadi,Salon & Barbershop,785225.66,9239369.67,5.0,1,1,0,208,Kuning,Kuning
+U1153,Sarijadi,Jasa & Usaha Lainnya,784331.27,9238605.08,5.0,1,0,0,184,Kuning,Hijau
+U1154,Sarijadi,Salon & Barbershop,784689.95,9239308.7,,0,1,0,195,Kuning,Kuning
+U1155,Sarijadi,Jasa & Usaha Lainnya,785001.74,9238658.34,5.0,1,0,0,153,Kuning,Hijau
+U1156,Sarijadi,Jasa & Usaha Lainnya,785165.36,9239508.31,,0,1,0,221,Kuning,Kuning
+U1157,Sarijadi,Salon & Barbershop,784975.88,9239809.44,,0,1,0,80,Hijau,Hijau
+U1158,Sarijadi,Salon & Barbershop,785051.92,9239124.28,,0,1,0,383,Merah,Merah
+U1159,Sarijadi,Salon & Barbershop,785170.69,9239410.8,,0,1,0,224,Kuning,Kuning
+U1160,Sarijadi,Jasa & Usaha Lainnya,784413.69,9238631.19,5.0,4,0,0,242,Kuning,Kuning
+U1161,Sarijadi,Service & IT,785218.35,9238712.83,4.0,78,0,0,94,Hijau,Hijau
+U1162,Sarijadi,Jasa & Usaha Lainnya,784499.98,9238924.08,2.8,71,0,0,120,Kuning,Hijau
+U1163,Sarijadi,Jasa & Usaha Lainnya,784548.64,9239211.31,4.5,50,1,0,116,Kuning,Hijau
+U1164,Sarijadi,Jasa & Usaha Lainnya,785106.77,9239287.09,4.4,40,1,0,343,Merah,Merah
+U1165,Sarijadi,Jasa & Usaha Lainnya,784540.71,9238498.49,4.8,35,0,0,270,Kuning,Kuning
+U1166,Sarijadi,Service & IT,784889.43,9238893.43,4.8,23,0,0,313,Merah,Kuning
+U1167,Sarijadi,Service & IT,785126.25,9239187.84,5.0,12,1,0,355,Merah,Merah
+U1168,Sarijadi,Service & IT,785013.52,9238915.45,5.0,11,0,0,322,Merah,Kuning
+U1169,Sarijadi,Service & IT,784819.74,9239135.49,3.3,10,1,0,359,Merah,Merah
+U1170,Sarijadi,Jasa & Usaha Lainnya,785188.75,9239088.9,4.0,8,1,0,250,Kuning,Kuning
+U1171,Sarijadi,Service & IT,785040.4,9239470.37,4.8,6,1,0,237,Kuning,Kuning
+U1172,Sarijadi,Jasa & Usaha Lainnya,784466.22,9238507.97,5.0,6,0,0,247,Kuning,Kuning
+U1173,Sarijadi,Service & IT,784833.36,9239221.4,4.8,5,1,0,343,Merah,Merah
+U1174,Sarijadi,Service & IT,784476.72,9238506.25,5.0,1,0,0,252,Kuning,Kuning
+U1175,Sarijadi,Service & IT,785077.72,9238926.17,5.0,2,0,0,291,Kuning,Kuning
+U1176,Sarijadi,Service & IT,785130.38,9239216.25,5.0,1,1,0,348,Merah,Merah
+U1177,Sarijadi,Jasa & Usaha Lainnya,784937.34,9239205.56,5.0,2,1,0,378,Merah,Merah
+U1178,Sarijadi,Service & IT,784655.9,9239003.14,,0,0,0,213,Kuning,Kuning
+U1179,Sarijadi,Jasa & Usaha Lainnya,784792.08,9238806.1,5.0,1,0,0,330,Merah,Merah
+U1180,Sarijadi,Jasa & Usaha Lainnya,784801.99,9239597.8,,0,1,0,72,Hijau,Hijau
+U1181,Sarijadi,Service & IT,785153.79,9240091.44,,0,1,0,77,Hijau,Hijau
+U1182,Sarijadi,Service & IT,785104.99,9239286.22,,0,1,0,344,Merah,Merah
+U1183,Sarijadi,Service & IT,784908.78,9238872.3,4.9,43,0,0,315,Merah,Kuning
+U1184,Sarijadi,Tanaman & Florist,785213.65,9239420.08,5.0,22,1,0,202,Kuning,Kuning
+U1185,Sarijadi,Tanaman & Florist,785136.49,9240103.26,5.0,12,1,0,69,Hijau,Hijau
+U1186,Sarijadi,Tanaman & Florist,784844.26,9238535.59,,0,0,0,203,Kuning,Kuning
+U1187,Sarijadi,Tanaman & Florist,784983.99,9239776.64,5.0,1,1,0,86,Hijau,Hijau
+U1188,Sarijadi,Jasa & Usaha Lainnya,784682.97,9239305.97,4.3,754,1,0,193,Kuning,Kuning
+U1189,Sarijadi,Jasa & Usaha Lainnya,785201.71,9240076.79,3.8,768,1,0,81,Hijau,Hijau
+U1190,Sarijadi,Toko & Retail,784608.45,9238879.57,5.0,683,0,0,243,Kuning,Kuning
+U1191,Sarijadi,Jasa & Usaha Lainnya,784768.67,9238813.19,4.3,399,0,0,328,Merah,Kuning
+U1192,Sarijadi,Jasa & Usaha Lainnya,784346.24,9238509.83,4.6,355,0,0,194,Kuning,Kuning
+U1193,Sarijadi,Jasa & Usaha Lainnya,784281.46,9238678.82,5.0,360,0,0,123,Kuning,Hijau
+U1194,Sarijadi,Jasa & Usaha Lainnya,785231.25,9240078.07,4.9,321,1,0,73,Hijau,Hijau
+U1195,Sarijadi,Jasa & Usaha Lainnya,784587.8,9238555.45,4.7,278,0,0,311,Merah,Kuning
+U1196,Sarijadi,Jasa & Usaha Lainnya,785139.03,9240101.37,4.9,202,1,0,69,Hijau,Hijau
+U1197,Sarijadi,Jasa & Usaha Lainnya,784981.48,9240152.79,4.5,199,1,0,46,Hijau,Hijau
+U1198,Sarijadi,Jasa & Usaha Lainnya,784948.62,9238671.13,4.9,176,0,0,241,Kuning,Kuning
+U1199,Sarijadi,Jasa & Usaha Lainnya,784387.36,9238506.18,3.8,165,0,0,217,Kuning,Kuning
+U1200,Sarijadi,Jasa & Usaha Lainnya,785170.52,9239522.23,4.1,157,1,0,214,Kuning,Kuning
+U1201,Sarijadi,Jasa & Usaha Lainnya,785128.29,9239566.72,4.8,150,1,0,210,Kuning,Kuning
+U1202,Sarijadi,Jasa & Usaha Lainnya,785105.6,9239152.54,4.0,144,1,0,356,Merah,Merah
+U1203,Sarijadi,Jasa & Usaha Lainnya,785172.05,9238699.36,4.7,135,0,0,108,Kuning,Hijau
+U1204,Sarijadi,Jasa & Usaha Lainnya,784734.59,9238603.57,3.9,129,0,0,321,Merah,Kuning
+U1205,Sarijadi,Jasa & Usaha Lainnya,785051.75,9238867.99,4.9,125,0,0,253,Kuning,Kuning
+U1206,Sarijadi,Jasa & Usaha Lainnya,784710.98,9238696.1,4.1,119,0,0,348,Merah,Merah
+U1207,Sarijadi,Jasa & Usaha Lainnya,784698.33,9238484.03,4.1,112,0,0,239,Kuning,Kuning
+U1208,Sarijadi,Jasa & Usaha Lainnya,784794.01,9238855.33,4.4,110,0,0,321,Merah,Kuning
+U1209,Sarijadi,Jasa & Usaha Lainnya,784527.67,9238540.83,4.0,87,0,0,289,Kuning,Kuning
+U1210,Sarijadi,Jasa & Usaha Lainnya,784860.85,9238967.06,3.5,75,0,0,372,Merah,Merah
+U1211,Sarijadi,Toko & Retail,784799.66,9238775.07,5.0,71,0,0,339,Merah,Merah
+U1212,Sarijadi,Toko & Retail,784879.47,9238994.08,4.0,70,0,0,398,Merah,Merah
+U1213,Sarijadi,Jasa & Usaha Lainnya,784437.06,9238698.23,4.5,69,0,0,217,Kuning,Kuning
+U1214,Sarijadi,Jasa & Usaha Lainnya,784974.94,9239184.12,3.5,65,1,0,400,Merah,Merah
+U1215,Sarijadi,Toko & Retail,785285.57,9239876.94,4.8,61,1,0,97,Hijau,Hijau
+U1216,Sarijadi,Jasa & Usaha Lainnya,785127.43,9239037.44,4.7,48,1,0,311,Merah,Kuning
+U1217,Sarijadi,Toko & Retail,785124.73,9239767.14,4.6,48,1,0,134,Kuning,Hijau
+U1218,Sarijadi,Jasa & Usaha Lainnya,784713.99,9238639.97,4.3,43,0,0,351,Merah,Merah
+U1219,Sarijadi,Jasa & Usaha Lainnya,784775.77,9238775.09,5.0,40,0,0,334,Merah,Merah
+U1220,Sarijadi,Jasa & Usaha Lainnya,784519.5,9238564.0,4.2,38,0,0,300,Kuning,Kuning
+U1221,Sarijadi,Jasa & Usaha Lainnya,784889.87,9239199.96,4.6,37,1,0,387,Merah,Merah
+U1222,Sarijadi,Toko & Retail,784895.96,9238811.73,4.8,29,0,0,304,Kuning,Kuning
+U1223,Sarijadi,Toko & Retail,784697.61,9238616.71,3.8,29,0,0,344,Merah,Merah
+U1224,Sarijadi,Jasa & Usaha Lainnya,785164.62,9239391.68,3.8,28,1,0,230,Kuning,Kuning
+U1225,Sarijadi,Jasa & Usaha Lainnya,785000.6,9238796.12,4.8,27,0,0,249,Kuning,Kuning
+U1226,Sarijadi,Toko & Retail,784804.28,9239201.74,5.0,25,1,0,331,Merah,Merah
+U1227,Sarijadi,Jasa & Usaha Lainnya,784997.45,9239175.58,4.7,25,1,0,405,Merah,Merah
+U1228,Sarijadi,Jasa & Usaha Lainnya,785185.68,9238641.64,4.7,24,0,0,81,Hijau,Hijau
+U1229,Sarijadi,Jasa & Usaha Lainnya,784993.91,9239154.58,4.8,25,1,0,412,Merah,Merah
+U1230,Sarijadi,Toko & Retail,785058.81,9238885.22,4.5,23,0,0,279,Kuning,Kuning
+U1231,Sarijadi,Jasa & Usaha Lainnya,784613.08,9238568.04,4.5,24,0,0,323,Merah,Kuning
+U1232,Sarijadi,Toko & Retail,784978.24,9238750.09,4.3,23,0,0,252,Kuning,Kuning
+U1233,Sarijadi,Toko & Retail,784707.76,9239166.41,4.8,23,1,0,284,Kuning,Kuning
+U1234,Sarijadi,Jasa & Usaha Lainnya,785129.0,9239308.99,4.4,22,1,0,331,Merah,Merah
+U1235,Sarijadi,Jasa & Usaha Lainnya,785141.25,9239673.33,5.0,3,1,0,161,Kuning,Hijau
+U1236,Sarijadi,Toko & Retail,784499.23,9238660.72,3.7,19,0,0,313,Merah,Kuning
+U1237,Sarijadi,Jasa & Usaha Lainnya,784705.21,9239349.34,5.0,20,1,0,188,Kuning,Hijau
+U1238,Sarijadi,Toko & Retail,784897.02,9239049.64,5.0,19,1,0,404,Merah,Merah
+U1239,Sarijadi,Jasa & Usaha Lainnya,784826.43,9239228.63,4.9,19,1,0,335,Merah,Merah
+U1240,Sarijadi,Toko & Retail,784721.9,9238936.94,4.6,17,0,0,279,Kuning,Kuning
+U1241,Sarijadi,Jasa & Usaha Lainnya,784645.98,9238475.9,5.0,16,0,0,257,Kuning,Kuning
+U1242,Sarijadi,Toko & Retail,784591.05,9238871.69,5.0,15,0,0,234,Kuning,Kuning
+U1243,Sarijadi,Toko & Retail,785234.89,9238744.95,4.6,15,0,0,94,Hijau,Hijau
+U1244,Sarijadi,Jasa & Usaha Lainnya,784778.31,9238590.94,5.0,15,0,0,276,Kuning,Kuning
+U1245,Sarijadi,Jasa & Usaha Lainnya,785172.67,9239736.9,4.5,14,1,0,147,Kuning,Hijau
+U1246,Sarijadi,Jasa & Usaha Lainnya,784878.28,9239225.69,4.3,14,1,0,372,Merah,Merah
+U1247,Sarijadi,Jasa & Usaha Lainnya,785021.61,9239369.66,4.8,13,1,0,342,Merah,Merah
+U1248,Sarijadi,Toko & Retail,784965.09,9239921.49,4.5,13,1,0,63,Hijau,Hijau
+U1249,Sarijadi,Jasa & Usaha Lainnya,785082.89,9238941.52,3.5,36,0,0,299,Kuning,Kuning
+U1250,Sarijadi,Jasa & Usaha Lainnya,784726.04,9239315.7,4.3,12,1,0,209,Kuning,Kuning
+U1251,Sarijadi,Toko & Retail,784476.43,9238617.35,4.7,11,0,0,280,Kuning,Kuning
+U1252,Sarijadi,Jasa & Usaha Lainnya,784313.05,9238465.52,5.0,12,0,0,140,Kuning,Hijau
+U1253,Sarijadi,Tanaman & Florist,784762.53,9238863.58,4.8,11,0,0,312,Merah,Kuning
+U1254,Sarijadi,Jasa & Usaha Lainnya,784344.96,9238457.05,4.5,11,0,0,168,Kuning,Hijau
+U1255,Sarijadi,Jasa & Usaha Lainnya,784966.11,9238675.13,4.4,10,0,0,232,Kuning,Kuning
+U1256,Sarijadi,Jasa & Usaha Lainnya,784689.1,9239131.1,5.0,10,0,0,272,Kuning,Kuning
+U1257,Sarijadi,Jasa & Usaha Lainnya,784851.58,9239113.85,5.0,9,1,0,367,Merah,Merah
+U1258,Sarijadi,Jasa & Usaha Lainnya,785119.85,9239621.1,4.8,9,1,0,187,Kuning,Hijau
+U1259,Sarijadi,Toko & Retail,784924.26,9239158.16,4.5,8,1,0,397,Merah,Merah
+U1260,Sarijadi,Jasa & Usaha Lainnya,784983.99,9239776.64,5.0,8,1,0,86,Hijau,Hijau
+U1261,Sarijadi,Jasa & Usaha Lainnya,784763.5,9239392.3,4.5,8,1,0,189,Kuning,Kuning
+U1262,Sarijadi,Jasa & Usaha Lainnya,784991.53,9239943.03,5.0,8,1,0,80,Hijau,Hijau
+U1263,Sarijadi,Toko & Retail,785283.03,9239877.72,4.1,7,1,0,99,Hijau,Hijau
+U1264,Sarijadi,Jasa & Usaha Lainnya,784905.06,9239064.32,4.4,8,1,0,407,Merah,Merah
+U1265,Sarijadi,Jasa & Usaha Lainnya,785125.57,9239246.71,4.6,7,1,0,339,Merah,Merah
+U1266,Sarijadi,Jasa & Usaha Lainnya,784977.48,9239162.63,5.0,7,1,0,416,Merah,Merah
+U1267,Sarijadi,Toko & Retail,784621.34,9238931.62,5.0,7,0,0,227,Kuning,Kuning
+U1268,Sarijadi,Toko & Retail,784583.78,9239104.0,4.5,6,0,0,144,Kuning,Hijau
+U1269,Sarijadi,Jasa & Usaha Lainnya,784785.07,9238839.66,4.3,6,0,0,329,Merah,Kuning
+U1270,Sarijadi,Jasa & Usaha Lainnya,785165.36,9239508.31,4.3,6,1,0,221,Kuning,Kuning
+U1271,Sarijadi,Jasa & Usaha Lainnya,784897.02,9239049.64,5.0,6,1,0,404,Merah,Merah
+U1272,Sarijadi,Jasa & Usaha Lainnya,785170.45,9239037.99,4.0,6,1,0,245,Kuning,Kuning
+U1273,Sarijadi,Jasa & Usaha Lainnya,785039.61,9239404.31,5.0,6,1,0,306,Kuning,Kuning
+U1274,Sarijadi,Jasa & Usaha Lainnya,784906.72,9239474.63,4.5,6,1,0,164,Kuning,Hijau
+U1275,Sarijadi,Toko & Retail,784864.0,9239017.95,4.6,5,0,0,383,Merah,Merah
+U1276,Sarijadi,Jasa & Usaha Lainnya,785221.08,9240079.12,5.0,5,1,0,75,Hijau,Hijau
+U1277,Sarijadi,Toko & Retail,784568.73,9238630.02,4.4,5,0,0,371,Merah,Merah
+U1278,Sarijadi,Toko & Retail,784561.54,9238443.71,4.6,5,0,0,235,Kuning,Kuning
+U1279,Sarijadi,Jasa & Usaha Lainnya,784640.8,9238664.16,5.0,5,0,0,375,Merah,Merah
+U1280,Sarijadi,Toko & Retail,784572.16,9238444.1,4.0,5,0,0,241,Kuning,Kuning
+U1281,Sarijadi,Toko & Retail,784656.56,9238468.32,4.2,5,0,0,243,Kuning,Kuning
+U1282,Sarijadi,Toko & Retail,784744.66,9238768.95,4.0,5,0,0,324,Merah,Kuning
+U1283,Sarijadi,Toko & Retail,784952.62,9238696.01,4.6,5,0,0,255,Kuning,Kuning
+U1284,Sarijadi,Jasa & Usaha Lainnya,784929.63,9238759.1,4.0,4,0,0,292,Kuning,Kuning
+U1285,Sarijadi,Jasa & Usaha Lainnya,784796.47,9238511.5,2.0,4,0,0,204,Kuning,Kuning
+U1286,Sarijadi,Jasa & Usaha Lainnya,784901.12,9239378.61,4.5,4,1,0,283,Kuning,Kuning
+U1287,Sarijadi,Jasa & Usaha Lainnya,785217.38,9239291.7,4.8,4,1,0,268,Kuning,Kuning
+U1288,Sarijadi,Toko & Retail,785116.83,9239101.79,5.0,4,1,0,341,Merah,Merah
+U1289,Sarijadi,Jasa & Usaha Lainnya,785079.48,9239189.2,4.0,4,1,0,370,Merah,Merah
+U1290,Sarijadi,Jasa & Usaha Lainnya,784616.24,9238457.58,5.0,4,0,0,247,Kuning,Kuning
+U1291,Sarijadi,Toko & Retail,784868.23,9238551.06,5.0,4,0,0,202,Kuning,Kuning
+U1292,Sarijadi,Jasa & Usaha Lainnya,784807.81,9239262.26,5.0,4,1,0,302,Kuning,Kuning
+U1293,Sarijadi,Jasa & Usaha Lainnya,785007.02,9238652.89,5.0,4,0,0,150,Kuning,Hijau
+U1294,Sarijadi,Jasa & Usaha Lainnya,784812.02,9238791.38,4.5,4,0,0,327,Merah,Kuning
+U1295,Sarijadi,Jasa & Usaha Lainnya,784945.25,9239195.01,4.8,4,1,0,389,Merah,Merah
+U1296,Sarijadi,Toko & Retail,785009.07,9239771.31,5.0,4,1,0,103,Kuning,Hijau
+U1297,Sarijadi,Jasa & Usaha Lainnya,785121.25,9239512.54,5.0,4,1,0,226,Kuning,Kuning
+U1298,Sarijadi,Jasa & Usaha Lainnya,785084.59,9239686.14,5.0,4,1,0,152,Kuning,Hijau
+U1299,Sarijadi,Jasa & Usaha Lainnya,784278.34,9238632.58,1.7,3,0,0,141,Kuning,Hijau
+U1300,Sarijadi,Jasa & Usaha Lainnya,784566.34,9239027.52,5.0,3,0,0,113,Kuning,Hijau
+U1301,Sarijadi,Jasa & Usaha Lainnya,784984.88,9240147.24,5.0,3,1,0,48,Hijau,Hijau
+U1302,Sarijadi,Jasa & Usaha Lainnya,785171.61,9239519.01,4.7,3,1,0,212,Kuning,Kuning
+U1303,Sarijadi,Jasa & Usaha Lainnya,785011.43,9238916.46,5.0,3,0,0,322,Merah,Kuning
+U1304,Sarijadi,Jasa & Usaha Lainnya,784960.84,9239132.4,5.0,3,1,0,425,Merah,Merah
+U1305,Sarijadi,Toko & Retail,784988.43,9238918.35,5.0,3,0,0,320,Merah,Kuning
+U1306,Sarijadi,Jasa & Usaha Lainnya,784702.77,9238793.85,5.0,3,0,0,309,Merah,Kuning
+U1307,Sarijadi,Toko & Retail,784609.4,9238479.86,4.7,3,0,0,259,Kuning,Kuning
+U1308,Sarijadi,Jasa & Usaha Lainnya,784924.1,9239232.19,5.0,3,1,0,384,Merah,Merah
+U1309,Sarijadi,Jasa & Usaha Lainnya,784806.66,9238514.54,5.0,3,0,0,199,Kuning,Kuning
+U1310,Sarijadi,Toko & Retail,784784.3,9238592.57,5.0,3,0,0,271,Kuning,Kuning
+U1311,Sarijadi,Jasa & Usaha Lainnya,785060.27,9238888.2,3.7,3,0,0,282,Kuning,Kuning
+U1312,Sarijadi,Jasa & Usaha Lainnya,784640.67,9239070.06,5.0,3,0,0,207,Kuning,Kuning
+U1313,Sarijadi,Jasa & Usaha Lainnya,784344.57,9238425.74,4.7,3,0,0,147,Kuning,Hijau
+U1314,Sarijadi,Jasa & Usaha Lainnya,784669.14,9239345.66,4.7,3,1,0,163,Kuning,Hijau
+U1315,Sarijadi,Jasa & Usaha Lainnya,785113.33,9239684.65,4.7,3,1,0,153,Kuning,Hijau
+U1316,Sarijadi,Jasa & Usaha Lainnya,784745.19,9238581.16,5.0,3,0,0,306,Kuning,Kuning
+U1317,Sarijadi,Jasa & Usaha Lainnya,785266.83,9240052.65,5.0,3,1,0,80,Hijau,Hijau
+U1318,Sarijadi,Toko & Retail,784648.43,9238972.19,5.0,3,0,0,225,Kuning,Kuning
+U1319,Sarijadi,Jasa & Usaha Lainnya,784449.13,9238743.1,5.0,3,0,0,196,Kuning,Kuning
+U1320,Sarijadi,Jasa & Usaha Lainnya,784721.39,9238657.75,5.0,2,0,0,351,Merah,Merah
+U1321,Sarijadi,Jasa & Usaha Lainnya,785209.3,9239411.8,5.0,2,1,0,209,Kuning,Kuning
+U1322,Sarijadi,Jasa & Usaha Lainnya,784523.64,9238512.19,4.5,2,0,0,276,Kuning,Kuning
+U1323,Sarijadi,Toko & Retail,784587.69,9238556.0,3.0,2,0,0,311,Merah,Kuning
+U1324,Sarijadi,Jasa & Usaha Lainnya,784932.69,9238835.88,5.0,2,0,0,310,Merah,Kuning
+U1325,Sarijadi,Jasa & Usaha Lainnya,785097.78,9239015.69,4.5,2,1,0,330,Merah,Merah
+U1326,Sarijadi,Jasa & Usaha Lainnya,785127.09,9239179.64,5.0,2,1,0,354,Merah,Merah
+U1327,Sarijadi,Jasa & Usaha Lainnya,784559.71,9238883.92,5.0,2,0,0,212,Kuning,Kuning
+U1328,Sarijadi,Toko & Retail,784917.62,9239425.22,5.0,2,1,0,238,Kuning,Kuning
+U1329,Sarijadi,Jasa & Usaha Lainnya,784494.62,9238422.39,5.0,1,0,0,208,Kuning,Kuning
+U1330,Sarijadi,Jasa & Usaha Lainnya,784929.57,9239528.84,5.0,2,1,0,153,Kuning,Hijau
+U1331,Sarijadi,Jasa & Usaha Lainnya,784668.96,9239333.27,5.0,2,1,0,170,Kuning,Hijau
+U1332,Sarijadi,Jasa & Usaha Lainnya,784559.08,9238480.8,5.0,2,0,0,262,Kuning,Kuning
+U1333,Sarijadi,Jasa & Usaha Lainnya,784533.8,9238427.82,4.5,2,0,0,222,Kuning,Kuning
+U1334,Sarijadi,Jasa & Usaha Lainnya,784517.64,9238650.66,5.0,2,0,0,323,Merah,Kuning
+U1335,Sarijadi,Jasa & Usaha Lainnya,784368.29,9238641.73,4.5,2,0,0,196,Kuning,Kuning
+U1336,Sarijadi,Jasa & Usaha Lainnya,784749.26,9238760.96,5.0,2,0,0,330,Merah,Merah
+U1337,Sarijadi,Toko & Retail,784997.49,9239039.69,3.0,2,1,0,399,Merah,Merah
+U1338,Sarijadi,Jasa & Usaha Lainnya,785083.58,9239868.73,5.0,2,1,0,119,Kuning,Hijau
+U1339,Sarijadi,Jasa & Usaha Lainnya,785077.43,9239178.47,5.0,2,1,0,370,Merah,Merah
+U1340,Sarijadi,Jasa & Usaha Lainnya,784628.35,9238979.49,5.0,2,0,0,202,Kuning,Kuning
+U1341,Sarijadi,Jasa & Usaha Lainnya,785235.65,9239459.13,5.0,2,1,0,194,Kuning,Kuning
+U1342,Sarijadi,Jasa & Usaha Lainnya,784887.67,9239202.62,5.0,1,1,0,383,Merah,Merah
+U1343,Sarijadi,Toko & Retail,785038.84,9239160.53,4.0,1,1,0,390,Merah,Merah
+U1344,Sarijadi,Jasa & Usaha Lainnya,785166.16,9239391.23,5.0,1,1,0,229,Kuning,Kuning
+U1345,Sarijadi,Jasa & Usaha Lainnya,784547.69,9238439.25,5.0,1,0,0,233,Kuning,Kuning
+U1346,Sarijadi,Jasa & Usaha Lainnya,784974.01,9239669.36,5.0,1,1,0,134,Kuning,Hijau
+U1347,Sarijadi,Jasa & Usaha Lainnya,784629.62,9238519.04,5.0,1,0,0,290,Kuning,Kuning
+U1348,Sarijadi,Jasa & Usaha Lainnya,784801.99,9239597.8,5.0,1,1,0,72,Hijau,Hijau
+U1349,Sarijadi,Jasa & Usaha Lainnya,784801.16,9239238.94,5.0,1,1,0,307,Merah,Kuning
+U1350,Sarijadi,Jasa & Usaha Lainnya,785229.6,9239465.48,5.0,1,1,0,198,Kuning,Kuning
+U1351,Sarijadi,Jasa & Usaha Lainnya,784692.94,9239597.62,5.0,1,1,0,39,Hijau,Hijau
+U1352,Sarijadi,Jasa & Usaha Lainnya,784680.45,9238818.76,2.0,1,0,0,294,Kuning,Kuning
+U1353,Sarijadi,Jasa & Usaha Lainnya,784922.33,9238575.67,5.0,1,0,0,186,Kuning,Hijau
+U1354,Sarijadi,Jasa & Usaha Lainnya,784545.02,9238436.83,5.0,1,0,0,230,Kuning,Kuning
+U1355,Sarijadi,Jasa & Usaha Lainnya,784891.04,9240053.35,5.0,1,1,0,36,Hijau,Hijau
+U1356,Sarijadi,Jasa & Usaha Lainnya,785114.83,9239264.14,5.0,1,1,0,341,Merah,Merah
+U1357,Sarijadi,Toko & Retail,784498.58,9238664.71,5.0,1,0,0,310,Merah,Kuning
+U1358,Sarijadi,Jasa & Usaha Lainnya,785061.24,9239191.62,5.0,1,1,0,381,Merah,Merah
+U1359,Sarijadi,Toko & Retail,784739.78,9238683.88,5.0,1,0,0,342,Merah,Merah
+U1360,Sarijadi,Jasa & Usaha Lainnya,784631.92,9238841.59,5.0,1,0,0,262,Kuning,Kuning
+U1361,Sarijadi,Jasa & Usaha Lainnya,784979.64,9239810.64,5.0,1,1,0,82,Hijau,Hijau
+U1362,Sarijadi,Jasa & Usaha Lainnya,785248.78,9239493.7,5.0,1,1,0,184,Kuning,Hijau
+U1363,Sarijadi,Jasa & Usaha Lainnya,785012.01,9239783.46,5.0,1,1,0,101,Kuning,Hijau
+U1364,Sarijadi,Jasa & Usaha Lainnya,785136.5,9239385.75,5.0,1,1,0,244,Kuning,Kuning
+U1365,Sarijadi,Jasa & Usaha Lainnya,785024.91,9238811.81,5.0,1,0,0,235,Kuning,Kuning
+U1366,Sarijadi,Jasa & Usaha Lainnya,785209.72,9239264.85,3.0,1,1,0,275,Kuning,Kuning
+U1367,Sarijadi,Toko & Retail,784603.51,9238454.55,5.0,1,0,0,249,Kuning,Kuning
+U1368,Sarijadi,Jasa & Usaha Lainnya,784569.36,9238849.79,4.0,1,0,0,234,Kuning,Kuning
+U1369,Sarijadi,Makanan,784792.24,9238855.45,4.6,5,0,0,320,Merah,Kuning
+U1370,Sarijadi,Toko & Retail,784791.71,9239270.09,4.0,1,1,0,290,Kuning,Kuning
+U1371,Sarijadi,Jasa & Usaha Lainnya,785163.79,9239094.68,5.0,1,1,0,286,Kuning,Kuning
+U1372,Sarijadi,Jasa & Usaha Lainnya,784721.39,9238657.75,4.0,1,0,0,351,Merah,Merah
+U1373,Sarijadi,Jasa & Usaha Lainnya,784429.64,9238409.9,5.0,1,0,0,186,Kuning,Hijau
+U1374,Sarijadi,Jasa & Usaha Lainnya,784950.24,9239198.86,5.0,1,1,0,385,Merah,Merah
+U1375,Sarijadi,Kos & Penginapan,784936.34,9239512.76,5.0,1,1,0,156,Kuning,Hijau
+U1376,Sarijadi,Toko & Retail,784770.0,9238504.34,5.0,1,0,0,213,Kuning,Kuning
+U1377,Sarijadi,Toko & Retail,784531.05,9238593.6,5.0,1,0,0,317,Merah,Kuning
+U1378,Sarijadi,Jasa & Usaha Lainnya,784422.7,9238414.36,5.0,1,0,0,185,Kuning,Hijau
+U1379,Sarijadi,Jasa & Usaha Lainnya,785210.06,9239267.28,5.0,1,1,0,274,Kuning,Kuning
+U1380,Sarijadi,Jasa & Usaha Lainnya,784280.97,9238670.19,5.0,1,0,0,129,Kuning,Hijau
+U1381,Sarijadi,Jasa & Usaha Lainnya,784833.98,9239398.0,5.0,2,1,0,222,Kuning,Kuning
+U1382,Sarijadi,Jasa & Usaha Lainnya,784498.11,9238515.1,5.0,1,0,0,268,Kuning,Kuning
+U1383,Sarijadi,Jasa & Usaha Lainnya,784768.38,9238798.81,5.0,1,0,0,323,Merah,Kuning
+U1384,Sarijadi,Toko & Retail,785064.59,9239648.18,5.0,1,1,0,170,Kuning,Hijau
+U1385,Sarijadi,Toko & Retail,785132.46,9239108.57,5.0,1,1,0,325,Merah,Kuning
+U1386,Sarijadi,Jasa & Usaha Lainnya,784940.68,9238962.54,5.0,1,0,0,368,Merah,Merah
+U1387,Sarijadi,Jasa & Usaha Lainnya,785159.74,9239492.74,5.0,1,1,0,223,Kuning,Kuning
+U1388,Sarijadi,Jasa & Usaha Lainnya,785063.94,9239117.24,5.0,1,1,0,372,Merah,Merah
+U1389,Sarijadi,Jasa & Usaha Lainnya,785120.71,9239493.17,5.0,1,1,0,236,Kuning,Kuning
+U1390,Sarijadi,Jasa & Usaha Lainnya,784770.4,9239257.04,,0,1,0,293,Kuning,Kuning
+U1391,Sarijadi,Jasa & Usaha Lainnya,785119.35,9238974.41,5.0,1,1,0,276,Kuning,Kuning
+U1392,Sarijadi,Jasa & Usaha Lainnya,785020.51,9239370.66,,0,1,0,340,Merah,Merah
+U1393,Sarijadi,Jasa & Usaha Lainnya,785192.65,9239114.66,,0,1,0,251,Kuning,Kuning
+U1394,Sarijadi,Jasa & Usaha Lainnya,784806.78,9238598.42,,0,0,0,269,Kuning,Kuning
+U1395,Sarijadi,Jasa & Usaha Lainnya,784826.2,9239041.84,,0,0,0,360,Merah,Merah
+U1396,Sarijadi,Jasa & Usaha Lainnya,785341.45,9240026.47,,0,1,0,82,Hijau,Hijau
+U1397,Sarijadi,Jasa & Usaha Lainnya,785031.49,9239643.6,,0,1,0,168,Kuning,Hijau
+U1398,Sarijadi,Jasa & Usaha Lainnya,785088.61,9239673.5,,0,1,0,154,Kuning,Hijau
+U1399,Sarijadi,Jasa & Usaha Lainnya,784525.4,9238653.5,,0,0,0,339,Merah,Merah
+U1400,Sarijadi,Jasa & Usaha Lainnya,785064.48,9239156.96,,0,1,0,376,Merah,Merah
+U1401,Sarijadi,Jasa & Usaha Lainnya,784551.68,9238461.03,,0,0,0,244,Kuning,Kuning
+U1402,Sarijadi,Jasa & Usaha Lainnya,785276.95,9239918.81,,0,1,0,95,Hijau,Hijau
+U1403,Sarijadi,Jasa & Usaha Lainnya,785219.43,9239301.64,,0,1,0,268,Kuning,Kuning
+U1404,Sarijadi,Jasa & Usaha Lainnya,785102.83,9238967.53,,0,1,0,296,Kuning,Kuning
+U1405,Sarijadi,Jasa & Usaha Lainnya,784944.91,9239194.79,,0,1,0,389,Merah,Merah
+U1406,Sarijadi,Toko & Retail,784849.61,9239220.64,,0,1,0,357,Merah,Merah
+U1407,Sarijadi,Jasa & Usaha Lainnya,784382.29,9238754.97,,0,0,0,119,Kuning,Hijau
+U1408,Sarijadi,Jasa & Usaha Lainnya,784949.68,9238786.54,,0,0,0,273,Kuning,Kuning
+U1409,Sarijadi,Jasa & Usaha Lainnya,785085.57,9238987.21,,0,1,0,326,Merah,Kuning
+U1410,Sarijadi,Jasa & Usaha Lainnya,784480.07,9239251.07,4.0,8,1,0,76,Hijau,Hijau
+U1411,Sarijadi,Jasa & Usaha Lainnya,785085.14,9239193.48,,0,1,0,374,Merah,Merah
+U1412,Sarijadi,Jasa & Usaha Lainnya,784663.04,9239301.54,,0,1,0,175,Kuning,Hijau
+U1413,Sarijadi,Jasa & Usaha Lainnya,784507.35,9238443.56,,0,0,0,227,Kuning,Kuning
+U1414,Sarijadi,Jasa & Usaha Lainnya,785307.31,9238823.34,,0,0,0,82,Hijau,Hijau
+U1415,Sarijadi,Toko & Retail,785060.47,9239211.98,,0,1,0,386,Merah,Merah
+U1416,Sarijadi,Jasa & Usaha Lainnya,784858.17,9238551.33,,0,0,0,209,Kuning,Kuning
+U1417,Sarijadi,Jasa & Usaha Lainnya,785141.57,9239404.31,,0,1,0,238,Kuning,Kuning
+U1418,Sarijadi,Jasa & Usaha Lainnya,784946.35,9239193.56,,0,1,0,394,Merah,Merah
+U1419,Sarijadi,Jasa & Usaha Lainnya,784805.15,9239240.47,,0,1,0,307,Merah,Kuning
+U1420,Sarijadi,Jasa & Usaha Lainnya,784974.47,9238871.17,,0,0,0,284,Kuning,Kuning
+U1421,Sarijadi,Toko & Retail,785142.86,9239621.86,,0,1,0,186,Kuning,Hijau
+U1422,Sarijadi,Jasa & Usaha Lainnya,784829.17,9238936.8,,0,0,0,322,Merah,Kuning
+U1423,Sarijadi,Toko & Retail,785073.33,9239629.65,,0,1,0,182,Kuning,Hijau
+U1424,Sarijadi,Jasa & Usaha Lainnya,784984.7,9239518.69,,0,1,0,188,Kuning,Hijau
+U1425,Sarijadi,Jasa & Usaha Lainnya,784770.96,9238765.49,,0,0,0,330,Merah,Merah
+U1426,Sarijadi,Jasa & Usaha Lainnya,785046.25,9239652.15,,0,1,0,161,Kuning,Hijau
+U1427,Sarijadi,Jasa & Usaha Lainnya,785030.52,9239647.7,,0,1,0,163,Kuning,Hijau
+U1428,Sarijadi,Jasa & Usaha Lainnya,784686.78,9238823.81,,0,0,0,286,Kuning,Kuning
+U1429,Sarijadi,Jasa & Usaha Lainnya,785091.82,9238996.36,,0,1,0,321,Merah,Kuning
+U1430,Sarijadi,Toko & Retail,784431.68,9238685.54,,0,0,0,219,Kuning,Kuning
+U1431,Sarijadi,Jasa & Usaha Lainnya,785126.71,9239766.47,,0,1,0,135,Kuning,Hijau
+U1432,Sarijadi,Jasa & Usaha Lainnya,785219.43,9239301.64,,0,1,0,268,Kuning,Kuning
+U1433,Sarijadi,Toko & Retail,784523.38,9238442.81,,0,0,0,227,Kuning,Kuning
+U1434,Sarijadi,Toko & Retail,784989.28,9238767.74,,0,0,0,256,Kuning,Kuning
+U1435,Sarijadi,Jasa & Usaha Lainnya,785291.77,9239878.67,,0,1,0,94,Hijau,Hijau
+U1436,Sarijadi,Toko & Retail,784589.98,9238468.57,,0,0,0,261,Kuning,Kuning
+U1437,Sarijadi,Jasa & Usaha Lainnya,784506.89,9238707.04,,0,0,0,276,Kuning,Kuning
+U1438,Sarijadi,Jasa & Usaha Lainnya,785132.35,9239048.59,,0,1,0,304,Kuning,Kuning
+U1439,Sarijadi,Jasa & Usaha Lainnya,784905.06,9239064.32,,0,1,0,407,Merah,Merah
+U1440,Sarijadi,Toko & Retail,784710.38,9238810.41,,0,0,0,300,Kuning,Kuning
+U1441,Sarijadi,Jasa & Usaha Lainnya,784955.51,9239786.31,,0,1,0,84,Hijau,Hijau
+U1442,Sarijadi,Jasa & Usaha Lainnya,785043.55,9239644.2,,0,1,0,166,Kuning,Hijau
+U1443,Sarijadi,Jasa & Usaha Lainnya,785143.57,9239016.66,,0,1,0,269,Kuning,Kuning
+U1444,Sarijadi,Toko & Retail,785050.08,9239685.11,,0,1,0,152,Kuning,Hijau
+U1445,Sarijadi,Jasa & Usaha Lainnya,784794.83,9239130.97,,0,1,0,345,Merah,Merah
+U1446,Sarijadi,Jasa & Usaha Lainnya,784527.1,9238949.17,,0,0,0,123,Kuning,Hijau
+U1447,Sarijadi,Jasa & Usaha Lainnya,785007.54,9239549.11,,0,1,0,196,Kuning,Kuning
+U1448,Sarijadi,Jasa & Usaha Lainnya,785041.32,9239598.51,,0,1,0,192,Kuning,Kuning
+U1449,Sarijadi,Jasa & Usaha Lainnya,785003.31,9239052.39,,0,1,0,400,Merah,Merah
+U1450,Sarijadi,Jasa & Usaha Lainnya,784875.77,9239519.5,5.0,5,1,0,124,Kuning,Hijau
+U1451,Sarijadi,Jasa & Usaha Lainnya,784670.48,9238733.49,,0,0,0,343,Merah,Merah
+U1452,Sarijadi,Jasa & Usaha Lainnya,785128.7,9239786.49,5.0,15,1,0,127,Kuning,Hijau
+U1453,Sukarasa,Jasa & Usaha Lainnya,785365.23,9239615.46,4.9,179,1,0,106,Kuning,Kuning
+U1454,Sukarasa,Jasa & Usaha Lainnya,785199.91,9239065.6,5.0,95,1,0,234,Kuning,Merah
+U1455,Sukarasa,Service & IT,785198.19,9239526.29,4.7,20,1,0,200,Kuning,Merah
+U1456,Sukarasa,Jasa & Usaha Lainnya,785918.69,9239830.47,4.8,17,2,0,122,Kuning,Merah
+U1457,Sukarasa,Fashion & Penjahit,785817.5,9238930.8,4.8,17,2,0,79,Hijau,Kuning
+U1458,Sukarasa,Jasa & Usaha Lainnya,785669.73,9239703.89,4.7,12,2,0,113,Kuning,Merah
+U1459,Sukarasa,Jasa & Usaha Lainnya,785912.55,9239103.8,4.8,9,2,0,70,Hijau,Hijau
+U1460,Sukarasa,Jasa & Usaha Lainnya,785643.5,9238923.22,5.0,10,2,0,90,Hijau,Kuning
+U1461,Sukarasa,Fashion & Penjahit,786292.71,9239356.71,4.3,6,2,0,39,Hijau,Hijau
+U1462,Sukarasa,Jasa & Usaha Lainnya,786272.32,9239023.07,5.0,6,2,0,67,Hijau,Hijau
+U1463,Sukarasa,Fashion & Penjahit,785762.91,9240022.42,4.4,5,2,0,109,Kuning,Kuning
+U1464,Sukarasa,Fashion & Penjahit,785834.06,9239988.73,5.0,4,2,0,110,Kuning,Kuning
+U1465,Sukarasa,Fashion & Penjahit,785661.5,9239880.0,3.7,3,2,0,137,Kuning,Merah
+U1466,Sukarasa,Fashion & Penjahit,785785.07,9240009.24,5.0,3,2,0,111,Kuning,Kuning
+U1467,Sukarasa,Jasa & Usaha Lainnya,785713.99,9239729.99,5.0,2,2,0,122,Kuning,Merah
+U1468,Sukarasa,Fashion & Penjahit,786079.17,9239116.29,5.0,2,2,0,113,Kuning,Merah
+U1469,Sukarasa,Fashion & Penjahit,786053.95,9239605.99,5.0,2,2,0,63,Hijau,Hijau
+U1470,Sukarasa,Fashion & Penjahit,785670.06,9239498.84,5.0,2,2,0,106,Kuning,Kuning
+U1471,Sukarasa,Jasa & Usaha Lainnya,785917.24,9239827.49,5.0,1,2,0,126,Kuning,Merah
+U1472,Sukarasa,Jasa & Usaha Lainnya,785366.15,9239910.25,5.0,1,1,0,80,Hijau,Kuning
+U1473,Sukarasa,Service & IT,785872.99,9239048.02,5.0,11,2,0,68,Hijau,Hijau
+U1474,Sukarasa,Fashion & Penjahit,786254.42,9239659.46,3.0,1,2,0,50,Hijau,Hijau
+U1475,Sukarasa,Fashion & Penjahit,786284.32,9239134.99,5.0,1,2,0,70,Hijau,Hijau
+U1476,Sukarasa,Jasa & Usaha Lainnya,786268.68,9238985.13,5.0,1,2,0,63,Hijau,Hijau
+U1477,Sukarasa,Jasa & Usaha Lainnya,785348.8,9239133.96,,0,1,0,131,Kuning,Merah
+U1478,Sukarasa,Jasa & Usaha Lainnya,785617.52,9239948.95,,0,2,0,120,Kuning,Merah
+U1479,Sukarasa,Fashion & Penjahit,785810.05,9240006.78,,0,2,0,111,Kuning,Kuning
+U1480,Sukarasa,Fashion & Penjahit,785724.17,9239935.43,,0,2,0,131,Kuning,Merah
+U1481,Sukarasa,Jasa & Usaha Lainnya,785769.86,9239404.79,,0,2,0,79,Hijau,Kuning
+U1482,Sukarasa,Fashion & Penjahit,785544.72,9239205.27,,0,2,0,83,Hijau,Kuning
+U1483,Sukarasa,Fashion & Penjahit,785795.11,9240004.65,,0,2,0,110,Kuning,Kuning
+U1484,Sukarasa,Fashion & Penjahit,785926.05,9239697.97,,0,2,0,98,Hijau,Kuning
+U1485,Sukarasa,Jasa & Usaha Lainnya,785964.71,9239933.69,,0,2,0,94,Hijau,Kuning
+U1486,Sukarasa,Fashion & Penjahit,786032.32,9239572.57,,0,2,0,65,Hijau,Hijau
+U1487,Sukarasa,Fashion & Penjahit,785715.36,9239921.09,,0,2,0,134,Kuning,Merah
+U1488,Sukarasa,Service & IT,786252.56,9239580.57,,0,2,0,43,Hijau,Hijau
+U1489,Sukarasa,Fashion & Penjahit,785692.98,9239913.8,,0,2,0,138,Kuning,Merah
+U1490,Sukarasa,Fashion & Penjahit,785799.05,9239466.38,,0,2,0,93,Hijau,Kuning
+U1491,Sukarasa,Service & IT,786286.08,9239419.37,4.3,12,2,0,36,Hijau,Hijau
+U1492,Sukarasa,Jasa & Usaha Lainnya,785583.03,9239602.44,4.9,10,2,0,98,Hijau,Kuning
+U1493,Sukarasa,Kos & Penginapan,786038.69,9239706.88,4.8,8,2,0,86,Hijau,Kuning
+U1494,Sukarasa,Jasa & Usaha Lainnya,785671.24,9239860.47,5.0,7,2,0,140,Kuning,Merah
+U1495,Sukarasa,Jasa & Usaha Lainnya,785705.19,9239696.84,5.0,5,2,0,118,Kuning,Merah
+U1496,Sukarasa,Kos & Penginapan,785434.01,9238815.47,4.6,5,1,0,80,Hijau,Kuning
+U1497,Sukarasa,Service & IT,785479.46,9240023.84,5.0,4,2,0,98,Hijau,Kuning
+U1498,Sukarasa,Jasa & Usaha Lainnya,785640.65,9239521.79,4.8,4,2,0,109,Kuning,Kuning
+U1499,Sukarasa,Kos & Penginapan,785293.03,9239004.13,4.8,4,1,0,132,Kuning,Merah
+U1500,Sukarasa,Jasa & Usaha Lainnya,785269.17,9239480.75,5.0,3,1,0,176,Kuning,Merah
+U1501,Sukarasa,Kos & Penginapan,785742.81,9239536.29,5.0,3,2,0,110,Kuning,Kuning
+U1502,Sukarasa,Service & IT,785611.22,9240031.87,3.7,3,2,0,99,Hijau,Kuning
+U1503,Sukarasa,Jasa & Usaha Lainnya,785725.74,9239509.27,5.0,2,2,0,103,Kuning,Kuning
+U1504,Sukarasa,Jasa & Usaha Lainnya,785704.37,9239708.46,5.0,2,2,0,118,Kuning,Merah
+U1505,Sukarasa,Jasa & Usaha Lainnya,785506.5,9239665.71,4.5,2,2,0,84,Hijau,Kuning
+U1506,Sukarasa,Jasa & Usaha Lainnya,785572.71,9240007.18,5.0,1,2,0,104,Kuning,Kuning
+U1507,Sukarasa,Jasa & Usaha Lainnya,785684.79,9239973.82,3.0,1,2,0,119,Kuning,Merah
+U1508,Sukarasa,Jasa & Usaha Lainnya,786288.41,9239093.91,4.5,21,2,0,68,Hijau,Hijau
+U1509,Sukarasa,Jasa & Usaha Lainnya,785675.1,9239859.45,4.0,1,2,0,141,Kuning,Merah
+U1510,Sukarasa,Jasa & Usaha Lainnya,786312.96,9239359.25,,0,2,0,39,Hijau,Hijau
+U1511,Sukarasa,Jasa & Usaha Lainnya,785608.49,9239362.62,5.0,1,2,0,85,Hijau,Kuning
+U1512,Sukarasa,Kos & Penginapan,785636.05,9239426.65,,0,2,0,92,Hijau,Kuning
+U1513,Sukarasa,Service & IT,785572.29,9239089.27,,0,2,0,83,Hijau,Kuning
+U1514,Sukarasa,Kos & Penginapan,785660.38,9239100.08,,0,2,0,86,Hijau,Kuning
+U1515,Sukarasa,Jasa & Usaha Lainnya,785290.38,9239662.23,,0,1,0,132,Kuning,Merah
+U1516,Sukarasa,Jasa & Usaha Lainnya,785989.59,9238992.51,5.0,1053,2,0,73,Hijau,Kuning
+U1517,Sukarasa,Jasa & Usaha Lainnya,785896.19,9239493.74,4.6,755,2,0,78,Hijau,Kuning
+U1518,Sukarasa,Service & IT,786203.31,9239206.8,4.3,303,2,0,83,Hijau,Kuning
+U1519,Sukarasa,Jasa & Usaha Lainnya,785679.71,9239587.54,5.0,30,2,0,105,Kuning,Kuning
+U1520,Sukarasa,Jasa & Usaha Lainnya,785670.82,9239701.12,5.0,11,2,0,113,Kuning,Merah
+U1521,Sukarasa,Jasa & Usaha Lainnya,786065.67,9239808.87,5.0,5,2,0,96,Hijau,Kuning
+U1522,Sukarasa,Jasa & Usaha Lainnya,785679.84,9239119.45,4.7,3,2,0,87,Hijau,Kuning
+U1523,Sukarasa,Jasa & Usaha Lainnya,786023.41,9239643.78,5.0,1,2,0,68,Hijau,Hijau
+U1524,Sukarasa,"Keuangan, Legal & Konsultan",785210.73,9239022.61,,0,1,0,208,Kuning,Merah
+U1525,Sukarasa,Jasa & Usaha Lainnya,785684.09,9239988.1,5.0,1,2,0,113,Kuning,Merah
+U1526,Sukarasa,Jasa & Usaha Lainnya,786288.3,9239095.46,,0,2,0,68,Hijau,Hijau
+U1527,Sukarasa,Service & IT,786287.83,9239396.57,5.0,4,2,0,36,Hijau,Hijau
+U1528,Sukarasa,Jasa & Usaha Lainnya,785656.11,9238882.43,4.6,206,2,0,88,Hijau,Kuning
+U1529,Sukarasa,Service & IT,785644.67,9239508.49,2.3,45,2,0,106,Kuning,Kuning
+U1530,Sukarasa,Service & IT,785608.19,9240023.37,2.9,72,2,0,100,Kuning,Kuning
+U1531,Sukarasa,Service & IT,785368.09,9239634.26,5.0,16,1,0,95,Hijau,Kuning
+U1532,Sukarasa,Service & IT,785355.23,9239997.62,4.5,8,1,0,85,Hijau,Kuning
+U1533,Sukarasa,Jasa & Usaha Lainnya,786121.13,9239859.03,4.3,6,2,0,81,Hijau,Kuning
+U1534,Sukarasa,Laundry,786033.4,9239731.36,4.9,609,2,0,85,Hijau,Kuning
+U1535,Sukarasa,Service & IT,786302.88,9239071.7,5.0,2,2,0,66,Hijau,Hijau
+U1536,Sukarasa,Service & IT,785679.43,9239718.23,5.0,2,2,0,115,Kuning,Merah
+U1537,Sukarasa,Service & IT,785577.15,9239088.58,5.0,1,2,0,83,Hijau,Kuning
+U1538,Sukarasa,Service & IT,785244.36,9239331.72,,0,1,0,206,Kuning,Merah
+U1539,Sukarasa,Service & IT,785997.52,9239723.15,,0,2,0,86,Hijau,Kuning
+U1540,Sukarasa,Jasa & Usaha Lainnya,785980.48,9239925.19,4.7,358,2,0,89,Hijau,Kuning
+U1541,Sukarasa,Jasa & Usaha Lainnya,785236.57,9239548.32,4.9,223,1,0,182,Kuning,Merah
+U1542,Sukarasa,Jasa & Usaha Lainnya,785590.18,9238982.6,5.0,344,2,0,87,Hijau,Kuning
+U1543,Sukarasa,Jasa & Usaha Lainnya,785950.54,9238969.81,4.6,124,2,0,69,Hijau,Hijau
+U1544,Sukarasa,Jasa & Usaha Lainnya,785377.3,9239618.83,5.0,97,1,0,87,Hijau,Kuning
+U1545,Sukarasa,Jasa & Usaha Lainnya,786069.4,9239885.98,4.0,3,2,0,82,Hijau,Kuning
+U1546,Sukarasa,Jasa & Usaha Lainnya,785669.26,9239925.1,4.6,38,2,0,132,Kuning,Merah
+U1547,Sukarasa,Jasa & Usaha Lainnya,785699.12,9239617.75,4.4,36,2,0,113,Kuning,Merah
+U1548,Sukarasa,Jasa & Usaha Lainnya,786103.69,9239354.63,5.0,3,2,0,49,Hijau,Hijau
+U1549,Sukarasa,Jasa & Usaha Lainnya,785590.87,9239068.8,,0,2,0,79,Hijau,Kuning
+U1550,Sukarasa,Jasa & Usaha Lainnya,785222.1,9239264.23,4.9,67,1,0,260,Kuning,Merah
+U1551,Sukarasa,Jasa & Usaha Lainnya,785668.21,9239464.44,4.5,2,2,0,95,Hijau,Kuning
+U1552,Sukarasa,Kesehatan & Apotek,785976.48,9238981.73,,0,2,0,73,Hijau,Kuning
+U1553,Sukarasa,"Keuangan, Legal & Konsultan",786176.6,9239176.52,5.0,167,2,0,88,Hijau,Kuning
+U1554,Sukarasa,"Keuangan, Legal & Konsultan",785363.65,9239425.91,5.0,2,1,0,128,Kuning,Merah
+U1555,Sukarasa,Jasa & Usaha Lainnya,785544.98,9239111.54,,0,2,0,83,Hijau,Kuning
+U1556,Sukarasa,Kos & Penginapan,785556.65,9238814.14,4.1,1573,2,0,71,Hijau,Hijau
+U1557,Sukarasa,Kos & Penginapan,785884.14,9238962.53,4.7,1547,2,0,62,Hijau,Hijau
+U1558,Sukarasa,Kos & Penginapan,785736.61,9239311.02,4.5,322,2,0,74,Hijau,Kuning
+U1559,Sukarasa,Kos & Penginapan,785456.68,9239266.61,4.9,248,1,0,89,Hijau,Kuning
+U1560,Sukarasa,Kos & Penginapan,786282.99,9238951.19,4.3,58,2,0,56,Hijau,Hijau
+U1561,Sukarasa,Jasa & Usaha Lainnya,786049.79,9239633.45,4.4,35,2,0,63,Hijau,Hijau
+U1562,Sukarasa,Kos & Penginapan,786247.19,9239610.58,4.0,30,2,0,48,Hijau,Hijau
+U1563,Sukarasa,Jasa & Usaha Lainnya,785727.94,9239548.21,4.8,28,2,0,107,Kuning,Kuning
+U1564,Sukarasa,Jasa & Usaha Lainnya,786315.98,9239324.6,4.5,25,2,0,44,Hijau,Hijau
+U1565,Sukarasa,Kos & Penginapan,785877.38,9239961.49,4.4,23,2,0,107,Kuning,Kuning
+U1566,Sukarasa,Jasa & Usaha Lainnya,786011.77,9239555.75,5.0,16,2,0,67,Hijau,Hijau
+U1567,Sukarasa,Jasa & Usaha Lainnya,785223.66,9239635.81,5.0,6,1,0,168,Kuning,Merah
+U1568,Sukarasa,Jasa & Usaha Lainnya,785238.17,9238962.37,4.6,12,1,0,157,Kuning,Merah
+U1569,Sukarasa,Jasa & Usaha Lainnya,785991.79,9239562.72,5.0,12,2,0,65,Hijau,Hijau
+U1570,Sukarasa,Kos & Penginapan,786240.27,9239292.36,4.3,88,2,0,56,Hijau,Hijau
+U1571,Sukarasa,Jasa & Usaha Lainnya,785236.85,9239353.89,4.9,7,1,0,208,Kuning,Merah
+U1572,Sukarasa,Jasa & Usaha Lainnya,785252.04,9239402.17,5.0,8,1,0,190,Kuning,Merah
+U1573,Sukarasa,Jasa & Usaha Lainnya,786211.33,9239686.8,5.0,5,2,0,70,Hijau,Hijau
+U1574,Sukarasa,Jasa & Usaha Lainnya,786281.22,9238951.09,3.8,4,2,0,56,Hijau,Hijau
+U1575,Sukarasa,Jasa & Usaha Lainnya,786030.86,9239589.07,3.0,3,2,0,62,Hijau,Hijau
+U1576,Sukarasa,Kos & Penginapan,785262.13,9238914.22,4.7,3,1,0,141,Kuning,Merah
+U1577,Sukarasa,Jasa & Usaha Lainnya,785676.75,9239100.21,4.7,3,2,0,90,Hijau,Kuning
+U1578,Sukarasa,Kos & Penginapan,785451.79,9238791.58,4.0,3,1,0,70,Hijau,Hijau
+U1579,Sukarasa,Jasa & Usaha Lainnya,785222.31,9239077.88,5.0,3,1,0,224,Kuning,Merah
+U1580,Sukarasa,Jasa & Usaha Lainnya,785699.61,9239913.43,5.0,3,2,0,136,Kuning,Merah
+U1581,Sukarasa,Jasa & Usaha Lainnya,786282.99,9238951.19,5.0,2,2,0,56,Hijau,Hijau
+U1582,Sukarasa,Jasa & Usaha Lainnya,785605.29,9239978.34,4.3,15,2,0,115,Kuning,Merah
+U1583,Sukarasa,Jasa & Usaha Lainnya,785994.73,9239575.54,5.0,1,2,0,63,Hijau,Hijau
+U1584,Sukarasa,Kos & Penginapan,785992.09,9239659.44,5.0,1,2,0,68,Hijau,Hijau
+U1585,Sukarasa,Service & IT,785435.89,9239286.42,,0,1,0,88,Hijau,Kuning
+U1586,Sukarasa,Kos & Penginapan,786057.37,9239725.92,,0,2,0,88,Hijau,Kuning
+U1587,Sukarasa,Jasa & Usaha Lainnya,786003.74,9239727.43,4.0,1,2,0,86,Hijau,Kuning
+U1588,Sukarasa,Kos & Penginapan,785411.87,9238811.49,4.8,26,1,0,74,Hijau,Kuning
+U1589,Sukarasa,Jasa & Usaha Lainnya,785300.49,9239014.93,,0,1,0,131,Kuning,Merah
+U1590,Sukarasa,Jasa & Usaha Lainnya,785309.27,9239514.62,4.5,18,1,0,153,Kuning,Merah
+U1591,Sukarasa,Jasa & Usaha Lainnya,786245.69,9239659.84,,0,2,0,53,Hijau,Hijau
+U1592,Sukarasa,Jasa & Usaha Lainnya,786289.06,9239193.94,,0,2,0,74,Hijau,Kuning
+U1593,Sukarasa,Jasa & Usaha Lainnya,785968.15,9239650.27,,0,2,0,69,Hijau,Hijau
+U1594,Sukarasa,Jasa & Usaha Lainnya,785453.36,9238815.14,,0,1,0,76,Hijau,Kuning
+U1595,Sukarasa,Kos & Penginapan,786020.42,9239315.24,,0,2,0,35,Hijau,Hijau
+U1596,Sukarasa,Jasa & Usaha Lainnya,785296.9,9239249.66,,0,1,0,197,Kuning,Merah
+U1597,Sukarasa,Jasa & Usaha Lainnya,785646.86,9240016.3,5.0,389,2,0,101,Kuning,Kuning
+U1598,Sukarasa,Jasa & Usaha Lainnya,785679.71,9239587.54,5.0,187,2,0,105,Kuning,Kuning
+U1599,Sukarasa,Laundry,785937.41,9239937.49,5.0,75,2,0,104,Kuning,Kuning
+U1600,Sukarasa,Laundry,785590.49,9239079.54,4.9,57,2,0,81,Hijau,Kuning
+U1601,Sukarasa,Laundry,785592.46,9239219.4,5.0,33,2,0,85,Hijau,Kuning
+U1602,Sukarasa,Laundry,786287.36,9239246.96,4.1,19,2,0,57,Hijau,Hijau
+U1603,Sukarasa,Laundry,786117.58,9239877.2,4.9,13,2,0,75,Hijau,Kuning
+U1604,Sukarasa,Jasa & Usaha Lainnya,785325.45,9239437.74,5.0,10,1,0,146,Kuning,Merah
+U1605,Sukarasa,Laundry,786031.27,9239909.76,2.4,10,2,0,76,Hijau,Kuning
+U1606,Sukarasa,Laundry,785738.38,9238983.13,4.7,6,2,0,107,Kuning,Kuning
+U1607,Sukarasa,Jasa & Usaha Lainnya,785949.49,9238980.44,5.0,3,2,0,71,Hijau,Hijau
+U1608,Sukarasa,Laundry,785679.5,9239732.61,5.0,3,2,0,119,Kuning,Merah
+U1609,Sukarasa,Laundry,785198.86,9239528.27,3.7,6,1,0,201,Kuning,Merah
+U1610,Sukarasa,Laundry,785567.49,9240043.95,5.0,3,2,0,104,Kuning,Kuning
+U1611,Sukarasa,Laundry,786044.23,9239852.48,5.0,1,2,0,91,Hijau,Kuning
+U1612,Sukarasa,Laundry,785584.15,9239156.04,5.0,1,2,0,82,Hijau,Kuning
+U1613,Sukarasa,Laundry,785211.55,9239070.52,,0,1,0,223,Kuning,Merah
+U1614,Sukarasa,Jasa & Usaha Lainnya,786035.46,9239315.38,,0,2,0,36,Hijau,Hijau
+U1615,Sukarasa,Laundry,786077.69,9239332.53,,0,2,0,43,Hijau,Hijau
+U1616,Sukarasa,Makanan,785203.49,9239074.55,4.5,1468,1,0,232,Kuning,Merah
+U1617,Sukarasa,Jasa & Usaha Lainnya,785566.11,9238763.85,4.5,6300,2,0,52,Hijau,Hijau
+U1618,Sukarasa,Jasa & Usaha Lainnya,785539.75,9239739.79,3.2,19,2,0,98,Hijau,Kuning
+U1619,Sukarasa,Jasa & Usaha Lainnya,785986.3,9239897.61,4.4,807,2,0,92,Hijau,Kuning
+U1620,Sukarasa,Jasa & Usaha Lainnya,785972.74,9238985.96,4.9,5548,2,0,73,Hijau,Kuning
+U1621,Sukarasa,Jasa & Usaha Lainnya,785966.3,9238919.04,4.6,796,2,0,66,Hijau,Hijau
+U1622,Sukarasa,Jasa & Usaha Lainnya,785596.6,9239270.39,4.3,630,2,0,76,Hijau,Kuning
+U1623,Sukarasa,Jasa & Usaha Lainnya,786256.24,9238975.24,4.3,588,2,0,65,Hijau,Hijau
+U1624,Sukarasa,Jasa & Usaha Lainnya,785605.59,9240032.57,4.6,514,2,0,101,Kuning,Kuning
+U1625,Sukarasa,Jasa & Usaha Lainnya,785932.1,9238954.75,4.5,585,2,0,63,Hijau,Hijau
+U1626,Sukarasa,Jasa & Usaha Lainnya,785567.36,9238852.7,4.2,461,2,0,84,Hijau,Kuning
+U1627,Sukarasa,Jasa & Usaha Lainnya,786287.81,9239718.15,4.9,395,2,0,41,Hijau,Hijau
+U1628,Sukarasa,Jasa & Usaha Lainnya,785993.53,9238945.34,4.7,364,2,0,70,Hijau,Hijau
+U1629,Sukarasa,Jasa & Usaha Lainnya,785587.44,9239088.63,3.2,337,2,0,82,Hijau,Kuning
+U1630,Sukarasa,Jasa & Usaha Lainnya,786248.46,9238986.79,4.4,310,2,0,67,Hijau,Hijau
+U1631,Sukarasa,Jasa & Usaha Lainnya,786054.83,9239726.05,4.7,330,2,0,89,Hijau,Kuning
+U1632,Sukarasa,Makanan,785361.38,9240030.56,4.3,229,1,0,88,Hijau,Kuning
+U1633,Sukarasa,Jasa & Usaha Lainnya,786095.21,9239892.92,4.7,290,2,0,78,Hijau,Kuning
+U1634,Sukarasa,Jasa & Usaha Lainnya,785685.59,9239712.44,4.5,221,2,0,117,Kuning,Merah
+U1635,Sukarasa,Jasa & Usaha Lainnya,785370.54,9240025.76,4.5,173,1,0,87,Hijau,Kuning
+U1636,Sukarasa,Jasa & Usaha Lainnya,785491.33,9240051.22,5.0,114,2,0,86,Hijau,Kuning
+U1637,Sukarasa,Jasa & Usaha Lainnya,785612.99,9239991.14,4.1,90,2,0,112,Kuning,Kuning
+U1638,Sukarasa,Jasa & Usaha Lainnya,785315.09,9239854.75,4.7,86,1,0,94,Hijau,Kuning
+U1639,Sukarasa,Jasa & Usaha Lainnya,785950.82,9238981.98,5.0,78,2,0,71,Hijau,Hijau
+U1640,Sukarasa,Makanan,785492.34,9240054.2,4.6,67,2,0,85,Hijau,Kuning
+U1641,Sukarasa,Makanan,785657.2,9239124.99,3.0,55,2,0,87,Hijau,Kuning
+U1642,Sukarasa,Jasa & Usaha Lainnya,786287.47,9238982.37,3.9,50,2,0,63,Hijau,Hijau
+U1643,Sukarasa,Jasa & Usaha Lainnya,785353.81,9239406.6,4.7,50,1,0,126,Kuning,Merah
+U1644,Sukarasa,Jasa & Usaha Lainnya,785581.54,9239162.91,4.9,46,2,0,82,Hijau,Kuning
+U1645,Sukarasa,Jasa & Usaha Lainnya,785691.02,9239326.87,4.4,46,2,0,80,Hijau,Kuning
+U1646,Sukarasa,Makanan,785677.85,9238874.13,4.7,42,2,0,87,Hijau,Kuning
+U1647,Sukarasa,Jasa & Usaha Lainnya,786218.93,9239029.11,4.6,37,2,0,78,Hijau,Kuning
+U1648,Sukarasa,Makanan,785810.86,9239481.59,4.7,34,2,0,93,Hijau,Kuning
+U1649,Sukarasa,Jasa & Usaha Lainnya,786275.38,9239813.71,5.0,35,2,0,47,Hijau,Hijau
+U1650,Sukarasa,Makanan,785236.36,9239364.85,4.4,34,1,0,203,Kuning,Merah
+U1651,Sukarasa,Jasa & Usaha Lainnya,785556.72,9239032.47,4.0,33,2,0,80,Hijau,Kuning
+U1652,Sukarasa,Jasa & Usaha Lainnya,785630.6,9238890.54,4.9,36,2,0,89,Hijau,Kuning
+U1653,Sukarasa,Jasa & Usaha Lainnya,785694.43,9239487.2,4.8,32,2,0,102,Kuning,Kuning
+U1654,Sukarasa,Jasa & Usaha Lainnya,785203.49,9239074.55,4.6,32,1,0,232,Kuning,Merah
+U1655,Sukarasa,Makanan,785592.95,9239188.53,4.6,31,2,0,85,Hijau,Kuning
+U1656,Sukarasa,Jasa & Usaha Lainnya,786039.93,9239895.55,4.7,28,2,0,82,Hijau,Kuning
+U1657,Sukarasa,Jasa & Usaha Lainnya,786130.86,9239021.07,4.5,26,2,0,102,Kuning,Kuning
+U1658,Sukarasa,Jasa & Usaha Lainnya,786054.11,9239818.45,4.3,26,2,0,96,Hijau,Kuning
+U1659,Sukarasa,Jasa & Usaha Lainnya,785624.33,9239940.84,4.8,26,2,0,123,Kuning,Merah
+U1660,Sukarasa,Makanan,786050.13,9239736.58,4.7,26,2,0,88,Hijau,Kuning
+U1661,Sukarasa,Jasa & Usaha Lainnya,786150.23,9239309.78,4.7,24,2,0,54,Hijau,Hijau
+U1662,Sukarasa,Jasa & Usaha Lainnya,785898.47,9239956.18,3.1,24,2,0,106,Kuning,Kuning
+U1663,Sukarasa,Jasa & Usaha Lainnya,785680.23,9239559.32,4.6,21,2,0,105,Kuning,Kuning
+U1664,Sukarasa,Jasa & Usaha Lainnya,785925.46,9238975.48,4.5,21,2,0,64,Hijau,Hijau
+U1665,Sukarasa,Makanan,785795.86,9240001.44,5.0,20,2,0,111,Kuning,Kuning
+U1666,Sukarasa,Makanan,785281.18,9239637.27,4.7,20,1,0,147,Kuning,Merah
+U1667,Sukarasa,Makanan,785597.03,9239061.8,5.0,18,2,0,79,Hijau,Kuning
+U1668,Sukarasa,Jasa & Usaha Lainnya,786080.44,9238961.69,4.7,18,2,0,94,Hijau,Kuning
+U1669,Sukarasa,Jasa & Usaha Lainnya,785570.15,9239921.54,4.9,18,2,0,121,Kuning,Merah
+U1670,Sukarasa,Makanan,786268.69,9238985.9,3.9,17,2,0,63,Hijau,Hijau
+U1671,Sukarasa,Makanan,785709.87,9239989.95,4.4,17,2,0,116,Kuning,Merah
+U1672,Sukarasa,Makanan,786110.42,9238922.47,4.5,17,2,0,84,Hijau,Kuning
+U1673,Sukarasa,Jasa & Usaha Lainnya,785703.65,9239985.45,4.1,17,2,0,116,Kuning,Merah
+U1674,Sukarasa,Jasa & Usaha Lainnya,785639.57,9239362.78,3.9,16,2,0,86,Hijau,Kuning
+U1675,Sukarasa,Jasa & Usaha Lainnya,785754.56,9240013.39,3.7,16,2,0,110,Kuning,Kuning
+U1676,Sukarasa,Makanan,785695.15,9239660.16,4.7,15,2,0,116,Kuning,Merah
+U1677,Sukarasa,Jasa & Usaha Lainnya,785581.18,9238954.54,4.3,15,2,0,89,Hijau,Kuning
+U1678,Sukarasa,Jasa & Usaha Lainnya,786290.34,9238982.13,4.2,15,2,0,62,Hijau,Hijau
+U1679,Sukarasa,Jasa & Usaha Lainnya,785649.03,9239763.1,5.0,15,2,0,122,Kuning,Merah
+U1680,Sukarasa,Jasa & Usaha Lainnya,786019.74,9239434.21,5.0,13,2,0,48,Hijau,Hijau
+U1681,Sukarasa,Jasa & Usaha Lainnya,785629.91,9239007.29,5.0,13,2,0,82,Hijau,Kuning
+U1682,Sukarasa,Jasa & Usaha Lainnya,786172.58,9239067.87,4.5,1211,2,0,91,Hijau,Kuning
+U1683,Sukarasa,Jasa & Usaha Lainnya,785260.96,9239291.35,5.0,13,1,0,224,Kuning,Merah
+U1684,Sukarasa,Jasa & Usaha Lainnya,785836.7,9239985.84,3.4,12,2,0,112,Kuning,Kuning
+U1685,Sukarasa,Jasa & Usaha Lainnya,785900.05,9239961.48,2.3,12,2,0,103,Kuning,Kuning
+U1686,Sukarasa,Jasa & Usaha Lainnya,785716.95,9240011.6,3.8,12,2,0,107,Kuning,Kuning
+U1687,Sukarasa,Jasa & Usaha Lainnya,785695.6,9239928.39,5.0,11,2,0,134,Kuning,Merah
+U1688,Sukarasa,Jasa & Usaha Lainnya,786184.14,9239017.01,5.0,11,2,0,93,Hijau,Kuning
+U1689,Sukarasa,Jasa & Usaha Lainnya,785660.42,9239986.9,4.2,11,2,0,113,Kuning,Merah
+U1690,Sukarasa,Makanan,785200.79,9239064.71,3.6,10,1,0,234,Kuning,Merah
+U1691,Sukarasa,Jasa & Usaha Lainnya,785201.61,9239196.17,4.8,10,1,0,287,Kuning,Merah
+U1692,Sukarasa,Jasa & Usaha Lainnya,785962.89,9238922.16,4.4,10,2,0,66,Hijau,Hijau
+U1693,Sukarasa,Jasa & Usaha Lainnya,785656.25,9239563.32,5.0,9,2,0,107,Kuning,Kuning
+U1694,Sukarasa,Jasa & Usaha Lainnya,785556.53,9238956.56,3.5,8,2,0,91,Hijau,Kuning
+U1695,Sukarasa,Jasa & Usaha Lainnya,785234.23,9238949.23,3.4,8,1,0,160,Kuning,Merah
+U1696,Sukarasa,Jasa & Usaha Lainnya,785586.57,9239561.81,4.1,8,2,0,104,Kuning,Kuning
+U1697,Sukarasa,Makanan,786283.96,9239845.87,5.0,8,2,0,38,Hijau,Hijau
+U1698,Sukarasa,Makanan,785574.86,9239053.18,5.0,8,2,0,79,Hijau,Kuning
+U1699,Sukarasa,Jasa & Usaha Lainnya,786294.13,9238987.65,4.8,8,2,0,62,Hijau,Hijau
+U1700,Sukarasa,Jasa & Usaha Lainnya,785729.57,9239664.62,4.7,7,2,0,119,Kuning,Merah
+U1701,Sukarasa,Makanan,786224.74,9239651.76,4.6,8,2,0,63,Hijau,Hijau
+U1702,Sukarasa,Jasa & Usaha Lainnya,785559.98,9238981.11,4.8,6,2,0,91,Hijau,Kuning
+U1703,Sukarasa,Jasa & Usaha Lainnya,785678.62,9239937.0,5.0,6,2,0,129,Kuning,Merah
+U1704,Sukarasa,Jasa & Usaha Lainnya,785795.2,9240001.55,5.0,5,2,0,111,Kuning,Kuning
+U1705,Sukarasa,Jasa & Usaha Lainnya,785610.93,9239628.74,4.8,5,2,0,110,Kuning,Kuning
+U1706,Sukarasa,Jasa & Usaha Lainnya,785794.09,9240001.45,5.0,5,2,0,110,Kuning,Kuning
+U1707,Sukarasa,Jasa & Usaha Lainnya,785570.37,9239082.53,3.2,5,2,0,82,Hijau,Kuning
+U1708,Sukarasa,Makanan,785549.09,9238950.18,4.8,5,2,0,91,Hijau,Kuning
+U1709,Sukarasa,Jasa & Usaha Lainnya,785330.4,9238819.13,4.5,4,0,0,81,Hijau,Kuning
+U1710,Sukarasa,Jasa & Usaha Lainnya,785951.6,9239717.75,5.0,1,2,0,96,Hijau,Kuning
+U1711,Sukarasa,Jasa & Usaha Lainnya,785291.63,9239851.23,5.0,4,1,0,97,Hijau,Kuning
+U1712,Sukarasa,Jasa & Usaha Lainnya,785627.33,9240024.59,5.0,4,2,0,101,Kuning,Kuning
+U1713,Sukarasa,Jasa & Usaha Lainnya,786198.36,9239232.72,4.8,4,2,0,69,Hijau,Hijau
+U1714,Sukarasa,Jasa & Usaha Lainnya,785678.54,9239882.78,2.3,4,2,0,138,Kuning,Merah
+U1715,Sukarasa,Jasa & Usaha Lainnya,786289.69,9238983.02,4.3,4,2,0,63,Hijau,Hijau
+U1716,Sukarasa,Jasa & Usaha Lainnya,785803.08,9239474.88,5.0,3,2,0,95,Hijau,Kuning
+U1717,Sukarasa,Makanan,786302.12,9239134.01,5.0,3,2,0,69,Hijau,Hijau
+U1718,Sukarasa,Makanan,786043.8,9239752.33,5.0,3,2,0,91,Hijau,Kuning
+U1719,Sukarasa,Jasa & Usaha Lainnya,786248.29,9239425.89,4.7,3,2,0,38,Hijau,Hijau
+U1720,Sukarasa,Jasa & Usaha Lainnya,785893.02,9239419.07,5.0,3,2,0,56,Hijau,Hijau
+U1721,Sukarasa,Jasa & Usaha Lainnya,785893.96,9239960.41,5.0,3,2,0,108,Kuning,Kuning
+U1722,Sukarasa,Makanan,786152.95,9239342.19,5.0,3,2,0,47,Hijau,Hijau
+U1723,Sukarasa,Jasa & Usaha Lainnya,785622.55,9239446.42,4.3,3,2,0,95,Hijau,Kuning
+U1724,Sukarasa,Makanan,785483.76,9240041.52,3.0,2,2,0,88,Hijau,Kuning
+U1725,Sukarasa,Makanan,785960.8,9239211.44,5.0,2,2,0,56,Hijau,Hijau
+U1726,Sukarasa,Jasa & Usaha Lainnya,785574.52,9239052.18,5.0,2,2,0,79,Hijau,Kuning
+U1727,Sukarasa,Jasa & Usaha Lainnya,785236.28,9239371.16,4.0,2,1,0,202,Kuning,Merah
+U1728,Sukarasa,Jasa & Usaha Lainnya,786139.17,9239043.71,5.0,2,2,0,103,Kuning,Kuning
+U1729,Sukarasa,Makanan,785563.27,9239058.0,5.0,2,2,0,79,Hijau,Kuning
+U1730,Sukarasa,Makanan,785598.61,9239273.26,5.0,2,2,0,77,Hijau,Kuning
+U1731,Sukarasa,Jasa & Usaha Lainnya,785623.77,9239938.85,5.0,2,2,0,123,Kuning,Merah
+U1732,Sukarasa,Jasa & Usaha Lainnya,785753.89,9239457.89,5.0,2,2,0,91,Hijau,Kuning
+U1733,Sukarasa,Makanan,785535.21,9238878.66,3.0,2,2,0,86,Hijau,Kuning
+U1734,Sukarasa,Jasa & Usaha Lainnya,785635.91,9239441.59,5.0,2,2,0,91,Hijau,Kuning
+U1735,Sukarasa,Makanan,785741.25,9239841.72,5.0,2,2,0,147,Kuning,Merah
+U1736,Sukarasa,Makanan,786288.3,9239095.46,5.0,2,2,0,68,Hijau,Hijau
+U1737,Sukarasa,Makanan,786097.78,9239898.22,2.0,2,2,0,76,Hijau,Kuning
+U1738,Sukarasa,Jasa & Usaha Lainnya,785587.37,9239014.27,5.0,2,2,0,77,Hijau,Kuning
+U1739,Sukarasa,Jasa & Usaha Lainnya,785678.78,9239987.35,3.5,2,2,0,114,Kuning,Merah
+U1740,Sukarasa,Jasa & Usaha Lainnya,785926.96,9239661.89,5.0,2,2,0,87,Hijau,Kuning
+U1741,Sukarasa,Jasa & Usaha Lainnya,785838.62,9239787.86,5.0,2,2,0,153,Kuning,Merah
+U1742,Sukarasa,Jasa & Usaha Lainnya,786293.31,9239754.3,5.0,1,2,0,41,Hijau,Hijau
+U1743,Sukarasa,Jasa & Usaha Lainnya,785890.11,9239083.9,5.0,1,2,0,72,Hijau,Kuning
+U1744,Sukarasa,Jasa & Usaha Lainnya,785801.73,9240003.29,4.0,1,2,0,113,Kuning,Merah
+U1745,Sukarasa,Makanan,785707.66,9240011.76,5.0,1,2,0,107,Kuning,Kuning
+U1746,Sukarasa,Jasa & Usaha Lainnya,785747.36,9239498.09,5.0,1,2,0,100,Kuning,Kuning
+U1747,Sukarasa,Makanan,785885.85,9239727.62,1.0,1,2,0,125,Kuning,Merah
+U1748,Sukarasa,Jasa & Usaha Lainnya,785608.22,9239556.94,1.0,1,2,0,106,Kuning,Kuning
+U1749,Sukarasa,Jasa & Usaha Lainnya,785699.33,9239677.4,5.0,1,2,0,117,Kuning,Merah
+U1750,Sukarasa,Makanan,786168.45,9239550.59,5.0,1,2,0,61,Hijau,Hijau
+U1751,Sukarasa,Jasa & Usaha Lainnya,785283.82,9239367.47,5.0,1,1,0,171,Kuning,Merah
+U1752,Sukarasa,Jasa & Usaha Lainnya,785721.85,9239629.14,5.0,1,2,0,115,Kuning,Merah
+U1753,Sukarasa,Makanan,785592.15,9239081.41,5.0,1,2,0,81,Hijau,Kuning
+U1754,Sukarasa,Jasa & Usaha Lainnya,786239.12,9238978.98,4.5,1355,2,0,71,Hijau,Hijau
+U1755,Sukarasa,Jasa & Usaha Lainnya,785968.74,9239063.88,4.0,1,2,0,75,Hijau,Kuning
+U1756,Sukarasa,Jasa & Usaha Lainnya,785574.5,9239558.89,5.0,1,2,0,103,Kuning,Kuning
+U1757,Sukarasa,Jasa & Usaha Lainnya,785567.36,9238852.7,5.0,1,2,0,84,Hijau,Kuning
+U1758,Sukarasa,Jasa & Usaha Lainnya,786327.75,9239354.74,5.0,1,2,0,37,Hijau,Hijau
+U1759,Sukarasa,Makanan,785777.23,9239540.98,5.0,1,2,0,113,Kuning,Merah
+U1760,Sukarasa,Jasa & Usaha Lainnya,785586.72,9239017.04,1.0,1,2,0,77,Hijau,Kuning
+U1761,Sukarasa,Makanan,785279.21,9239354.44,5.0,1,1,0,173,Kuning,Merah
+U1762,Sukarasa,Jasa & Usaha Lainnya,785672.93,9239846.74,5.0,1,2,0,140,Kuning,Merah
+U1763,Sukarasa,Jasa & Usaha Lainnya,785977.71,9239577.18,5.0,1,2,0,62,Hijau,Hijau
+U1764,Sukarasa,Jasa & Usaha Lainnya,785668.44,9239854.07,5.0,1,2,0,136,Kuning,Merah
+U1765,Sukarasa,Jasa & Usaha Lainnya,786290.14,9239843.07,5.0,1,2,0,37,Hijau,Hijau
+U1766,Sukarasa,Jasa & Usaha Lainnya,785530.89,9238734.16,5.0,1,2,0,50,Hijau,Hijau
+U1767,Sukarasa,Jasa & Usaha Lainnya,786300.65,9239149.4,3.0,1,2,0,71,Hijau,Hijau
+U1768,Sukarasa,Jasa & Usaha Lainnya,785966.3,9238919.04,5.0,1,2,0,66,Hijau,Hijau
+U1769,Sukarasa,Jasa & Usaha Lainnya,786114.85,9239373.71,5.0,1,2,0,50,Hijau,Hijau
+U1770,Sukarasa,Makanan,785987.88,9239904.02,5.0,1,2,0,90,Hijau,Kuning
+U1771,Sukarasa,Jasa & Usaha Lainnya,785712.03,9239551.51,,0,2,0,108,Kuning,Kuning
+U1772,Sukarasa,Jasa & Usaha Lainnya,785661.11,9239889.74,5.0,1,2,0,137,Kuning,Merah
+U1773,Sukarasa,Makanan,785913.21,9238939.03,,0,2,0,59,Hijau,Hijau
+U1774,Sukarasa,Jasa & Usaha Lainnya,785657.42,9239166.82,,0,2,0,84,Hijau,Kuning
+U1775,Sukarasa,Jasa & Usaha Lainnya,785687.48,9239755.03,,0,2,0,125,Kuning,Merah
+U1776,Sukarasa,Jasa & Usaha Lainnya,785549.09,9238950.18,,0,2,0,91,Hijau,Kuning
+U1777,Sukarasa,Jasa & Usaha Lainnya,786095.67,9239895.58,,0,2,0,77,Hijau,Kuning
+U1778,Sukarasa,Jasa & Usaha Lainnya,785582.45,9238962.95,,0,2,0,90,Hijau,Kuning
+U1779,Sukarasa,Jasa & Usaha Lainnya,785199.46,9239063.84,,0,1,0,235,Kuning,Merah
+U1780,Sukarasa,Jasa & Usaha Lainnya,785800.48,9239300.17,,0,2,0,68,Hijau,Hijau
+U1781,Sukarasa,Jasa & Usaha Lainnya,785667.57,9238998.23,,0,2,0,89,Hijau,Kuning
+U1782,Sukarasa,Jasa & Usaha Lainnya,785610.07,9239326.98,,0,2,0,88,Hijau,Kuning
+U1783,Sukarasa,Makanan,785602.0,9238877.19,,0,2,0,89,Hijau,Kuning
+U1784,Sukarasa,Jasa & Usaha Lainnya,785259.52,9238984.39,,0,1,0,149,Kuning,Merah
+U1785,Sukarasa,Jasa & Usaha Lainnya,785198.25,9239024.89,4.5,7337,1,0,218,Kuning,Merah
+U1786,Sukarasa,Jasa & Usaha Lainnya,786292.9,9239106.17,4.0,5,2,0,66,Hijau,Hijau
+U1787,Sukarasa,Jasa & Usaha Lainnya,785588.69,9239565.23,4.0,10,2,0,104,Kuning,Kuning
+U1788,Sukarasa,Makanan,786284.09,9239848.19,,0,2,0,38,Hijau,Hijau
+U1789,Sukarasa,Jasa & Usaha Lainnya,785635.91,9239441.59,,0,2,0,91,Hijau,Kuning
+U1790,Sukarasa,Jasa & Usaha Lainnya,786003.04,9238985.57,,0,2,0,76,Hijau,Kuning
+U1791,Sukarasa,Jasa & Usaha Lainnya,785636.05,9239426.65,,0,2,0,92,Hijau,Kuning
+U1792,Sukarasa,Jasa & Usaha Lainnya,785842.69,9239990.12,,0,2,0,110,Kuning,Kuning
+U1793,Sukarasa,Jasa & Usaha Lainnya,785234.28,9239635.98,,0,1,0,165,Kuning,Merah
+U1794,Sukarasa,Makanan,785387.5,9240013.71,,0,1,0,93,Hijau,Kuning
+U1795,Sukarasa,Jasa & Usaha Lainnya,785705.12,9239991.31,,0,2,0,116,Kuning,Merah
+U1796,Sukarasa,Jasa & Usaha Lainnya,785199.46,9239063.95,,0,1,0,235,Kuning,Merah
+U1797,Sukarasa,Jasa & Usaha Lainnya,785636.05,9239426.65,,0,2,0,92,Hijau,Kuning
+U1798,Sukarasa,Makanan,785705.16,9239547.34,,0,2,0,107,Kuning,Kuning
+U1799,Sukarasa,Jasa & Usaha Lainnya,786288.63,9239093.91,,0,2,0,68,Hijau,Hijau
+U1800,Sukarasa,Jasa & Usaha Lainnya,785963.55,9238922.27,,0,2,0,66,Hijau,Hijau
+U1801,Sukarasa,Jasa & Usaha Lainnya,786071.57,9239877.67,,0,2,0,85,Hijau,Kuning
+U1802,Sukarasa,Jasa & Usaha Lainnya,785950.49,9239737.79,,0,2,0,98,Hijau,Kuning
+U1803,Sukarasa,Makanan,785209.14,9239587.86,,0,1,0,181,Kuning,Merah
+U1804,Sukarasa,Material & Konstruksi,786033.05,9239912.07,4.3,202,2,0,76,Hijau,Kuning
+U1805,Sukarasa,Jasa & Usaha Lainnya,785215.44,9239587.17,4.3,101,1,0,178,Kuning,Merah
+U1806,Sukarasa,Jasa & Usaha Lainnya,785712.01,9240018.49,5.0,28,2,0,106,Kuning,Kuning
+U1807,Sukarasa,Material & Konstruksi,785694.18,9240012.94,4.3,37,2,0,106,Kuning,Kuning
+U1808,Sukarasa,Jasa & Usaha Lainnya,785243.69,9239677.97,4.3,19,1,0,144,Kuning,Merah
+U1809,Sukarasa,Jasa & Usaha Lainnya,785559.58,9239029.14,4.3,17,2,0,80,Hijau,Kuning
+U1810,Sukarasa,Jasa & Usaha Lainnya,785734.22,9239400.45,5.0,13,2,0,84,Hijau,Kuning
+U1811,Sukarasa,Jasa & Usaha Lainnya,785619.54,9239995.53,4.8,10,2,0,108,Kuning,Kuning
+U1812,Sukarasa,Jasa & Usaha Lainnya,785559.43,9239287.75,5.0,7,2,0,77,Hijau,Kuning
+U1813,Sukarasa,Jasa & Usaha Lainnya,785691.18,9239642.03,4.6,5,2,0,118,Kuning,Merah
+U1814,Sukarasa,Jasa & Usaha Lainnya,785973.46,9239712.1,5.0,3,2,0,86,Hijau,Kuning
+U1815,Sukarasa,Jasa & Usaha Lainnya,786129.41,9238916.72,5.0,3,2,0,83,Hijau,Kuning
+U1816,Sukarasa,Material & Konstruksi,785564.71,9239017.38,5.0,2,2,0,78,Hijau,Kuning
+U1817,Sukarasa,Jasa & Usaha Lainnya,785658.75,9239739.03,4.0,2,2,0,119,Kuning,Merah
+U1818,Sukarasa,Jasa & Usaha Lainnya,785585.12,9239028.33,4.0,1,2,0,77,Hijau,Kuning
+U1819,Sukarasa,Jasa & Usaha Lainnya,785284.57,9239855.8,5.0,1,1,0,95,Hijau,Kuning
+U1820,Sukarasa,Jasa & Usaha Lainnya,785949.26,9238937.84,5.0,1,2,0,65,Hijau,Hijau
+U1821,Sukarasa,Material & Konstruksi,785251.97,9239798.99,1.0,1,1,0,101,Kuning,Kuning
+U1822,Sukarasa,Jasa & Usaha Lainnya,785863.91,9239619.19,5.0,1,2,0,115,Kuning,Merah
+U1823,Sukarasa,Jasa & Usaha Lainnya,785950.03,9238937.61,5.0,5,2,0,65,Hijau,Hijau
+U1824,Sukarasa,Jasa & Usaha Lainnya,785979.77,9239263.12,4.9,14,2,0,40,Hijau,Hijau
+U1825,Sukarasa,Jasa & Usaha Lainnya,785285.27,9239718.92,4.8,466,1,0,125,Kuning,Merah
+U1826,Sukarasa,Service & IT,785565.93,9239018.26,,0,2,0,78,Hijau,Kuning
+U1827,Sukarasa,Jasa & Usaha Lainnya,785242.96,9239276.4,,0,1,0,244,Kuning,Merah
+U1828,Sukarasa,Jasa & Usaha Lainnya,785230.53,9239616.74,,0,1,0,171,Kuning,Merah
+U1829,Sukarasa,Jasa & Usaha Lainnya,786033.72,9239729.26,,0,2,0,85,Hijau,Kuning
+U1830,Sukarasa,Jasa & Usaha Lainnya,785649.48,9239763.21,4.5,887,2,0,122,Kuning,Merah
+U1831,Sukarasa,Jasa & Usaha Lainnya,785882.22,9238954.36,4.5,2567,2,0,59,Hijau,Hijau
+U1832,Sukarasa,Minuman,785839.61,9239787.63,4.8,523,2,0,155,Kuning,Merah
+U1833,Sukarasa,Minuman,785710.06,9239840.89,4.6,435,2,0,145,Kuning,Merah
+U1834,Sukarasa,Minuman,785382.27,9239822.97,4.4,357,1,0,68,Hijau,Hijau
+U1835,Sukarasa,Minuman,785600.03,9239331.79,4.6,266,2,0,86,Hijau,Kuning
+U1836,Sukarasa,Jasa & Usaha Lainnya,785317.7,9239211.59,4.9,203,1,0,171,Kuning,Merah
+U1837,Sukarasa,Minuman,785759.13,9240018.79,4.7,156,2,0,110,Kuning,Kuning
+U1838,Sukarasa,Jasa & Usaha Lainnya,785994.11,9239113.54,4.8,174,2,0,77,Hijau,Kuning
+U1839,Sukarasa,Minuman,785453.59,9239903.14,4.7,85,2,0,111,Kuning,Kuning
+U1840,Sukarasa,Jasa & Usaha Lainnya,785721.79,9239330.14,4.8,66,2,0,76,Hijau,Kuning
+U1841,Sukarasa,Jasa & Usaha Lainnya,785570.19,9238883.89,4.8,64,2,0,88,Hijau,Kuning
+U1842,Sukarasa,Minuman,785560.21,9238900.55,4.1,95,2,0,90,Hijau,Kuning
+U1843,Sukarasa,Minuman,785669.93,9239659.08,4.9,64,2,0,114,Kuning,Merah
+U1844,Sukarasa,Minuman,786009.49,9238991.73,4.7,55,2,0,78,Hijau,Kuning
+U1845,Sukarasa,Jasa & Usaha Lainnya,785671.46,9239676.77,4.1,38,2,0,116,Kuning,Merah
+U1846,Sukarasa,Minuman,785901.03,9239242.3,5.0,36,2,0,30,Hijau,Hijau
+U1847,Sukarasa,Minuman,785963.55,9238922.27,5.0,27,2,0,66,Hijau,Hijau
+U1848,Sukarasa,Jasa & Usaha Lainnya,785625.2,9239446.19,4.9,23,2,0,95,Hijau,Kuning
+U1849,Sukarasa,Jasa & Usaha Lainnya,786180.53,9239371.92,4.6,23,2,0,45,Hijau,Hijau
+U1850,Sukarasa,Makanan,785260.38,9239595.33,4.7,14,1,0,165,Kuning,Merah
+U1851,Sukarasa,Minuman,786176.63,9239856.3,4.6,13,2,0,64,Hijau,Hijau
+U1852,Sukarasa,Minuman,785963.37,9238949.49,4.7,12,2,0,68,Hijau,Hijau
+U1853,Sukarasa,Minuman,785875.67,9239093.93,4.6,13,2,0,69,Hijau,Hijau
+U1854,Sukarasa,Minuman,786281.29,9238984.4,3.8,12,2,0,63,Hijau,Hijau
+U1855,Sukarasa,Makanan,785595.38,9239207.77,5.0,9,2,0,88,Hijau,Kuning
+U1856,Sukarasa,Jasa & Usaha Lainnya,785504.64,9238768.61,4.7,7,2,0,57,Hijau,Hijau
+U1857,Sukarasa,Minuman,786057.97,9239633.41,5.0,6,2,0,65,Hijau,Hijau
+U1858,Sukarasa,Jasa & Usaha Lainnya,786171.59,9239312.32,4.5,6,2,0,58,Hijau,Hijau
+U1859,Sukarasa,Minuman,785232.61,9239285.75,5.0,5,1,0,259,Kuning,Merah
+U1860,Sukarasa,Minuman,785506.62,9238765.61,4.2,5,2,0,57,Hijau,Hijau
+U1861,Sukarasa,Minuman,785508.48,9238761.73,5.0,4,2,0,57,Hijau,Hijau
+U1862,Sukarasa,Minuman,785646.51,9240033.56,5.0,4,2,0,100,Kuning,Kuning
+U1863,Sukarasa,Jasa & Usaha Lainnya,785786.71,9240006.69,4.0,1,2,0,111,Kuning,Kuning
+U1864,Sukarasa,Minuman,785585.17,9238995.47,5.0,3,2,0,85,Hijau,Kuning
+U1865,Sukarasa,Minuman,786246.46,9238985.8,4.7,3,2,0,67,Hijau,Hijau
+U1866,Sukarasa,Minuman,786035.47,9239603.76,4.7,3,2,0,63,Hijau,Hijau
+U1867,Sukarasa,Jasa & Usaha Lainnya,786068.11,9238891.05,5.0,3,2,0,82,Hijau,Kuning
+U1868,Sukarasa,Minuman,785605.18,9239917.15,5.0,2,2,0,123,Kuning,Merah
+U1869,Sukarasa,Minuman,785257.74,9239247.88,5.0,2,1,0,236,Kuning,Merah
+U1870,Sukarasa,Minuman,786052.76,9239712.45,5.0,2,2,0,86,Hijau,Kuning
+U1871,Sukarasa,Minuman,786009.25,9239213.61,5.0,2,2,0,57,Hijau,Hijau
+U1872,Sukarasa,Minuman,785704.87,9239924.8,5.0,2,2,0,135,Kuning,Merah
+U1873,Sukarasa,Jasa & Usaha Lainnya,785752.83,9239815.76,5.0,2,2,0,150,Kuning,Merah
+U1874,Sukarasa,Minuman,786046.44,9239647.3,5.0,2,2,0,71,Hijau,Hijau
+U1875,Sukarasa,Minuman,785792.72,9239460.89,5.0,2,2,0,91,Hijau,Kuning
+U1876,Sukarasa,Minuman,785508.48,9238761.73,4.5,2,2,0,57,Hijau,Hijau
+U1877,Sukarasa,Minuman,785328.81,9238852.55,5.0,2,1,0,85,Hijau,Kuning
+U1878,Sukarasa,Minuman,785245.62,9239380.29,5.0,1,1,0,195,Kuning,Merah
+U1879,Sukarasa,Minuman,785911.19,9239956.99,5.0,1,2,0,105,Kuning,Kuning
+U1880,Sukarasa,Minuman,785835.81,9239329.85,5.0,1,2,0,61,Hijau,Hijau
+U1881,Sukarasa,Minuman,785570.35,9239078.54,5.0,1,2,0,81,Hijau,Kuning
+U1882,Sukarasa,Minuman,786192.6,9239026.71,,0,2,0,86,Hijau,Kuning
+U1883,Sukarasa,Jasa & Usaha Lainnya,785449.4,9239659.49,,0,2,0,73,Hijau,Kuning
+U1884,Sukarasa,Jasa & Usaha Lainnya,785571.15,9240003.65,,0,2,0,104,Kuning,Kuning
+U1885,Sukarasa,Minuman,785979.01,9239675.11,,0,2,0,75,Hijau,Kuning
+U1886,Sukarasa,Jasa & Usaha Lainnya,785828.99,9239562.39,,0,2,0,116,Kuning,Merah
+U1887,Sukarasa,Jasa & Usaha Lainnya,785715.8,9239921.64,5.0,1,2,0,134,Kuning,Merah
+U1888,Sukarasa,Minuman,785429.92,9238713.24,,0,0,0,54,Hijau,Hijau
+U1889,Sukarasa,Minuman,786162.23,9238972.76,,0,2,0,91,Hijau,Kuning
+U1890,Sukarasa,Makanan,785598.21,9239547.81,,0,2,0,106,Kuning,Kuning
+U1891,Sukarasa,Jasa & Usaha Lainnya,785638.5,9239491.15,,0,2,0,96,Hijau,Kuning
+U1892,Sukarasa,Minuman,785584.72,9238995.25,,0,2,0,85,Hijau,Kuning
+U1893,Sukarasa,Jasa & Usaha Lainnya,785703.65,9239842.37,,0,2,0,143,Kuning,Merah
+U1894,Sukarasa,Minuman,786290.91,9239801.46,,0,2,0,40,Hijau,Hijau
+U1895,Sukarasa,Minuman,786181.26,9238994.68,,0,2,0,92,Hijau,Kuning
+U1896,Sukarasa,Jasa & Usaha Lainnya,785989.59,9238992.51,4.8,245,2,0,73,Hijau,Kuning
+U1897,Sukarasa,Olahraga & Hiburan,785881.32,9239709.39,4.4,91,2,0,118,Kuning,Merah
+U1898,Sukarasa,Jasa & Usaha Lainnya,785422.4,9239574.54,4.8,68,1,0,80,Hijau,Kuning
+U1899,Sukarasa,Jasa & Usaha Lainnya,785712.38,9239840.55,4.2,17,2,0,144,Kuning,Merah
+U1900,Sukarasa,Olahraga & Hiburan,785382.43,9239954.32,5.0,6,1,0,93,Hijau,Kuning
+U1901,Sukarasa,Olahraga & Hiburan,785351.11,9239192.16,4.5,16,1,0,142,Kuning,Merah
+U1902,Sukarasa,Olahraga & Hiburan,785512.35,9240052.1,3.7,3,2,0,94,Hijau,Kuning
+U1903,Sukarasa,Jasa & Usaha Lainnya,786094.09,9239441.11,4.6,203,2,0,48,Hijau,Hijau
+U1904,Sukarasa,Olahraga & Hiburan,785907.79,9238939.72,4.6,8,2,0,59,Hijau,Hijau
+U1905,Sukarasa,Olahraga & Hiburan,785630.6,9238890.54,,0,2,0,89,Hijau,Kuning
+U1906,Sukarasa,Olahraga & Hiburan,785669.26,9239925.1,5.0,2,2,0,132,Kuning,Merah
+U1907,Sukarasa,Jasa & Usaha Lainnya,786173.54,9238999.03,4.7,579,2,0,95,Hijau,Kuning
+U1908,Sukarasa,Jasa & Usaha Lainnya,785530.89,9238734.16,4.8,143,2,0,50,Hijau,Hijau
+U1909,Sukarasa,Jasa & Usaha Lainnya,786270.49,9238931.23,3.8,104,2,0,54,Hijau,Hijau
+U1910,Sukarasa,Jasa & Usaha Lainnya,785205.51,9239551.37,4.4,127,1,0,187,Kuning,Merah
+U1911,Sukarasa,Jasa & Usaha Lainnya,785360.38,9239987.52,3.6,92,1,0,87,Hijau,Kuning
+U1912,Sukarasa,Jasa & Usaha Lainnya,785597.33,9240039.69,4.1,70,2,0,102,Kuning,Kuning
+U1913,Sukarasa,Jasa & Usaha Lainnya,785791.34,9240003.9,5.0,38,2,0,110,Kuning,Kuning
+U1914,Sukarasa,Service & IT,785479.06,9238721.38,4.4,149,0,0,52,Hijau,Hijau
+U1915,Sukarasa,Jasa & Usaha Lainnya,785827.88,9238887.37,4.9,28,2,0,63,Hijau,Hijau
+U1916,Sukarasa,Jasa & Usaha Lainnya,785530.46,9239186.65,4.8,30,2,0,84,Hijau,Kuning
+U1917,Sukarasa,Jasa & Usaha Lainnya,786038.9,9239317.91,4.9,21,2,0,37,Hijau,Hijau
+U1918,Sukarasa,Jasa & Usaha Lainnya,786191.29,9239867.95,4.6,22,2,0,60,Hijau,Hijau
+U1919,Sukarasa,Jasa & Usaha Lainnya,786279.34,9239850.32,5.0,17,2,0,38,Hijau,Hijau
+U1920,Sukarasa,Jasa & Usaha Lainnya,785533.09,9238732.16,4.6,18,2,0,49,Hijau,Hijau
+U1921,Sukarasa,Jasa & Usaha Lainnya,785684.36,9239976.7,2.9,15,2,0,119,Kuning,Merah
+U1922,Sukarasa,Jasa & Usaha Lainnya,785421.43,9239743.19,5.0,9,2,0,70,Hijau,Hijau
+U1923,Sukarasa,Jasa & Usaha Lainnya,785933.35,9239943.71,1.7,12,2,0,101,Kuning,Kuning
+U1924,Sukarasa,Jasa & Usaha Lainnya,785600.55,9240000.5,5.0,11,2,0,106,Kuning,Kuning
+U1925,Sukarasa,Service & IT,785281.18,9239637.27,5.0,10,1,0,147,Kuning,Merah
+U1926,Sukarasa,Jasa & Usaha Lainnya,785801.97,9239699.31,5.0,10,2,0,123,Kuning,Merah
+U1927,Sukarasa,Jasa & Usaha Lainnya,785685.66,9239745.75,5.0,8,2,0,126,Kuning,Merah
+U1928,Sukarasa,Service & IT,785630.88,9240025.9,4.6,7,2,0,101,Kuning,Kuning
+U1929,Sukarasa,Jasa & Usaha Lainnya,785801.97,9239699.31,4.2,5,2,0,123,Kuning,Merah
+U1930,Sukarasa,Jasa & Usaha Lainnya,785669.0,9239487.45,5.0,6,2,0,101,Kuning,Kuning
+U1931,Sukarasa,Jasa & Usaha Lainnya,785826.89,9239398.95,5.0,3,2,0,75,Hijau,Kuning
+U1932,Sukarasa,Jasa & Usaha Lainnya,786291.73,9239217.94,5.0,4,2,0,72,Hijau,Kuning
+U1933,Sukarasa,Jasa & Usaha Lainnya,785289.22,9239384.04,5.0,2,1,0,162,Kuning,Merah
+U1934,Sukarasa,Jasa & Usaha Lainnya,786292.56,9239044.53,4.5,2,2,0,65,Hijau,Hijau
+U1935,Sukarasa,Jasa & Usaha Lainnya,785662.71,9238999.03,5.0,1,2,0,89,Hijau,Kuning
+U1936,Sukarasa,Jasa & Usaha Lainnya,786288.99,9239098.78,5.0,1,2,0,67,Hijau,Hijau
+U1937,Sukarasa,Jasa & Usaha Lainnya,785920.02,9238971.75,5.0,1,2,0,63,Hijau,Hijau
+U1938,Sukarasa,Otomotif & Bengkel,786032.86,9239753.94,3.0,1,2,0,90,Hijau,Kuning
+U1939,Sukarasa,Jasa & Usaha Lainnya,785829.75,9238843.65,,0,2,0,55,Hijau,Hijau
+U1940,Sukarasa,Jasa & Usaha Lainnya,785597.0,9240039.69,,0,2,0,102,Kuning,Kuning
+U1941,Sukarasa,Service & IT,785239.38,9239679.1,,0,1,0,149,Kuning,Merah
+U1942,Sukarasa,Jasa & Usaha Lainnya,785307.27,9238692.21,,0,0,0,64,Hijau,Hijau
+U1943,Sukarasa,Jasa & Usaha Lainnya,785913.21,9238939.03,,0,2,0,59,Hijau,Hijau
+U1944,Sukarasa,Otomotif & Bengkel,785606.06,9239628.66,,0,2,0,106,Kuning,Kuning
+U1945,Sukarasa,Jasa & Usaha Lainnya,785580.89,9238962.07,,0,2,0,90,Hijau,Kuning
+U1946,Sukarasa,Service & IT,785190.2,9239522.01,,0,1,0,203,Kuning,Merah
+U1947,Sukarasa,Service & IT,786272.22,9238943.28,5.0,7,2,0,54,Hijau,Hijau
+U1948,Sukarasa,Jasa & Usaha Lainnya,786034.96,9239713.76,5.0,72,2,0,83,Hijau,Kuning
+U1949,Sukarasa,Jasa & Usaha Lainnya,785861.15,9239905.03,5.0,22,2,0,129,Kuning,Merah
+U1950,Sukarasa,Jasa & Usaha Lainnya,785693.41,9239767.51,5.0,33,2,0,126,Kuning,Merah
+U1951,Sukarasa,Jasa & Usaha Lainnya,786044.23,9239852.48,4.9,9,2,0,91,Hijau,Kuning
+U1952,Sukarasa,Jasa & Usaha Lainnya,786168.49,9239393.9,5.0,6,2,0,47,Hijau,Hijau
+U1953,Sukarasa,Jasa & Usaha Lainnya,785782.77,9238928.89,4.3,4,2,0,100,Kuning,Kuning
+U1954,Sukarasa,Jasa & Usaha Lainnya,785683.31,9239515.7,5.0,2,2,0,108,Kuning,Kuning
+U1955,Sukarasa,Jasa & Usaha Lainnya,785991.55,9238966.71,5.0,1,2,0,73,Hijau,Kuning
+U1956,Sukarasa,Jasa & Usaha Lainnya,785805.97,9239599.14,5.0,1,2,0,122,Kuning,Merah
+U1957,Sukarasa,Jasa & Usaha Lainnya,785512.99,9238799.33,,0,2,0,70,Hijau,Hijau
+U1958,Sukarasa,Jasa & Usaha Lainnya,786117.39,9239373.26,,0,2,0,50,Hijau,Hijau
+U1959,Sukarasa,Service & IT,785435.35,9238715.2,5.0,1,0,0,54,Hijau,Hijau
+U1960,Sukarasa,Jasa & Usaha Lainnya,785698.66,9239614.88,,0,2,0,113,Kuning,Merah
+U1961,Sukarasa,Jasa & Usaha Lainnya,785604.87,9239347.7,4.5,418,2,0,82,Hijau,Kuning
+U1962,Sukarasa,Jasa & Usaha Lainnya,786139.06,9239064.18,4.8,207,2,0,105,Kuning,Kuning
+U1963,Sukarasa,Jasa & Usaha Lainnya,786138.51,9239883.51,4.8,85,2,0,69,Hijau,Hijau
+U1964,Sukarasa,Jasa & Usaha Lainnya,785623.69,9238962.39,4.8,63,2,0,90,Hijau,Kuning
+U1965,Sukarasa,Jasa & Usaha Lainnya,785447.24,9239319.34,4.8,36,1,0,87,Hijau,Kuning
+U1966,Sukarasa,Jasa & Usaha Lainnya,785271.24,9239495.9,5.0,23,1,0,175,Kuning,Merah
+U1967,Sukarasa,Jasa & Usaha Lainnya,785548.11,9239751.14,4.8,13,2,0,98,Hijau,Kuning
+U1968,Sukarasa,Pet Shop & Hewan,785293.74,9239136.25,5.0,1,1,0,190,Kuning,Merah
+U1969,Sukarasa,Pet Shop & Hewan,785282.91,9239486.66,,0,1,0,170,Kuning,Merah
+U1970,Sukarasa,Jasa & Usaha Lainnya,785447.24,9239319.34,,0,1,0,87,Hijau,Kuning
+U1971,Sukarasa,Jasa & Usaha Lainnya,785774.93,9240015.94,5.0,1,2,0,111,Kuning,Kuning
+U1972,Sukarasa,Jasa & Usaha Lainnya,785953.14,9238981.08,4.9,1166,2,0,71,Hijau,Hijau
+U1973,Sukarasa,Salon & Barbershop,785664.9,9239834.94,4.9,1113,2,0,140,Kuning,Merah
+U1974,Sukarasa,Salon & Barbershop,786269.56,9238984.13,4.8,563,2,0,63,Hijau,Hijau
+U1975,Sukarasa,Salon & Barbershop,786176.45,9239045.61,4.9,521,2,0,93,Hijau,Kuning
+U1976,Sukarasa,Salon & Barbershop,785910.97,9238974.12,4.4,493,2,0,64,Hijau,Hijau
+U1977,Sukarasa,Jasa & Usaha Lainnya,785661.17,9239757.39,4.5,345,2,0,123,Kuning,Merah
+U1978,Sukarasa,Salon & Barbershop,785953.14,9238981.08,5.0,191,2,0,71,Hijau,Hijau
+U1979,Sukarasa,Salon & Barbershop,785993.65,9238945.67,5.0,98,2,0,70,Hijau,Hijau
+U1980,Sukarasa,Salon & Barbershop,786292.9,9239106.17,4.9,76,2,0,66,Hijau,Hijau
+U1981,Sukarasa,Jasa & Usaha Lainnya,786287.94,9239845.85,4.6,64,2,0,37,Hijau,Hijau
+U1982,Sukarasa,Salon & Barbershop,786103.13,9239005.39,4.0,31,2,0,103,Kuning,Kuning
+U1983,Sukarasa,Salon & Barbershop,785860.84,9239970.99,4.6,25,2,0,113,Kuning,Merah
+U1984,Sukarasa,Salon & Barbershop,786293.97,9239202.66,4.1,23,2,0,72,Hijau,Kuning
+U1985,Sukarasa,Salon & Barbershop,785828.99,9239562.39,4.6,16,2,0,116,Kuning,Merah
+U1986,Sukarasa,Salon & Barbershop,785667.19,9240011.76,4.9,14,2,0,107,Kuning,Kuning
+U1987,Sukarasa,Salon & Barbershop,785406.87,9239933.93,5.0,11,2,0,94,Hijau,Kuning
+U1988,Sukarasa,Salon & Barbershop,786129.44,9239372.2,5.0,8,2,0,49,Hijau,Hijau
+U1989,Sukarasa,Salon & Barbershop,785571.98,9239093.36,3.7,6,2,0,83,Hijau,Kuning
+U1990,Sukarasa,Salon & Barbershop,785586.56,9238986.61,4.7,7,2,0,87,Hijau,Kuning
+U1991,Sukarasa,Salon & Barbershop,785201.75,9239530.58,3.0,6,1,0,201,Kuning,Merah
+U1992,Sukarasa,Salon & Barbershop,785771.52,9240020.05,4.3,4,2,0,111,Kuning,Kuning
+U1993,Sukarasa,Salon & Barbershop,785587.98,9238983.72,5.0,2,2,0,87,Hijau,Kuning
+U1994,Sukarasa,Salon & Barbershop,785982.58,9239924.74,5.0,2,2,0,90,Hijau,Kuning
+U1995,Sukarasa,Salon & Barbershop,785640.94,9239022.06,,0,2,0,82,Hijau,Kuning
+U1996,Sukarasa,Salon & Barbershop,786108.22,9239865.63,,0,2,0,82,Hijau,Kuning
+U1997,Sukarasa,Salon & Barbershop,785698.1,9238774.64,,0,2,0,52,Hijau,Hijau
+U1998,Sukarasa,Salon & Barbershop,785782.72,9240005.49,5.0,1,2,0,111,Kuning,Kuning
+U1999,Sukarasa,Jasa & Usaha Lainnya,785683.51,9239717.54,5.0,23,2,0,116,Kuning,Merah
+U2000,Sukarasa,Jasa & Usaha Lainnya,785653.48,9239746.81,4.9,20,2,0,123,Kuning,Merah
+U2001,Sukarasa,Service & IT,785827.88,9238887.37,5.0,10,2,0,63,Hijau,Hijau
+U2002,Sukarasa,Service & IT,785705.19,9239696.84,5.0,9,2,0,118,Kuning,Merah
+U2003,Sukarasa,Service & IT,785542.65,9240050.94,,0,2,0,95,Hijau,Kuning
+U2004,Sukarasa,Service & IT,785675.78,9239555.69,4.7,7,2,0,106,Kuning,Kuning
+U2005,Sukarasa,Jasa & Usaha Lainnya,785963.93,9239932.48,4.8,968,2,0,94,Hijau,Kuning
+U2006,Sukarasa,Jasa & Usaha Lainnya,786156.72,9239181.05,5.0,477,2,0,85,Hijau,Kuning
+U2007,Sukarasa,Jasa & Usaha Lainnya,785607.96,9239303.97,4.8,232,2,0,79,Hijau,Kuning
+U2008,Sukarasa,Jasa & Usaha Lainnya,786137.37,9239059.76,4.9,133,2,0,103,Kuning,Kuning
+U2009,Sukarasa,Jasa & Usaha Lainnya,785709.87,9239989.95,4.8,87,2,0,116,Kuning,Merah
+U2010,Sukarasa,Jasa & Usaha Lainnya,786141.37,9239879.84,4.6,82,2,0,70,Hijau,Hijau
+U2011,Sukarasa,Jasa & Usaha Lainnya,785596.38,9239207.54,5.0,64,2,0,88,Hijau,Kuning
+U2012,Sukarasa,Jasa & Usaha Lainnya,786113.33,9239889.51,2.5,35,2,0,72,Hijau,Kuning
+U2013,Sukarasa,Jasa & Usaha Lainnya,785752.02,9240014.07,4.5,28,2,0,110,Kuning,Kuning
+U2014,Sukarasa,Jasa & Usaha Lainnya,785860.84,9239970.99,4.7,25,2,0,113,Kuning,Merah
+U2015,Sukarasa,Jasa & Usaha Lainnya,785233.65,9239519.23,4.6,23,1,0,193,Kuning,Merah
+U2016,Sukarasa,Toko & Retail,786083.66,9239904.27,3.8,21,2,0,72,Hijau,Kuning
+U2017,Sukarasa,Jasa & Usaha Lainnya,785860.84,9239970.99,5.0,20,2,0,113,Kuning,Merah
+U2018,Sukarasa,Jasa & Usaha Lainnya,785864.23,9238941.95,4.4,19,2,0,68,Hijau,Hijau
+U2019,Sukarasa,Jasa & Usaha Lainnya,785625.16,9239970.49,5.0,18,2,0,115,Kuning,Merah
+U2020,Sukarasa,Jasa & Usaha Lainnya,786284.6,9238984.16,4.9,16,2,0,63,Hijau,Hijau
+U2021,Sukarasa,Jasa & Usaha Lainnya,786059.81,9239686.74,4.7,15,2,0,82,Hijau,Kuning
+U2022,Sukarasa,Jasa & Usaha Lainnya,786174.21,9239859.41,2.6,15,2,0,65,Hijau,Hijau
+U2023,Sukarasa,Jasa & Usaha Lainnya,785485.37,9238721.57,5.0,13,0,0,51,Hijau,Hijau
+U2024,Sukarasa,Jasa & Usaha Lainnya,786134.21,9239068.85,4.4,13,2,0,107,Kuning,Kuning
+U2025,Sukarasa,Jasa & Usaha Lainnya,786301.8,9239176.94,4.2,13,2,0,72,Hijau,Kuning
+U2026,Sukarasa,Jasa & Usaha Lainnya,785570.5,9239085.96,3.8,13,2,0,83,Hijau,Kuning
+U2027,Sukarasa,Jasa & Usaha Lainnya,786038.31,9239084.97,4.8,10,2,0,81,Hijau,Kuning
+U2028,Sukarasa,Jasa & Usaha Lainnya,785870.79,9239091.64,4.9,9,2,0,69,Hijau,Hijau
+U2029,Sukarasa,Jasa & Usaha Lainnya,785590.41,9239025.32,4.4,9,2,0,78,Hijau,Kuning
+U2030,Sukarasa,Jasa & Usaha Lainnya,786285.47,9239735.64,4.5,8,2,0,44,Hijau,Hijau
+U2031,Sukarasa,Jasa & Usaha Lainnya,785665.56,9239955.78,4.7,7,2,0,124,Kuning,Merah
+U2032,Sukarasa,Jasa & Usaha Lainnya,786291.97,9239139.15,4.1,7,2,0,70,Hijau,Hijau
+U2033,Sukarasa,Jasa & Usaha Lainnya,786165.81,9239102.65,3.6,7,2,0,94,Hijau,Kuning
+U2034,Sukarasa,Jasa & Usaha Lainnya,785939.48,9239789.08,5.0,6,2,0,104,Kuning,Kuning
+U2035,Sukarasa,Jasa & Usaha Lainnya,785591.46,9239218.41,5.0,6,2,0,85,Hijau,Kuning
+U2036,Sukarasa,Jasa & Usaha Lainnya,785233.36,9238994.05,4.7,6,1,0,177,Kuning,Merah
+U2037,Sukarasa,Jasa & Usaha Lainnya,785337.7,9239309.53,4.2,6,1,0,132,Kuning,Merah
+U2038,Sukarasa,Jasa & Usaha Lainnya,785356.56,9239996.84,5.0,3,1,0,85,Hijau,Kuning
+U2039,Sukarasa,Toko & Retail,786295.52,9239468.57,4.3,4,2,0,30,Hijau,Hijau
+U2040,Sukarasa,Jasa & Usaha Lainnya,785860.0,9238935.89,5.0,4,2,0,66,Hijau,Hijau
+U2041,Sukarasa,Jasa & Usaha Lainnya,785653.34,9239066.14,3.7,3,2,0,87,Hijau,Kuning
+U2042,Sukarasa,Jasa & Usaha Lainnya,785709.87,9239989.95,5.0,3,2,0,116,Kuning,Merah
+U2043,Sukarasa,Jasa & Usaha Lainnya,786284.05,9239493.97,4.7,3,2,0,31,Hijau,Hijau
+U2044,Sukarasa,Minuman,785561.84,9240041.21,5.0,3,2,0,102,Kuning,Kuning
+U2045,Sukarasa,Jasa & Usaha Lainnya,785364.7,9239988.94,5.0,3,1,0,87,Hijau,Kuning
+U2046,Sukarasa,Jasa & Usaha Lainnya,785325.31,9238797.91,5.0,3,0,0,76,Hijau,Kuning
+U2047,Sukarasa,Jasa & Usaha Lainnya,786295.45,9239230.76,4.7,3,2,0,70,Hijau,Hijau
+U2048,Sukarasa,Jasa & Usaha Lainnya,785587.77,9239006.74,5.0,3,2,0,79,Hijau,Kuning
+U2049,Sukarasa,Toko & Retail,785668.65,9239853.29,5.0,3,2,0,137,Kuning,Merah
+U2050,Sukarasa,Toko & Retail,786303.41,9239167.75,4.3,3,2,0,71,Hijau,Hijau
+U2051,Sukarasa,Toko & Retail,785267.21,9239405.3,4.7,3,1,0,184,Kuning,Merah
+U2052,Sukarasa,Jasa & Usaha Lainnya,785687.48,9239981.77,3.7,3,2,0,118,Kuning,Merah
+U2053,Sukarasa,Jasa & Usaha Lainnya,785628.08,9239875.86,4.0,3,2,0,134,Kuning,Merah
+U2054,Sukarasa,Toko & Retail,785275.24,9239377.26,5.0,3,1,0,178,Kuning,Merah
+U2055,Sukarasa,Jasa & Usaha Lainnya,785604.63,9239363.19,5.0,2,2,0,86,Hijau,Kuning
+U2056,Sukarasa,Jasa & Usaha Lainnya,785652.17,9239750.58,5.0,2,2,0,122,Kuning,Merah
+U2057,Sukarasa,Jasa & Usaha Lainnya,785675.83,9239584.57,5.0,2,2,0,104,Kuning,Kuning
+U2058,Sukarasa,Toko & Retail,785898.47,9239956.18,3.5,2,2,0,106,Kuning,Kuning
+U2059,Sukarasa,Toko & Retail,785590.9,9239074.89,4.5,2,2,0,80,Hijau,Kuning
+U2060,Sukarasa,Jasa & Usaha Lainnya,785245.64,9239403.75,5.0,2,1,0,192,Kuning,Merah
+U2061,Sukarasa,Toko & Retail,785627.76,9238997.67,5.0,2,2,0,82,Hijau,Kuning
+U2062,Sukarasa,Jasa & Usaha Lainnya,786053.34,9239716.76,5.0,2,2,0,87,Hijau,Kuning
+U2063,Sukarasa,Jasa & Usaha Lainnya,785249.97,9239407.16,5.0,2,1,0,190,Kuning,Merah
+U2064,Sukarasa,Jasa & Usaha Lainnya,785258.37,9239446.73,4.5,2,1,0,185,Kuning,Merah
+U2065,Sukarasa,Jasa & Usaha Lainnya,785552.88,9239570.85,4.5,2,2,0,96,Hijau,Kuning
+U2066,Sukarasa,Jasa & Usaha Lainnya,786285.47,9239735.64,5.0,1,2,0,44,Hijau,Hijau
+U2067,Sukarasa,Jasa & Usaha Lainnya,785742.27,9239539.95,5.0,1,2,0,108,Kuning,Kuning
+U2068,Sukarasa,Jasa & Usaha Lainnya,785492.28,9239591.76,5.0,1,2,0,91,Hijau,Kuning
+U2069,Sukarasa,Jasa & Usaha Lainnya,785733.7,9239692.04,5.0,1,2,0,123,Kuning,Merah
+U2070,Sukarasa,Toko & Retail,786295.52,9239468.57,5.0,1,2,0,30,Hijau,Hijau
+U2071,Sukarasa,Jasa & Usaha Lainnya,785586.17,9239018.26,5.0,1,2,0,77,Hijau,Kuning
+U2072,Sukarasa,Toko & Retail,785245.72,9239296.3,5.0,1,1,0,238,Kuning,Merah
+U2073,Sukarasa,Toko & Retail,785940.31,9239798.37,1.0,1,2,0,107,Kuning,Kuning
+U2074,Sukarasa,Jasa & Usaha Lainnya,785406.9,9240001.44,5.0,1,2,0,92,Hijau,Kuning
+U2075,Sukarasa,Jasa & Usaha Lainnya,785649.81,9239517.76,5.0,1,2,0,110,Kuning,Kuning
+U2076,Sukarasa,Jasa & Usaha Lainnya,785247.01,9238919.83,5.0,1,1,0,149,Kuning,Merah
+U2077,Sukarasa,Jasa & Usaha Lainnya,785978.55,9238955.6,5.0,1,2,0,69,Hijau,Hijau
+U2078,Sukarasa,Jasa & Usaha Lainnya,785597.0,9239916.31,5.0,1,2,0,124,Kuning,Merah
+U2079,Sukarasa,Jasa & Usaha Lainnya,786057.47,9239725.15,5.0,1,2,0,88,Hijau,Kuning
+U2080,Sukarasa,Jasa & Usaha Lainnya,786068.11,9239850.36,5.0,1,2,0,92,Hijau,Kuning
+U2081,Sukarasa,Jasa & Usaha Lainnya,785259.03,9239447.06,5.0,1,1,0,184,Kuning,Merah
+U2082,Sukarasa,Toko & Retail,785283.88,9239420.81,5.0,1,1,0,174,Kuning,Merah
+U2083,Sukarasa,Jasa & Usaha Lainnya,785305.52,9239412.95,5.0,1,1,0,160,Kuning,Merah
+U2084,Sukarasa,Jasa & Usaha Lainnya,785373.2,9238818.67,5.0,1,1,0,73,Hijau,Kuning
+U2085,Sukarasa,Jasa & Usaha Lainnya,786283.96,9239845.87,,0,2,0,38,Hijau,Hijau
+U2086,Sukarasa,Jasa & Usaha Lainnya,785981.54,9239672.44,5.0,1,2,0,72,Hijau,Kuning
+U2087,Sukarasa,Jasa & Usaha Lainnya,785627.12,9239309.07,,0,2,0,81,Hijau,Kuning
+U2088,Sukarasa,Jasa & Usaha Lainnya,785701.19,9239550.57,,0,2,0,107,Kuning,Kuning
+U2089,Sukarasa,Jasa & Usaha Lainnya,785666.49,9239105.24,,0,2,0,87,Hijau,Kuning
+U2090,Sukarasa,Jasa & Usaha Lainnya,785860.84,9239970.99,,0,2,0,113,Kuning,Merah
+U2091,Sukarasa,Jasa & Usaha Lainnya,785946.67,9238970.27,,0,2,0,68,Hijau,Hijau
+U2092,Sukarasa,Jasa & Usaha Lainnya,785713.99,9239729.99,,0,2,0,122,Kuning,Merah
+U2093,Sukarasa,Jasa & Usaha Lainnya,786289.57,9238981.25,,0,2,0,62,Hijau,Hijau
+U2094,Sukarasa,Minuman,785834.9,9239979.87,2.8,5,2,0,112,Kuning,Kuning
+U2095,Sukarasa,Toko & Retail,785414.85,9238709.01,,0,0,0,58,Hijau,Hijau
+U2096,Sukarasa,Makanan,785505.55,9238731.86,4.5,335,0,0,52,Hijau,Hijau
+U2097,Sukarasa,Jasa & Usaha Lainnya,786009.49,9238991.73,,0,2,0,78,Hijau,Kuning
+U2098,Sukarasa,Jasa & Usaha Lainnya,785621.24,9239122.75,,0,2,0,84,Hijau,Kuning
+U2099,Sukarasa,Jasa & Usaha Lainnya,786098.93,9239190.44,,0,2,0,77,Hijau,Kuning
+U2100,Sukarasa,Jasa & Usaha Lainnya,786292.9,9239106.17,,0,2,0,66,Hijau,Hijau
+U2101,Sukarasa,Jasa & Usaha Lainnya,785491.78,9238741.9,,0,0,0,55,Hijau,Hijau
+U2102,Sukarasa,Jasa & Usaha Lainnya,785411.87,9238811.49,,0,1,0,74,Hijau,Kuning
+U2103,Sukarasa,Jasa & Usaha Lainnya,786083.66,9239904.27,,0,2,0,72,Hijau,Kuning
+U2104,Sukarasa,Jasa & Usaha Lainnya,786295.3,9239202.54,,0,2,0,72,Hijau,Kuning
+U2105,Sukarasa,Jasa & Usaha Lainnya,785372.87,9238819.23,,0,1,0,73,Hijau,Kuning
+U2106,Sukarasa,Jasa & Usaha Lainnya,785795.2,9240001.55,,0,2,0,111,Kuning,Kuning
+U2107,Sukarasa,Jasa & Usaha Lainnya,785635.91,9239441.59,,0,2,0,91,Hijau,Kuning
+U2108,Sukarasa,Jasa & Usaha Lainnya,785213.71,9239081.8,,0,1,0,227,Kuning,Merah
+U2109,Sukarasa,Jasa & Usaha Lainnya,785593.3,9239560.34,,0,2,0,103,Kuning,Kuning
+U2110,Sukarasa,Jasa & Usaha Lainnya,785279.25,9239443.41,,0,1,0,177,Kuning,Merah
+U2111,Sukarasa,Jasa & Usaha Lainnya,785243.96,9239727.99,,0,1,0,140,Kuning,Merah
+U2112,Sukarasa,Jasa & Usaha Lainnya,785672.53,9239588.57,,0,2,0,104,Kuning,Kuning
+U2113,Sukarasa,Jasa & Usaha Lainnya,785631.76,9239882.04,,0,2,0,134,Kuning,Merah
+U2114,Sukarasa,Jasa & Usaha Lainnya,785636.05,9239426.65,,0,2,0,92,Hijau,Kuning
+U2115,Sukarasa,Jasa & Usaha Lainnya,785654.46,9239518.4,,0,2,0,109,Kuning,Kuning
+U2116,Sukarasa,Jasa & Usaha Lainnya,785276.01,9239375.04,,0,1,0,177,Kuning,Merah
+U2117,Sukarasa,Jasa & Usaha Lainnya,785636.05,9239426.65,,0,2,0,92,Hijau,Kuning
+U2118,Sukarasa,Toko & Retail,785635.91,9239441.59,,0,2,0,91,Hijau,Kuning
+U2119,Sukarasa,Jasa & Usaha Lainnya,785933.86,9238934.16,,0,2,0,63,Hijau,Hijau
+U2120,Sukarasa,Jasa & Usaha Lainnya,785685.74,9239637.85,,0,2,0,116,Kuning,Merah
+U2121,Sukarasa,Jasa & Usaha Lainnya,785656.47,9239564.09,4.4,18,2,0,107,Kuning,Kuning
