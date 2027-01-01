@@ -1,0 +1,17 @@
+{
+  "place_skew": {
+    "n_tempat": 475,
+    "median_ulasan_per_tempat": 2.0,
+    "top_10_persen_porsi_ulasan": 0.7798,
+    "kuantil_ukuran_tempat": {
+      "0.25": 1.0,
+      "0.5": 2.0,
+      "0.75": 10.5,
+      "0.9": 41.60000000000002,
+      "0.99": 381.37999999999806
+    }
+  },
+  "umap_5fold_mean_gap_cakupan": 0.0194,
+  "umap_5fold_mean_ari_vs_full": 0.4379,
+  "umap_5fold_mean_k": 17.2
+}

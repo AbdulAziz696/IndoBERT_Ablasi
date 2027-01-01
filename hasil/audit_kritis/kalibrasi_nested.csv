@@ -1,0 +1,5 @@
+﻿model,nll_asli,nll_temp_cal,delta_nll,suhu_rata2,f1_macro_asli,f1_macro_cal,membaik_nll
+P0_raw,0.1597,0.1598,0.0001,1.0254,0.656,0.656,False
+E7_f8_ord_lr3,0.168,0.166,-0.0019,1.1266,0.6792,0.6792,True
+B4_soft_over_reg,0.1557,0.1557,0.0,0.9619,0.6965,0.6965,False
+Ens(B1+B4+B5),0.154,0.1539,-0.0001,0.96,0.6966,0.6966,True
