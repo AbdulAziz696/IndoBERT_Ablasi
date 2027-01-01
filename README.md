@@ -1,5 +1,9 @@
 # IndoBERT untuk ulasan UMKM · Eksperimen ablasi
 
+## Aplikasi dan analisis topik
+
+Jalankan `python -m streamlit run app.py` dari folder proyek. Tab **Topik BERTopic** memuat enam tema, penyaringan menurut rating, pengukuran generalisasi untuk lima fold dan pemeriksaan ulasan baru. [Panduan dan hasil BERTopic](BERTOPIC.md) menjelaskan sumber data lokal, kebutuhan encoder dan batas hasil. [Pemetaan ISO/IEC](ISO_BERTOPIC.md) mencatat pengendalian mutu dan risiko. Repositori hanya menyertakan hasil agregat untuk fitur ini.
+
 Buka [laporan hasil](HASIL.md), [grafik](hasil/ablasi.png) atau [tabel perbandingan](hasil/perbandingan.csv) untuk melihat hasil. Kode di folder ini berdiri terpisah dari `IndoBERT_CV`. Data uji akhir tidak digunakan. Seluruh hasil merujuk pada 11.251 ulasan pengembangan dari 475 tempat, dengan label proksi berdasarkan bintang.
 
 ## Berkas yang perlu disimpan

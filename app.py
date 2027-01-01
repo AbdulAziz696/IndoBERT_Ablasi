@@ -30,7 +30,7 @@ SEMUA_VARIAN: dict[str, Varian] = {**VARIAN, "R3_freeze8": Varian(freeze=8)}
 from prediksi import putuskan
 
 st.set_page_config(
-    page_title="IndoBERT Ulasan UMKM",
+    page_title="Ulasan UMKM · IndoBERT dan BERTopic",
     page_icon=":material/psychology:",
     layout="wide",
 )
@@ -449,7 +449,7 @@ with st.sidebar:
             )
 
     st.caption(
-        "Data pengembangan: 11.251 ulasan · 475 tempat. "
+        "Data pengembangan IndoBERT · 11.251 ulasan dari 475 tempat. "
         "Ganti mode Terang/Gelap lewat menu **⋮ → Settings**."
     )
 
@@ -457,18 +457,19 @@ with st.sidebar:
 # ---------------------------------------------------------------------------
 # Header utama
 # ---------------------------------------------------------------------------
-st.title(":material/psychology: IndoBERT sentimen ulasan UMKM")
+st.title(":material/psychology: Sentimen dan topik ulasan UMKM")
 st.caption(
-    "Eksperimen v2 (good fitting: regularisasi, LLRD, ordinal, SupCon, multi-seed) untuk klasifikasi sentimen 3 kelas "
-    "(Negatif, Netral, Positif) dengan analisis pengaruh kata, simulasi kalibrasi *what-if*, dan penandaan `needs_review`."
+    "IndoBERT mengklasifikasikan sentimen negatif, netral, dan positif. "
+    "BERTopic mengelompokkan hal yang dibahas dalam ulasan."
 )
 
-tab_uji, tab_batch, tab_banding, tab_diag = st.tabs(
+tab_uji, tab_batch, tab_banding, tab_diag, tab_topik = st.tabs(
     [
         ":material/chat: Uji ulasan",
         ":material/upload_file: Prediksi batch",
         ":material/analytics: Perbandingan model",
         ":material/biotech: Diagnostik & kalibrasi",
+        ":material/topic: Topik BERTopic",
     ],
     on_change="rerun",
 )
@@ -1361,3 +1362,10 @@ if tab_diag.open:
             )
             fig_box.update_layout(height=340, margin=dict(l=10, r=10, t=10, b=10))
             st.plotly_chart(fig_box, width="stretch")
+
+
+if tab_topik.open:
+    with tab_topik:
+        from topik_ui import tampilkan_topik
+
+        tampilkan_topik()

@@ -12,3 +12,9 @@ matplotlib==3.11.2
 streamlit==1.68.0
 plotly==7.2.0
 huggingface_hub>=0.27.0
+# Pemodelan topik dan inferensi luring
+bertopic==0.17.4
+sentence-transformers==6.3.0
+hdbscan==0.8.44
+umap-learn==0.6.0
+threadpoolctl>=3.2
