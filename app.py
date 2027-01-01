@@ -685,6 +685,10 @@ if tab_uji:
             else:
                 with st.container(border=True):
                     st.subheader("Hasil prediksi")
+                    st.caption(
+                        "Menampilkan probabilitas tiap kelas sentimen. Jika selisih skor tertinggi dan kedua (`margin`) "
+                        "di bawah ambang, ulasan otomatis ditandai `needs_review` agar ditelaah manual."
+                    )
                     status_badge = (
                         ":orange-badge[:material/flag: Perlu ditinjau (needs_review)]"
                         if res["needs_review"]
@@ -879,6 +883,10 @@ if tab_uji:
 if tab_batch:
     with st.container():
         st.subheader("Prediksi banyak ulasan sekaligus")
+        st.caption(
+            "Memproses ratusan ulasan sekaligus menjadi distribusi sentimen, tingkat keyakinan (`margin`), "
+            "dan daftar prioritas ulasan yang perlu ditinjau manusia (`needs_review`)."
+        )
         if not inferensi_tersedia:
             st.warning(
                 "Prediksi batch memerlukan bobot model lokal di `lokal/model/` atau `lokal/cv_lama/`. "
@@ -1211,6 +1219,10 @@ if tab_banding:
         with col_s1:
             with st.container(border=True):
                 st.markdown("**Trade-off F1 Makro OOF vs selisih latih–validasi**")
+                st.caption(
+                    "Makin ke **atas** = performa makin bagus (`F1 Makro` tinggi). Makin ke **kiri** = makin *good fitting* "
+                    "(selisih latih–validasi `gap` kecil, risiko overfitting rendah)."
+                )
                 fig_sc = px.scatter(
                     df_pf,
                     x="gap",
@@ -1233,6 +1245,10 @@ if tab_banding:
             # Fitur "LEBIH" 4: Forest Plot Bootstrap 95% CI vs P0
             with st.container(border=True):
                 st.markdown("**Interval bootstrap 95% selisih F1 Makro vs P0**")
+                st.caption(
+                    "Menunjukkan kestabilan peningkatan terhadap `P0_raw` pada 475 tempat (2.000 kali bootstrap). "
+                    "Jika seluruh garis berada di kanan **0**, peningkatan dianggap konsisten positif."
+                )
                 df_ci = df_pf[df_pf["name"] != "P0_raw"].sort_values("delta", ascending=True).copy()
                 fig_ci = go.Figure()
                 for grup, gdf in df_ci.groupby("Grup"):
@@ -1305,6 +1321,10 @@ if tab_diag:
         if audit_data:
             sn = audit_data.get("salah_netral", {})
             st.subheader("Diagnostik kesalahan kelas Netral (P0)")
+            st.caption(
+                "Menjelaskan mengapa kelas Netral (bintang 3) sulit diprediksi: jumlah sampelnya sangat sedikit (2,4%), "
+                "serta sebagian teksnya tidak cocok dengan bintang 3 (*label noise*) atau mengandung sarkasme."
+            )
             with st.container(horizontal=True):
                 st.metric("Total kelas Netral", f"{audit_data.get('netral', 0)}", "dari 11.251 ulasan", delta_color="off", border=True)
                 st.metric("Salah prediksi (P0)", f"{sn.get('jumlah', 0)}", f"{sn.get('diprediksi_negatif', 0)} → Neg · {sn.get('diprediksi_positif', 0)} → Pos", delta_color="off", border=True)
@@ -1317,6 +1337,10 @@ if tab_diag:
         with col_k1:
             with st.container(border=True):
                 st.markdown("**Diagram reliabilitas kalibrasi (P0–P3)**")
+                st.caption(
+                    "Garis putus-putus diagonal berarti kalibrasi sempurna: skor 70% benar-benar tepat 70% kali. "
+                    "Kurva di bawah garis menandakan model terlalu percaya diri (*overconfident*)."
+                )
                 target_bin = st.segmented_control(
                     "Target",
                     options=["kelas_terpilih", "netral"],
@@ -1383,6 +1407,10 @@ if tab_diag:
                     )
 
         st.subheader("Kurva pelatihan per epoch (Eksperimen v2)")
+        st.caption(
+            "Menunjukkan proses belajar model dari epoch ke epoch. Jika *train loss* terus turun tetapi *val loss* "
+            "mulai naik, itu tanda awal overfitting sehingga pelatihan dihentikan di titik terbaik."
+        )
         varian_latih = sorted(semua_epoch_df["name"].unique().tolist())
         idx_def = varian_latih.index(varian_aktif) if varian_aktif in varian_latih else 0
         pilih_ep = st.selectbox(
@@ -1426,6 +1454,10 @@ if tab_diag:
 
         with st.container(border=True):
             st.markdown("**Sebaran F1 luar per fold (seluruh varian)**")
+            st.caption(
+                "Kotak yang makin tinggi dan makin pendek menandakan performa tinggi sekaligus stabil "
+                "di kelima kelompok tempat uji luar."
+            )
             pf_plot = per_fold_df.copy()
             pf_plot["Grup"] = pf_plot["name"].map(lambda n: INFO_VARIAN.get(n, {"grup": "Lainnya"})["grup"])
             pf_plot["Kode"] = pf_plot["name"].map(lambda n: n.split("_")[0])
