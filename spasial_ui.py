@@ -20,10 +20,15 @@ except ImportError:
     _FOLIUM_TERSEDIA = False
 
 SUMBER_SPASIAL = Path(__file__).resolve().parent / "hasil" / "spasial"
+BATAS_GEOJSON = SUMBER_SPASIAL / "batas_kelurahan.geojson"
 WARNA_ZONA = {
     "Merah": "#dc2626",
     "Kuning": "#d97706",
     "Hijau": "#16a34a",
+}
+WARNA_BATAS = {
+    "Sarijadi": "#dc2626",
+    "Sukarasa": "#2563eb",
 }
 LABEL_ZONA = {
     "Merah": "Tinggi (kompetisi padat, ≥ P75)",
@@ -123,6 +128,22 @@ def ringkas_umkm_sekitar_kampus(sub: pd.DataFrame, kol_zona: str, radius_m: floa
     return pd.DataFrame(baris)
 
 
+@st.cache_data(max_entries=2, show_spinner=False)
+def baca_batas_kelurahan() -> dict | None:
+    """Muat poligon batas administratif per kelurahan (publik, aman untuk Cloud)."""
+    kandidat = [
+        BATAS_GEOJSON,
+        Path(__file__).resolve().parent / "data" / "wilayah_sarijadi_sukarasa.geojson",
+    ]
+    for p in kandidat:
+        if p.is_file():
+            try:
+                return json.loads(p.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+    return None
+
+
 def buat_peta_leaflet(
     sub: pd.DataFrame,
     kol_zona: str,
@@ -131,6 +152,9 @@ def buat_peta_leaflet(
     pakai_kampus: bool = True,
     pakai_radius_kampus: bool = False,
     radius_kampus_m: float = RADIUS_KAMPUS_M,
+    pakai_batas: bool = True,
+    kelurahan_aktif: str = "Semua",
+    batas_geojson: dict | None = None,
 ) -> "folium.Map":
     """Bangun peta interaktif Leaflet (open-source, gratis, tanpa API key)."""
     lat_mean = float(sub["latitude"].mean())
@@ -179,6 +203,34 @@ def buat_peta_leaflet(
 
     Fullscreen(position="topleft").add_to(peta)
     MiniMap(toggle_display=True, position="bottomright", minimized=True).add_to(peta)
+
+    if pakai_batas and batas_geojson:
+        fg_batas = folium.FeatureGroup(name="Batas wilayah kelurahan", show=True)
+        for feat in batas_geojson.get("features", []):
+            props = feat.get("properties", {})
+            nama_kel = str(props.get("wilayah", "Wilayah"))
+            kode_pos = str(props.get("kode_pos", ""))
+            warna_garis = WARNA_BATAS.get(nama_kel, "#dc2626")
+            fokus = (kelurahan_aktif == "Semua") or (kelurahan_aktif == nama_kel)
+            tooltip_b = f"Batas Kel. {nama_kel}" + (f" ({kode_pos})" if kode_pos else "")
+
+            def _gaya_batas(_feat, w=warna_garis, f=fokus):
+                return {
+                    "color": w,
+                    "weight": 2.8 if f else 1.5,
+                    "opacity": 0.92 if f else 0.35,
+                    "dashArray": "5, 6",
+                    "fillColor": w,
+                    "fillOpacity": 0.06 if f else 0.01,
+                }
+
+            folium.GeoJson(
+                feat,
+                name=f"Batas {nama_kel}",
+                style_function=_gaya_batas,
+                tooltip=folium.Tooltip(tooltip_b, sticky=True),
+            ).add_to(fg_batas)
+        fg_batas.add_to(peta)
 
     if pakai_heatmap:
         t_max = max(float(sub["tetangga_250m"].max()), 1.0)
@@ -356,9 +408,9 @@ def tampilkan_spasial() -> None:
         if mode_peta == "Peta interaktif (Leaflet)":
             lapisan = g3.pills(
                 "Lapisan tambahan",
-                options=["Kampus acuan", "Lingkaran radius", "Heatmap kepadatan", "Klaster marker"],
+                options=["Batas kelurahan", "Kampus acuan", "Lingkaran radius", "Heatmap kepadatan", "Klaster marker"],
                 selection_mode="multi",
-                default=["Kampus acuan"],
+                default=["Batas kelurahan", "Kampus acuan"],
                 key="sp_lapisan",
             ) or []
             if "Kampus acuan" in lapisan or "Lingkaran radius" in lapisan:
@@ -389,6 +441,8 @@ def tampilkan_spasial() -> None:
         elif mode_peta == "Peta interaktif (Leaflet)":
             pakai_radius = "Lingkaran radius" in lapisan
             pakai_kampus = ("Kampus acuan" in lapisan) or pakai_radius
+            pakai_batas = "Batas kelurahan" in lapisan
+            batas_geo = baca_batas_kelurahan() if pakai_batas else None
             peta = buat_peta_leaflet(
                 sub,
                 kol_zona=kol_zona,
@@ -397,6 +451,9 @@ def tampilkan_spasial() -> None:
                 pakai_kampus=pakai_kampus,
                 pakai_radius_kampus=pakai_radius,
                 radius_kampus_m=radius_kampus_m,
+                pakai_batas=pakai_batas,
+                kelurahan_aktif=pilih_kel,
+                batas_geojson=batas_geo,
             )
             st_folium(peta, width=None, height=520, returned_objects=[], key="sp_folium_map")
             st.caption(
@@ -409,7 +466,9 @@ def tampilkan_spasial() -> None:
                 ":red[**● Merah**] padat (≥ P75) · "
                 ":orange[**● Kuning**] sedang (P25–<P75) · "
                 ":green[**● Hijau**] renggang / peluang ruang (< P25) · "
-                ":blue[**▲ Kampus acuan**] (ULBI, POLBAN, Unpas IV, Poltekpar NHI, UPI)"
+                ":blue[**▲ Kampus acuan**] · "
+                ":red[**╌╌ Batas Sarijadi**] · "
+                ":blue[**╌╌ Batas Sukarasa**]"
             )
         else:
             fig = px.scatter(
