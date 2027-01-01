@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import json
+import math
 from pathlib import Path
 
 import pandas as pd
@@ -30,12 +31,105 @@ LABEL_ZONA = {
     "Hijau": "Rendah (peluang ruang, < P25)",
 }
 
+# Titik acuan kampus terverifikasi di dalam & perbatasan langsung Kel. Sarijadi & Sukarasa
+KAMPUS_ACUAN: list[dict] = [
+    {
+        "nama": "ULBI (Poltekpos & STIMLOG)",
+        "singkat": "ULBI",
+        "status": "Dalam Kel. Sarijadi",
+        "alamat": "Jl. Sariasih No. 54, Kel. Sarijadi, Kec. Sukasari",
+        "latitude": -6.874714,
+        "longitude": 107.575622,
+        "dalam_kelurahan": True,
+    },
+    {
+        "nama": "Politeknik Negeri Bandung (POLBAN)",
+        "singkat": "POLBAN",
+        "status": "Perbatasan utara Sarijadi",
+        "alamat": "Jl. Gegerkalong Hilir, Ciwaruga (berbatasan langsung dengan Sarijadi)",
+        "latitude": -6.872290,
+        "longitude": 107.574600,
+        "dalam_kelurahan": False,
+    },
+    {
+        "nama": "Universitas Pasundan (Unpas) Setiabudhi",
+        "singkat": "Unpas IV",
+        "status": "Perbatasan timur Sukarasa",
+        "alamat": "Jl. Dr. Setiabudhi No. 193, Kel. Gegerkalong, Kec. Sukasari",
+        "latitude": -6.866502,
+        "longitude": 107.593245,
+        "dalam_kelurahan": False,
+    },
+    {
+        "nama": "Poltekpar NHI Bandung",
+        "singkat": "Poltekpar NHI",
+        "status": "Perbatasan timur Sukarasa",
+        "alamat": "Jl. Dr. Setiabudhi No. 186, Hegarmanah, Kec. Cidadap",
+        "latitude": -6.868400,
+        "longitude": 107.594700,
+        "dalam_kelurahan": False,
+    },
+    {
+        "nama": "Universitas Pendidikan Indonesia (UPI)",
+        "singkat": "UPI",
+        "status": "Perbatasan timur laut Sukarasa",
+        "alamat": "Jl. Dr. Setiabudhi No. 229, Kel. Isola, Kec. Sukasari",
+        "latitude": -6.861100,
+        "longitude": 107.594300,
+        "dalam_kelurahan": False,
+    },
+]
+RADIUS_KAMPUS_M = 500.0
+
+
+def _jarak_haversine_m(lat1: float, lon1: float, lat2_arr, lon2_arr):
+    """Jarak geodesik (meter) antara satu titik acuan dan array titik lat/lon."""
+    import numpy as np
+
+    r = 6371000.0
+    p1 = math.radians(lat1)
+    p2 = np.radians(lat2_arr)
+    dp = np.radians(lat2_arr - lat1)
+    dl = np.radians(lon2_arr - lon1)
+    a = np.sin(dp / 2.0) ** 2 + math.cos(p1) * np.cos(p2) * np.sin(dl / 2.0) ** 2
+    return 2.0 * r * np.arcsin(np.sqrt(np.clip(a, 0.0, 1.0)))
+
+
+def ringkas_umkm_sekitar_kampus(sub: pd.DataFrame, kol_zona: str, radius_m: float = RADIUS_KAMPUS_M) -> pd.DataFrame:
+    """Hitung jumlah UMKM terfilter dalam radius tertentu dari setiap kampus acuan."""
+    lats = sub["latitude"].to_numpy(float)
+    lons = sub["longitude"].to_numpy(float)
+    baris = []
+    for k in KAMPUS_ACUAN:
+        if len(sub) == 0:
+            n_rad = n_hijau = n_merah = 0
+            terdekat = None
+        else:
+            d = _jarak_haversine_m(k["latitude"], k["longitude"], lats, lons)
+            mask = d <= radius_m
+            n_rad = int(mask.sum())
+            z_rad = sub.loc[mask, kol_zona]
+            n_hijau = int((z_rad == "Hijau").sum())
+            n_merah = int((z_rad == "Merah").sum())
+            terdekat = round(float(d.min()), 0)
+        baris.append({
+            "Kampus": k["singkat"],
+            "Status lokasi": k["status"],
+            f"UMKM ≤ {int(radius_m)} m": n_rad,
+            "Zona Hijau": n_hijau,
+            "Zona Merah": n_merah,
+            "Jarak terdekat (m)": terdekat,
+        })
+    return pd.DataFrame(baris)
+
 
 def buat_peta_leaflet(
     sub: pd.DataFrame,
     kol_zona: str,
     pakai_heatmap: bool = False,
     pakai_klaster: bool = False,
+    pakai_kampus: bool = True,
+    pakai_radius_kampus: bool = False,
 ) -> "folium.Map":
     """Bangun peta interaktif Leaflet (open-source, gratis, tanpa API key)."""
     lat_mean = float(sub["latitude"].mean())
@@ -138,16 +232,52 @@ def buat_peta_leaflet(
         ).add_to(wadah)
 
     wadah.add_to(peta)
+
+    if pakai_kampus:
+        fg_kampus = folium.FeatureGroup(name="Titik kampus acuan", show=True)
+        for k in KAMPUS_ACUAN:
+            warna_pin = "darkblue" if k["dalam_kelurahan"] else "cadetblue"
+            warna_lingkar = "#1d4ed8" if k["dalam_kelurahan"] else "#0284c7"
+            if pakai_radius_kampus:
+                folium.Circle(
+                    location=[k["latitude"], k["longitude"]],
+                    radius=RADIUS_KAMPUS_M,
+                    color=warna_lingkar,
+                    weight=1.5,
+                    dash_array="5 5",
+                    fill=True,
+                    fill_color=warna_lingkar,
+                    fill_opacity=0.08,
+                    tooltip=f"Radius {int(RADIUS_KAMPUS_M)} m — {k['singkat']}",
+                ).add_to(fg_kampus)
+
+            popup_k = (
+                f"<div style='font-family:system-ui,sans-serif;font-size:12px;line-height:1.45;min-width:200px;'>"
+                f"<b style='font-size:13px;color:{warna_lingkar};'>{html.escape(k['nama'])}</b><br>"
+                f"<b>Status:</b> {html.escape(k['status'])}<br>"
+                f"<b>Alamat:</b> {html.escape(k['alamat'])}<br>"
+                f"<span style='color:#64748b;font-size:11px;'>{k['latitude']:.6f}, {k['longitude']:.6f}</span>"
+                f"</div>"
+            )
+            folium.Marker(
+                location=[k["latitude"], k["longitude"]],
+                tooltip=f"🎓 {k['singkat']} ({k['status']})",
+                popup=folium.Popup(popup_k, max_width=270),
+                icon=folium.Icon(color=warna_pin, icon="graduation-cap", prefix="fa"),
+            ).add_to(fg_kampus)
+        fg_kampus.add_to(peta)
+
     folium.LayerControl(position="topright", collapsed=True).add_to(peta)
 
     if len(sub) > 1:
-        peta.fit_bounds(
-            [
-                [float(sub["latitude"].min()), float(sub["longitude"].min())],
-                [float(sub["latitude"].max()), float(sub["longitude"].max())],
-            ],
-            padding=(18, 18),
-        )
+        lat_min, lat_max = float(sub["latitude"].min()), float(sub["latitude"].max())
+        lon_min, lon_max = float(sub["longitude"].min()), float(sub["longitude"].max())
+        if pakai_kampus:
+            lat_min = min(lat_min, min(k["latitude"] for k in KAMPUS_ACUAN))
+            lat_max = max(lat_max, max(k["latitude"] for k in KAMPUS_ACUAN))
+            lon_min = min(lon_min, min(k["longitude"] for k in KAMPUS_ACUAN))
+            lon_max = max(lon_max, max(k["longitude"] for k in KAMPUS_ACUAN))
+        peta.fit_bounds([[lat_min, lon_min], [lat_max, lon_max]], padding=(22, 22))
     return peta
 
 
@@ -220,9 +350,9 @@ def tampilkan_spasial() -> None:
         if mode_peta == "Peta interaktif (Leaflet)":
             lapisan = g3.pills(
                 "Lapisan tambahan",
-                options=["Heatmap kepadatan", "Klaster marker"],
+                options=["Kampus acuan", "Radius 500 m kampus", "Heatmap kepadatan", "Klaster marker"],
                 selection_mode="multi",
-                default=[],
+                default=["Kampus acuan"],
                 key="sp_lapisan",
             ) or []
 
@@ -240,23 +370,28 @@ def tampilkan_spasial() -> None:
         if sub.empty:
             st.warning("Tidak ada titik UMKM untuk filter ini. Pilih minimal satu zona atau ubah filter kelurahan/kategori.")
         elif mode_peta == "Peta interaktif (Leaflet)":
+            pakai_radius = "Radius 500 m kampus" in lapisan
+            pakai_kampus = ("Kampus acuan" in lapisan) or pakai_radius
             peta = buat_peta_leaflet(
                 sub,
                 kol_zona=kol_zona,
                 pakai_heatmap="Heatmap kepadatan" in lapisan,
                 pakai_klaster="Klaster marker" in lapisan,
+                pakai_kampus=pakai_kampus,
+                pakai_radius_kampus=pakai_radius,
             )
             st_folium(peta, width=None, height=520, returned_objects=[], key="sp_folium_map")
             st.caption(
                 f"Peta open-source **Leaflet** (OpenStreetMap, Esri Street Map, Esri Satelit, OpenTopoMap — ganti layer lewat ikon kanan atas). "
                 f"Menampilkan **{len(sub):,}** titik UMKM **anonim** (tanpa nama/alamat) di Sarijadi–Sukarasa, Bandung. "
-                f"Klik titik untuk melihat detail zona, jumlah tetangga 250 m, rating, dan klaster."
+                f"Pin biru menandai **kampus acuan mahasiswa** (biru tua = di dalam Kel. Sarijadi, biru muda = perbatasan langsung)."
             )
             st.caption(
                 "Legenda zona: "
                 ":red[**● Merah**] padat (≥ P75) · "
                 ":orange[**● Kuning**] sedang (P25–<P75) · "
-                ":green[**● Hijau**] renggang / peluang ruang (< P25)"
+                ":green[**● Hijau**] renggang / peluang ruang (< P25) · "
+                ":blue[**▲ Kampus acuan**] (ULBI, POLBAN, Unpas IV, Poltekpar NHI, UPI)"
             )
         else:
             fig = px.scatter(
@@ -285,6 +420,25 @@ def tampilkan_spasial() -> None:
         vc.columns = ["Zona", "Jumlah UMKM"]
         vc["Arti zona"] = vc["Zona"].map(LABEL_ZONA)
         st.dataframe(vc, hide_index=True)
+
+        if punya_latlon and not sub.empty:
+            st.subheader("Jangkauan UMKM dari kampus acuan (radius 500 m)", anchor=False)
+            df_k = ringkas_umkm_sekitar_kampus(sub, kol_zona=kol_zona, radius_m=RADIUS_KAMPUS_M)
+            st.dataframe(
+                df_k,
+                hide_index=True,
+                column_config={
+                    f"UMKM ≤ {int(RADIUS_KAMPUS_M)} m": st.column_config.NumberColumn(format="%d"),
+                    "Zona Hijau": st.column_config.NumberColumn(format="%d"),
+                    "Zona Merah": st.column_config.NumberColumn(format="%d"),
+                    "Jarak terdekat (m)": st.column_config.NumberColumn(format="%.0f m"),
+                },
+            )
+            st.caption(
+                "Dihitung menggunakan jarak geodesik (Haversine) dari titik kampus ke UMKM terfilter di atas. "
+                "Catatan administratif: dari 5 kampus acuan mahasiswa tersebut, **ULBI** berada tepat di dalam **Kel. Sarijadi**, "
+                "sedangkan **POLBAN**, **Unpas IV**, **Poltekpar NHI**, dan **UPI** berada di perbatasan langsung Sarijadi–Sukarasa."
+            )
 
     with tab_peluang:
         st.caption(
