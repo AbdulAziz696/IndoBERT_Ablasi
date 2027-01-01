@@ -11,6 +11,8 @@ scipy==1.18.1
 matplotlib==3.11.2
 streamlit==1.68.0
 plotly==7.2.0
+folium>=0.17.0
+streamlit-folium>=0.22.0
 huggingface_hub>=0.27.0
 # Pemodelan topik dan inferensi luring
 bertopic==0.17.4

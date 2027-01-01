@@ -1,6 +1,7 @@
-"""Tampilan interaktif Spasial (UTM 48S, Zonasi) & Rekomendasi Skor Peluang S(a,k)."""
+"""Tampilan interaktif Spasial (Peta Leaflet, UTM 48S, Zonasi) & Rekomendasi Skor Peluang S(a,k)."""
 from __future__ import annotations
 
+import html
 import json
 from pathlib import Path
 
@@ -8,12 +9,146 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
+try:
+    import folium
+    from folium.plugins import Fullscreen, HeatMap, MarkerCluster, MiniMap
+    from streamlit_folium import st_folium
+
+    _FOLIUM_TERSEDIA = True
+except ImportError:
+    _FOLIUM_TERSEDIA = False
+
 SUMBER_SPASIAL = Path(__file__).resolve().parent / "hasil" / "spasial"
 WARNA_ZONA = {
     "Merah": "#dc2626",
     "Kuning": "#d97706",
     "Hijau": "#16a34a",
 }
+LABEL_ZONA = {
+    "Merah": "Tinggi (kompetisi padat, ≥ P75)",
+    "Kuning": "Sedang (P25 – < P75)",
+    "Hijau": "Rendah (peluang ruang, < P25)",
+}
+
+
+def buat_peta_leaflet(
+    sub: pd.DataFrame,
+    kol_zona: str,
+    pakai_heatmap: bool = False,
+    pakai_klaster: bool = False,
+) -> "folium.Map":
+    """Bangun peta interaktif Leaflet (open-source, gratis, tanpa API key)."""
+    lat_mean = float(sub["latitude"].mean())
+    lon_mean = float(sub["longitude"].mean())
+
+    peta = folium.Map(
+        location=[lat_mean, lon_mean],
+        zoom_start=15,
+        tiles=None,
+        control_scale=True,
+        prefer_canvas=True,
+    )
+
+    # Pilihan basemap 100% open-source & gratis tanpa API key
+    folium.TileLayer(
+        tiles="OpenStreetMap",
+        name="OpenStreetMap (Jalan)",
+        overlay=False,
+        control=True,
+        show=True,
+    ).add_to(peta)
+    folium.TileLayer(
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS",
+        name="Esri Street Map (Bersih)",
+        overlay=False,
+        control=True,
+        show=False,
+    ).add_to(peta)
+    folium.TileLayer(
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics",
+        name="Esri Satelit (Realistis)",
+        overlay=False,
+        control=True,
+        show=False,
+    ).add_to(peta)
+    folium.TileLayer(
+        tiles="https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+        attr="Map data: &copy; OpenStreetMap contributors, SRTM | Map style: &copy; OpenTopoMap (CC-BY-SA)",
+        name="OpenTopoMap (Topografi)",
+        overlay=False,
+        control=True,
+        show=False,
+    ).add_to(peta)
+
+    Fullscreen(position="topleft").add_to(peta)
+    MiniMap(toggle_display=True, position="bottomright", minimized=True).add_to(peta)
+
+    if pakai_heatmap:
+        t_max = max(float(sub["tetangga_250m"].max()), 1.0)
+        heat_data = [
+            [float(r.latitude), float(r.longitude), max(float(r.tetangga_250m) / t_max, 0.1)]
+            for r in sub.itertuples(index=False)
+        ]
+        HeatMap(
+            heat_data,
+            name="Heatmap kepadatan (250 m)",
+            radius=18,
+            blur=22,
+            min_opacity=0.25,
+            gradient={0.2: "#16a34a", 0.55: "#f59e0b", 1.0: "#dc2626"},
+            show=True,
+        ).add_to(peta)
+
+    wadah: folium.FeatureGroup | MarkerCluster
+    if pakai_klaster:
+        wadah = MarkerCluster(name="Titik UMKM (Klaster)", show=True)
+    else:
+        wadah = folium.FeatureGroup(name="Titik UMKM (Anonim)", show=True)
+
+    for r in sub.itertuples(index=False):
+        zona = str(getattr(r, kol_zona))
+        warna = WARNA_ZONA.get(zona, "#64748b")
+        id_anon = html.escape(str(r.id_anon))
+        kel = html.escape(str(r.kelurahan))
+        kat = html.escape(str(r.kategori))
+        popup_html = (
+            f"<div style='font-family:system-ui,sans-serif;font-size:12px;line-height:1.45;min-width:190px;'>"
+            f"<b style='font-size:13px;'>{id_anon}</b> · <span style='color:{warna};font-weight:700;'>Zona {zona}</span><br>"
+            f"<b>Kelurahan:</b> {kel}<br>"
+            f"<b>Kategori:</b> {kat}<br>"
+            f"<b>Tetangga (250 m):</b> {int(r.tetangga_250m)} usaha<br>"
+            f"<b>Rating rata-rata:</b> {float(r.rating_rata):.2f} ({int(r.jumlah_ulasan)} ulasan)<br>"
+            f"<b>Klaster K-Means++:</b> {int(r.klaster_kmeans)}<br>"
+            f"<span style='color:#64748b;font-size:11px;'>{float(r.latitude):.5f}, {float(r.longitude):.5f}</span>"
+            f"</div>"
+        )
+        tooltip_txt = f"{id_anon} | {r.kategori} | Zona {zona} ({int(r.tetangga_250m)} tetangga)"
+        folium.CircleMarker(
+            location=[float(r.latitude), float(r.longitude)],
+            radius=5,
+            color="#ffffff" if not pakai_klaster else warna,
+            weight=1,
+            fill=True,
+            fill_color=warna,
+            fill_opacity=0.82,
+            tooltip=tooltip_txt,
+            popup=folium.Popup(popup_html, max_width=260),
+        ).add_to(wadah)
+
+    wadah.add_to(peta)
+    folium.LayerControl(position="topright", collapsed=True).add_to(peta)
+
+    if len(sub) > 1:
+        peta.fit_bounds(
+            [
+                [float(sub["latitude"].min()), float(sub["longitude"].min())],
+                [float(sub["latitude"].max()), float(sub["longitude"].max())],
+            ],
+            padding=(18, 18),
+        )
+    return peta
 
 
 @st.cache_data(max_entries=2, show_spinner=False)
@@ -27,8 +162,8 @@ def baca_spasial(versi: tuple[int, ...]) -> tuple[pd.DataFrame, pd.DataFrame, di
 def tampilkan_spasial() -> None:
     st.header("Peta zonasi & rekomendasi peluang UMKM", anchor=False)
     st.caption(
-        "Implementasi Bab 3.4, 3.6–3.7, dan 4.2/4.4: proyeksi koordinat **UTM Zona 48S (meter)**, "
-        "clustering spasial **K-Means++ / DBSCAN**, zonasi persaingan radius **250 m** (`P25`/`P75`), "
+        "Implementasi Bab 3.4, 3.6–3.7, dan 4.2/4.4: peta interaktif **Leaflet/OpenStreetMap** (`lat`/`lon` anonim), "
+        "proyeksi **UTM Zona 48S (meter)**, clustering **K-Means++ / DBSCAN**, zonasi persaingan radius **250 m** (`P25`/`P75`), "
         "dan integrasi skor peluang **`S(a,k) = w1·(1 − D(a,k)) + w2·N(a,k)`**."
     )
 
@@ -48,7 +183,7 @@ def tampilkan_spasial() -> None:
     c4.metric("Beda zona (gab vs pisah)", f"{info['beda_zona_gab_vs_terpisah']:,}".replace(",", "."), "UMKM bergeser zona", delta_color="off", border=True)
 
     tab_peta, tab_peluang = st.tabs(
-        [":material/map: Peta zonasi (UTM 48S)", ":material/trending_up: Skor peluang S(a,k)"],
+        [":material/map: Peta sebaran & zonasi", ":material/trending_up: Skor peluang S(a,k)"],
         on_change="ignore",
     )
 
@@ -65,15 +200,64 @@ def tampilkan_spasial() -> None:
             key="sp_mode_zona",
         ) or "Gabungan"
 
+        g1, g2, g3 = st.columns([1, 1.3, 1.1])
+        pilih_zona = g1.pills(
+            "Filter zona persaingan",
+            options=["Merah", "Kuning", "Hijau"],
+            selection_mode="multi",
+            default=["Merah", "Kuning", "Hijau"],
+            key="sp_zona_filter",
+        )
+        punya_latlon = {"latitude", "longitude"}.issubset(titik.columns) and _FOLIUM_TERSEDIA
+        opsi_mode = ["Peta interaktif (Leaflet)", "Plot UTM 48S (meter)"] if punya_latlon else ["Plot UTM 48S (meter)"]
+        mode_peta = g2.segmented_control(
+            "Tampilan peta",
+            options=opsi_mode,
+            default=opsi_mode[0],
+            key="sp_mode_peta",
+        ) or opsi_mode[0]
+        lapisan = []
+        if mode_peta == "Peta interaktif (Leaflet)":
+            lapisan = g3.pills(
+                "Lapisan tambahan",
+                options=["Heatmap kepadatan", "Klaster marker"],
+                selection_mode="multi",
+                default=[],
+                key="sp_lapisan",
+            ) or []
+
         kol_zona = "zona_gabungan" if mode_zona == "Gabungan" else "zona_terpisah"
         sub = titik.copy()
         if pilih_kel != "Semua":
             sub = sub[sub["kelurahan"] == pilih_kel]
         if pilih_kat != "Semua":
             sub = sub[sub["kategori"] == pilih_kat]
+        if pilih_zona:
+            sub = sub[sub[kol_zona].isin(pilih_zona)]
+        else:
+            sub = sub.iloc[0:0]
 
         if sub.empty:
-            st.warning("Tidak ada titik UMKM untuk filter ini.")
+            st.warning("Tidak ada titik UMKM untuk filter ini. Pilih minimal satu zona atau ubah filter kelurahan/kategori.")
+        elif mode_peta == "Peta interaktif (Leaflet)":
+            peta = buat_peta_leaflet(
+                sub,
+                kol_zona=kol_zona,
+                pakai_heatmap="Heatmap kepadatan" in lapisan,
+                pakai_klaster="Klaster marker" in lapisan,
+            )
+            st_folium(peta, width=None, height=520, returned_objects=[], key="sp_folium_map")
+            st.caption(
+                f"Peta open-source **Leaflet** (OpenStreetMap, Esri Street Map, Esri Satelit, OpenTopoMap — ganti layer lewat ikon kanan atas). "
+                f"Menampilkan **{len(sub):,}** titik UMKM **anonim** (tanpa nama/alamat) di Sarijadi–Sukarasa, Bandung. "
+                f"Klik titik untuk melihat detail zona, jumlah tetangga 250 m, rating, dan klaster."
+            )
+            st.caption(
+                "Legenda zona: "
+                ":red[**● Merah**] padat (≥ P75) · "
+                ":orange[**● Kuning**] sedang (P25–<P75) · "
+                ":green[**● Hijau**] renggang / peluang ruang (< P25)"
+            )
         else:
             fig = px.scatter(
                 sub,
@@ -94,8 +278,12 @@ def tampilkan_spasial() -> None:
                 f"Sebanyak **{info['beda_zona_gab_vs_terpisah']:,}** usaha berubah zona bila ambang dipisah per kelurahan."
             )
 
+        if not _FOLIUM_TERSEDIA:
+            st.info("Paket `folium` / `streamlit-folium` belum terpasang; menampilkan plot UTM 48S.")
+
         vc = sub[kol_zona].value_counts().reindex(["Merah", "Kuning", "Hijau"], fill_value=0).reset_index()
         vc.columns = ["Zona", "Jumlah UMKM"]
+        vc["Arti zona"] = vc["Zona"].map(LABEL_ZONA)
         st.dataframe(vc, hide_index=True)
 
     with tab_peluang:

@@ -126,6 +126,8 @@ def main() -> None:
         "id_anon": [f"U{i+1:04d}" for i in range(len(df))],
         "kelurahan": df["kelurahan"].astype(str),
         "kategori": df["kategori"].astype(str),
+        "latitude": np.round(df["latitude"].to_numpy(float), 6),
+        "longitude": np.round(df["longitude"].to_numpy(float), 6),
         "utm_x": np.round(x_utm, 2),
         "utm_y": np.round(y_utm, 2),
         "rating_rata": df["rating_rata"].astype(float),
