@@ -8,6 +8,7 @@ import pandas as pd
 import streamlit as st
 
 SUMBER = Path(__file__).resolve().parent / "hasil" / "bertopic"
+SUMBER_UMAP = Path(__file__).resolve().parent / "hasil" / "bertopic_umap"
 BINTANG = {"Semua": "n", "1–2 bintang": "negatif", "3 bintang": "netral", "4–5 bintang": "positif"}
 KOLOM = ["topik", "nama", "kata", "n", "tempat", "negatif", "netral", "positif"]
 UKURAN = {
@@ -239,3 +240,67 @@ def tampilkan_topik() -> None:
                 mime="text/csv", icon=":material/download:", on_click="ignore", key=f"bt_unduh_{nama}",
             )
     coba(topik)
+    tampilkan_umap_perbandingan()
+
+
+@st.cache_data(max_entries=2, show_spinner=False)
+def baca_umap(versi: tuple[int, ...]) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, pd.DataFrame, dict]:
+    topik_u = pd.read_csv(SUMBER_UMAP / "topik.csv", keep_default_na=False)
+    peta_u = pd.read_csv(SUMBER_UMAP / "pemetaan_aspek_tabel315.csv", keep_default_na=False)
+    hybrid_u = pd.read_csv(SUMBER_UMAP / "hybrid_aspek.csv", keep_default_na=False)
+    banding_u = pd.read_csv(SUMBER_UMAP / "perbandingan_metode.csv", keep_default_na=False)
+    info_u = json.loads((SUMBER_UMAP / "ringkasan.json").read_text(encoding="utf-8"))
+    return topik_u, peta_u, hybrid_u, banding_u, info_u
+
+
+def tampilkan_umap_perbandingan() -> None:
+    berkas = ["topik.csv", "pemetaan_aspek_tabel315.csv", "hybrid_aspek.csv", "perbandingan_metode.csv", "ringkasan.json"]
+    if not all((SUMBER_UMAP / f).is_file() for f in berkas):
+        return
+    versi = tuple((SUMBER_UMAP / f).stat().st_mtime_ns for f in berkas)
+    topik_u, peta_u, hybrid_u, banding_u, info_u = baca_umap(versi)
+
+    with st.container(border=True):
+        st.subheader("Pembanding paralel: UMAP + HDBSCAN + c-TF-IDF", anchor=False)
+        st.caption(
+            "Jalur aditif sesuai dokumen III-23 yang berjalan berdampingan dengan PCA + KMeans. "
+            "Model sentimen IndoBERT dan hasil utama di atas tidak berubah."
+        )
+        with st.grid(4, min_column_width=140):
+            st.metric("Topik ditemukan", jumlah(info_u["k_topik"]))
+            st.metric("Outlier (-1)", f"{jumlah(info_u['n_outlier'])} ({persen(info_u['persen_outlier'])})")
+            st.metric("NPMI / ARI", f"{skor(info_u['npmi'])} / {skor(info_u['ari'])}")
+            st.metric("Cakupan hybrid outlier", persen(info_u["hybrid_persen_outlier_tercakup"]))
+
+        st.markdown("**Perbandingan PCA + KMeans vs UMAP + HDBSCAN**")
+        st.dataframe(banding_u, hide_index=True)
+
+        tab_t, tab_p, tab_h = st.tabs(
+            ["Topik & kata kunci c-TF-IDF", "Pemetaan 7 aspek (Tabel 3.15)", "Cakupan hybrid (termasuk outlier)"],
+            on_change="ignore",
+        )
+        with tab_t:
+            st.dataframe(topik_u, hide_index=True)
+        with tab_p:
+            st.caption(
+                "Kolom `aspek_manual_final` disediakan agar dapat diisi manual sesuai Tabel 3.15 tanpa mengubah data asli."
+            )
+            st.dataframe(peta_u, hide_index=True)
+        with tab_h:
+            st.caption(
+                f"Dari {jumlah(info_u['n_outlier'])} ulasan outlier HDBSCAN (-1), sebanyak "
+                f"{jumlah(info_u['hybrid_outlier_tercakup'])} ulasan tetap terpetakan oleh kamus aspek `layanan_aspek.py`."
+            )
+            st.dataframe(hybrid_u, hide_index=True)
+
+        with st.container(horizontal=True):
+            for label, frame, nama in [
+                ("Unduh perbandingan", banding_u, "perbandingan_metode"),
+                ("Unduh topik UMAP", topik_u, "umap_topik"),
+                ("Unduh pemetaan Tabel 3.15", peta_u, "pemetaan_tabel315"),
+            ]:
+                st.download_button(
+                    label, frame.to_csv(index=False).encode("utf-8-sig"),
+                    file_name=f"{nama}.csv", mime="text/csv", icon=":material/download:",
+                    on_click="ignore", key=f"bt_umap_{nama}",
+                )

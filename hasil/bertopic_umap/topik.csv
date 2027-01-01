@@ -1,0 +1,26 @@
+﻿topik,nama,kata,n,tempat,negatif,netral,positif,proporsi_tempat_terbesar,aspek_bisnis_saran,kode_aspek
+0,"T0 · tidak, lama, enak","tidak, lama, enak, mantap, driver, jam, paket, nunggu",1951,256,441,74,1436,0.06099436186570989,Kecepatan Layanan,waktu
+1,"T1 · dokter, baik, ramah","dokter, baik, ramah, perawat, pelayanan, obat, pasien, bagus",1685,40,66,10,1609,0.29020771513353116,Pelayanan,staf
+2,"T2 · pelayanan, ramah, cepat","pelayanan, ramah, cepat, bagus, baik, memuaskan, jasa, proses",796,90,16,7,773,0.1884422110552764,Pelayanan,staf
+3,"T3 · enak, makanan, rasa","enak, makanan, rasa, bumbu, bakso, manis, kuah, daging",547,109,32,21,494,0.11151736745886655,Rasa & Kualitas Produk,produk
+4,"T4 · gigi, dokter, care","gigi, dokter, care, perawatan, ramah, klinik, baik, nyaman",428,11,3,1,424,0.397196261682243,Pelayanan,staf
+5,"T5 · ayam, chicken, enak","ayam, chicken, enak, goreng, bumbu, bakar, mie, sambal",389,59,33,16,340,0.14138817480719795,Rasa & Kualitas Produk,produk
+6,"T6 · makanan, pelayanan, enak","makanan, pelayanan, enak, ramah, tempat, bagus, cepat, nyaman",276,53,0,1,275,0.22826086956521738,Rasa & Kualitas Produk,produk
+7,"T7 · murah, harga, terjangkau","murah, harga, terjangkau, rasa, enak, mahal, porsi, beli",272,119,21,9,242,0.04779411764705882,Harga,harga
+8,"T8 · nyaman, pelayanan, tempat","nyaman, pelayanan, tempat, bersih, ramah, bagus, baik, cepat",267,56,2,1,264,0.2546816479400749,Pelayanan,staf
+9,"T9 · laundry, baju, wangi","laundry, baju, wangi, cuci, hasil, bersih, rapi, pakaian",228,46,17,7,204,0.2236842105263158,Rasa & Kualitas Produk,produk
+10,"T10 · makanan, tempat, nyaman","makanan, tempat, nyaman, enak, suasana, masakan, menu, adem",228,39,0,3,225,0.2236842105263158,Suasana,nyaman
+11,"T11 · ikut, bareng, seru","ikut, bareng, seru, perjalanan, crew, open, foto, next",185,9,1,1,183,0.8486486486486486,Perlu telaah manual,umum
+12,"T12 · nasi, tim, goreng","nasi, tim, goreng, enak, liwet, porsi, rasa, makanan",168,46,22,6,140,0.19642857142857142,Rasa & Kualitas Produk,produk
+13,"T13 · parkir, mobil, parkiran","parkir, mobil, parkiran, luas, susah, tempat, motor, cukup",162,54,21,7,134,0.06790123456790123,Suasana,nyaman
+14,"T14 · nyaman, tempat, nongkrong","nyaman, tempat, nongkrong, bagus, aesthetic, nongki, enak, bakso",125,36,0,2,123,0.12,Rasa & Kualitas Produk,produk
+15,"T15 · menit, jam, tidak","menit, jam, tidak, nunggu, meja, makanan, lama, datang",123,38,81,16,26,0.22764227642276422,Kecepatan Layanan,waktu
+16,"T16 · kos, kamar, bersih","kos, kamar, bersih, kost, kosan, aman, nyaman, tempat",118,63,0,0,118,0.09322033898305085,Suasana,nyaman
+17,"T17 · kopi, cafe, coffee","kopi, cafe, coffee, enak, susu, nongkrong, tempat, tea",107,22,7,2,98,0.4205607476635514,Rasa & Kualitas Produk,produk
+18,"T18 · salah, makanan, kota","salah, makanan, kota, resto, rasa, cukup, mie, tempat",101,26,1,1,99,0.3465346534653465,Rasa & Kualitas Produk,produk
+19,"T19 · harga, makanan, terjangkau","harga, makanan, terjangkau, enak, murah, menu, affordable, pilihan",92,37,1,1,90,0.10869565217391304,Rasa & Kualitas Produk,produk
+20,"T20 · roti, lembut, toko","roti, lembut, toko, buah, cheese, cream, enak, matcha",85,8,1,1,83,0.7764705882352941,Rasa & Kualitas Produk,produk
+21,"T21 · keluarga, makanan, cocok","keluarga, makanan, cocok, kumpul, bersama, bareng, enak, tempat",76,17,0,0,76,0.42105263157894735,Rasa & Kualitas Produk,produk
+22,"T22 · harga, terjangkau, murah","harga, terjangkau, murah, pelayanan, cepat, ramah, bagus, layanan",69,35,0,0,69,0.13043478260869565,Harga,harga
+23,"T23 · wangi, bau, kotor","wangi, bau, kotor, bersih, kebersihan, aroma, tidak, rasa",63,34,15,2,46,0.14285714285714285,Kebersihan,bersih
+-1,Outlier (HDBSCAN -1),,2709,314,153,77,2479,0.06829088224437062,Outlier (dipetakan hybrid),hybrid

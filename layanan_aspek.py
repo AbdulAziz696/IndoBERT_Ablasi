@@ -21,57 +21,62 @@ class Aspek:
 KAMUS = {
     "produk": Aspek(
         "Kualitas produk",
-        r"produk|kualitas produk|menu|makanan|minuman|porsi|rasa|masakan|cita rasa|hidangan",
-        r"basi|hambar|keasinan|kemanisan|gosong|kurang matang|terlalu asin|porsi (?:terlalu )?kecil",
-        r"enak|lezat|nikmat|gurih|sedap|delicious|tasty|rasa (?:mantap|pas)|porsi (?:besar|banyak)",
-        "Bandingkan rasa dan porsi antargiliran dengan resep baku.",
-        "Persentase sampel produk yang sesuai spesifikasi."),
+        r"produk|kualitas produk|kualitas|menu|makanan|minuman|porsi|rasa|masakan|cita rasa|hidangan"
+        r"|barang|bahan|jahitan|ukuran|original|permak|obras|kancing|resleting|servis|perbaikan|pengerjaan|garansi",
+        r"basi|hambar|keasinan|kemanisan|gosong|kurang matang|terlalu asin|porsi (?:terlalu )?kecil"
+        r"|cacat|rusak|sobek|luntur|susut|kurang rapi|tidak awet|tidak original|hasil (?:jelek|buruk|kurang)",
+        r"enak|lezat|nikmat|gurih|sedap|delicious|tasty|rasa (?:mantap|pas)|porsi (?:besar|banyak)"
+        r"|bagus|awet|hasil rapi|hasil bagus|kualitas (?:bagus|baik|mantap|oke)|pengerjaan rapi|original",
+        "Bandingkan mutu produk/jasa, bahan, atau hasil pengerjaan antargiliran dengan standar baku.",
+        "Persentase sampel produk atau hasil jasa yang sesuai spesifikasi."),
     "waktu": Aspek(
         "Waktu tunggu",
-        r"antr[ie]|antrean|antrian|nunggu|menunggu|tunggu|waktu tunggu|kecepatan|tidak lama",
-        r"lemot|lambat|lelet|kelamaan|terlalu lama|lama (?:sekali|banget|nunggu|menunggu|datang|disajikan)"
-        r"|(?:nunggu|menunggu|tunggu|antre|antri|antrean|antrian|dilayani|pelayanan|proses|pesanan|penyajian)"
+        r"antr[ie]|antrean|antrian|nunggu|menunggu|tunggu|waktu tunggu|kecepatan|tidak lama|pengiriman|kurir",
+        r"lemot|lambat|lelet|kelamaan|terlalu lama|tertahan|slow response|lama (?:sekali|banget|nunggu|menunggu|datang|disajikan|dikirim|sampai|selesai)"
+        r"|(?:nunggu|menunggu|tunggu|antre|antri|antrean|antrian|dilayani|pelayanan|proses|pesanan|penyajian|pengiriman|pengerjaan|balas)"
         r" (?:sangat |terlalu |cukup |agak )?(?:lama|panjang)|berjam jam"
-        r"|(?:pelayanan|layanan|proses|pesanan|penyajian) (?:kurang|tidak) (?:terlalu )?cepat"
-        r"|(?:pesanan |makanan |minuman )?datang (?:sangat )?lama|lama (?:dilayani|sampai)",
-        r"(?:pelayanan|layanan|pesanan|penyajian|proses|dilayani|respons|respon) (?:sangat )?cepat"
-        r"|cepat (?:dilayani|tanggap)|gercep|sat set|langsung dilayani",
+        r"|(?:pelayanan|layanan|proses|pesanan|penyajian|pengiriman|pengerjaan|admin) (?:kurang|tidak) (?:terlalu )?cepat"
+        r"|(?:pesanan |makanan |minuman |paket )?datang (?:sangat )?lama|lama (?:dilayani|sampai)",
+        r"(?:pelayanan|layanan|pesanan|penyajian|proses|dilayani|respons|respon|pengiriman|pengerjaan|balas) (?:sangat )?cepat"
+        r"|cepat (?:dilayani|tanggap|sampai|selesai)|gercep|sat set|langsung dilayani|fast response",
         "Catat waktu kedatangan dan awal layanan pada jam sibuk.",
         "Median menit dari kedatangan hingga awal layanan."),
     "staf": Aspek(
         "Keramahan staf",
-        r"keramahan|staf|karyawan|pegawai|kasir|pramusaji|pelayan|sikap|attitude|senyum",
+        r"keramahan|staf|karyawan|pegawai|kasir|pramusaji|pelayan|sikap|attitude|senyum|komunikasi"
+        r"|teknisi|montir|kapster|admin|chat",
         r"jutek|judes|ketus|kasar|cuek|arogan|galak|membentak|sinis|sombong",
-        r"ramah|sopan|santun|friendly|murah senyum|sabar melayani",
+        r"ramah|sopan|santun|friendly|murah senyum|sabar melayani|komunikatif",
         "Tinjau cara petugas menyapa dan menjelaskan pilihan layanan.",
         "Persentase interaksi dengan sapaan dan penjelasan yang jelas."),
     "nyaman": Aspek(
         "Kenyamanan tempat",
-        r"kenyamanan|suasana|ruang tunggu|tempat duduk|kursi|ruangan|ambience|fasilitas|ac",
+        r"kenyamanan|suasana|ruang tunggu|tempat duduk|kursi|ruangan|ambience|fasilitas|ac|ramai",
         r"pengap|sumpek|gerah|bising|berisik|sempit|(?:tempat|ruangan|ruang tunggu) (?:sangat )?panas",
         r"nyaman|cozy|sejuk|adem|asri|betah|luas|teduh",
         "Periksa kapasitas tempat duduk dan ventilasi saat ramai.",
         "Proporsi pengunjung yang memperoleh tempat duduk."),
     "bersih": Aspek(
         "Kebersihan",
-        r"kebersihan|toilet|kamar mandi|wastafel|sampah|sanitasi",
-        r"kotor|jorok|bau pesing|bau busuk|berdebu|lengket|lalat|kecoa|kusam",
-        r"bersih|higienis|hygienis|clean|terawat",
+        r"kebersihan|toilet|kamar mandi|wastafel|sampah|sanitasi|cuci|setrika|noda",
+        r"kotor|jorok|bau pesing|bau busuk|berdebu|lengket|lalat|kecoa|kusam|berbau|bernoda",
+        r"bersih|higienis|hygienis|clean|terawat|kinclong|wangi",
         "Periksa area yang disebut pengulas dan jadwal pembersihan.",
         "Persentase inspeksi area yang memenuhi daftar periksa."),
     "harga": Aspek(
         "Kewajaran harga",
-        r"harga|tarif|biaya|harga jual|bayar|diskon|promo|price|ongkir",
+        r"harga|tarif|biaya|harga jual|bayar|diskon|promo|price|ongkir|qris|transfer|kembalian|cashless|tunai",
         r"mahal|kemahalan|overpriced|mencekik|biaya tersembunyi|harga selangit|harga tidak sesuai",
         r"murah|terjangkau|worth it|sepadan|ekonomis|ramah (?:di )?kantong|harga (?:wajar|sesuai|bersahabat)",
         "Cocokkan daftar harga dan biaya tambahan dengan struk.",
         "Persentase tagihan yang sesuai harga tertera."),
     "andal": Aspek(
         "Keandalan layanan",
-        r"ketepatan|konsistensi|jadwal|janji|akurasi|ketelitian|ketersediaan|stok",
+        r"ketepatan|konsistensi|jadwal|janji|akurasi|ketelitian|ketersediaan|stok|packing|kemasan|paket",
         r"salah (?:pesanan|order|kirim|hitung|kasih|catat|jadwal)|(?:pesanan|order|tagihan) (?:salah|tertukar|kurang)"
-        r"|ingkar janji|terlambat|sering berubah|stok kosong|tidak sesuai (?:pesanan|janji|jadwal)",
-        r"tepat waktu|akurat|konsisten|teliti|sesuai (?:pesanan|permintaan|janji|jadwal)",
+        r"|ingkar janji|terlambat|sering berubah|stok kosong|tidak sesuai (?:pesanan|janji|jadwal)"
+        r"|bocor|penyok|kemasan rusak|packing (?:kurang|tidak) (?:rapi|aman)",
+        r"tepat waktu|akurat|konsisten|teliti|sesuai (?:pesanan|permintaan|janji|jadwal)|packing (?:rapi|aman)|kemasan (?:rapi|aman)",
         "Uji konfirmasi ulang pesanan dan jadwal sebelum penyerahan.",
         "Persentase transaksi selesai tanpa koreksi pesanan."),
     "akses": Aspek(
@@ -103,17 +108,30 @@ KAMUS = {
         "Proporsi responden yang menyatakan puas dalam survei."),
 }
 
-# Tautan dan tujuan adaptasi untuk kasus ini, bukan daftar persyaratan ISO.
+# Tautan dan tujuan adaptasi untuk kasus ini (acuan adaptasi aspek layanan, bukan klaim sertifikasi resmi).
 ACUAN = [
     {"nama": nama, "tujuan": tujuan, "url": f"https://www.iso.org/standard/{nomor}.html"}
     for nama, nomor, tujuan in [
         ("ISO 20488:2018", 68193, "Telusuri asal dan penyaringan ulasan. Moderasi platform belum dapat diverifikasi."),
         ("ISO/IEC Guide 76:2020", 73717, "Susun sepuluh aspek lokal dari kebutuhan konsumen dan catat yang tidak terdeteksi."),
-        ("ISO 10004:2018", 71582, "Bandingkan distribusi bintang dan prediksi sentimen sebagai petunjuk persepsi."),
+        ("ISO 9001:2015", 62085, "Payung manajemen mutu lintas lini UMKM termasuk produk, jasa, servis, dan perbaikan."),
+        ("ISO 10001:2018", 71579, "Janji dan kode etik layanan pelanggan sebagai pelengkap pemantauan kepuasan."),
         ("ISO 10002:2018", 71580, "Pilih indikasi keluhan untuk ditelaah bersama catatan tindak lanjut."),
+        ("ISO 10003:2018", 71581, "Acuan penyelesaian sengketa, retur, atau ganti rugi di luar penanganan internal."),
+        ("ISO 10004:2018", 71582, "Bandingkan distribusi bintang dan prediksi sentimen sebagai petunjuk persepsi."),
         ("ISO 23592:2021", 76358, "Kenali ungkapan apresiasi untuk menelusuri praktik layanan yang dihargai."),
         ("ISO/TS 23686:2022", 76657, "Nyatakan pembilang, penyebut dan cakupan setiap indikator penelitian."),
         ("ISO/TS 24082:2021", 77762, "Rancang uji perbaikan beserta ukuran operasional yang perlu dikumpulkan."),
+        ("ISO 45001:2018", 63787, "Acuan keselamatan dan higienitas area kerja lintas lini usaha (jasa, toko, bengkel, kuliner)."),
+        ("ISO 21542:2021", 71860, "Acuan aksesibilitas dan kenyamanan fasilitas fisik (parkir, akses masuk, ruang tunggu)."),
+        ("ISO 3758:2023", 83482, "Acuan simbol perawatan tekstil untuk lini laundry, jasa jahit, dan permak pakaian."),
+        ("ISO 2859-1:1999", 1141, "Acuan inspeksi mutu barang fisik (relevan untuk keluhan cacat atau tidak sesuai spesifikasi)."),
+        ("ISO 18602:2013", 55870, "Acuan fungsi dan keutuhan kemasan hingga diterima pelanggan."),
+        ("ISO 28000:2022", 79999, "Acuan keamanan dan keandalan rantai pasok serta pengiriman."),
+        ("ISO/IEC 20000-1:2018", 70636, "Acuan mutu layanan digital/TI (admin, chat, pemesanan online)."),
+        ("ISO/IEC 27701:2019", 71670, "Acuan privasi data pelanggan dan penyamaran informasi pribadi pada ulasan."),
+        ("ISO 22000:2018", 65464, "Acuan keamanan pangan dan higienitas untuk lini kuliner/F&B."),
+        ("ISO/IEC 25059:2023", 80655, "Acuan kualitas sistem berbasis AI (evaluasi IndoBERT/BERTopic, kalibrasi, needs_review)."),
     ]
 ]
 

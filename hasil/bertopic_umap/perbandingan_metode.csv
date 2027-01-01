@@ -1,0 +1,3 @@
+﻿metode,jumlah_topik,n_outlier,persen_outlier,cakupan,npmi,ari,diversitas,catatan
+PCA + KMeans + c-TF-IDF,6,670,0.0676,0.9324,0.1509,0.8891,0.7067,"Deterministik, ringan untuk cloud (5-fold lintas tempat)"
+UMAP + HDBSCAN + c-TF-IDF,24,2709,0.2408,0.7592,0.2395,0.7688,0.6333,"Sesuai dokumen III-23; outlier otomatis -1 (full dev, ARI 2 seed UMAP)"

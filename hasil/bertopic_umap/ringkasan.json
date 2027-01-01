@@ -1,0 +1,42 @@
+{
+  "metode": "UMAP + HDBSCAN + c-TF-IDF",
+  "n": 11250,
+  "tempat": 475,
+  "k_topik": 24,
+  "n_outlier": 2709,
+  "persen_outlier": 0.2408,
+  "cakupan": 0.7592,
+  "npmi": 0.23950585672174984,
+  "dukungan": 1.0,
+  "diversitas": 0.6333333333333333,
+  "ari": 0.7687704806950739,
+  "ari_seed77": 0.7835707903239932,
+  "ari_seed109": 0.7539701710661546,
+  "hybrid_tercakup_semua": 9682,
+  "hybrid_persen_semua": 0.8606222222222222,
+  "hybrid_outlier_tercakup": 2409,
+  "hybrid_persen_outlier_tercakup": 0.8892580287929125,
+  "umap_params": {
+    "n_neighbors": 15,
+    "n_components": 5,
+    "min_dist": 0.0,
+    "metric": "cosine"
+  },
+  "hdbscan_params": {
+    "min_cluster_size": 50,
+    "metric": "euclidean",
+    "cluster_selection_method": "eom",
+    "prediction_data": true
+  },
+  "seed": 42,
+  "durasi_detik": 19.43,
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revisi": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "paket": {
+    "bertopic": "0.17.4",
+    "umap-learn": "0.6.0",
+    "hdbscan": "0.8.44",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5"
+  }
+}
