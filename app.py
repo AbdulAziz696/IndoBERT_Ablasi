@@ -91,6 +91,8 @@ def muat_tabel_hasil() -> dict:
     ens_df = pd.read_csv(ens_path) if ens_path.is_file() else pd.DataFrame()
     ens_best_path = HASIL / "ens_v2.csv"
     ens_best_df = pd.read_csv(ens_best_path) if ens_best_path.is_file() else pd.DataFrame()
+    bal_path = HASIL / "balancing" / "perbandingan_balancing.csv"
+    bal_df = pd.read_csv(bal_path) if bal_path.is_file() else pd.DataFrame()
     return {
         "perbandingan": pd.read_csv(HASIL / "perbandingan.csv"),
         "per_kelas": pd.read_csv(HASIL / "per_kelas.csv"),
@@ -102,6 +104,7 @@ def muat_tabel_hasil() -> dict:
         "selektif": pd.read_csv(HASIL / "kalibrasi" / "selektif.csv"),
         "ens_final": ens_df,
         "ens_best": ens_best_df,
+        "balancing": bal_df,
         "audit": audit,
     }
 
@@ -466,11 +469,11 @@ st.caption(
 tab_uji, tab_batch, tab_banding, tab_diag, tab_topik, tab_layanan = st.tabs(
     [
         ":material/chat: Uji ulasan",
-        ":material/upload_file: Prediksi batch",
-        ":material/analytics: Perbandingan model",
-        ":material/biotech: Diagnostik & kalibrasi",
-        ":material/topic: Topik BERTopic",
-        ":material/storefront: Layanan UMKM",
+        ":material/upload_file: Batch",
+        ":material/analytics: Model",
+        ":material/biotech: Diagnostik",
+        ":material/topic: Topik",
+        ":material/storefront: Layanan",
     ],
     key="halaman_umkm",
     on_change="rerun",
@@ -1037,6 +1040,33 @@ if tab_banding.open:
                             "ci_high": st.column_config.NumberColumn("CI Atas", format="%.4f"),
                         },
                     )
+
+        bal_df = data.get("balancing", pd.DataFrame())
+        if not bal_df.empty:
+            with st.expander("Eksperimen balancing kelas minoritas (oversampling & pembobotan kuat)", icon=":material/balance:"):
+                st.caption(
+                    "Oversampling hanya diterapkan pada bagian **train** tiap fold (validasi & outer tetap distribusi asli) "
+                    "untuk menguji dampak terhadap F1 Netral, F1 Makro, dan *gap* overfitting."
+                )
+                st.dataframe(
+                    bal_df[["name", "loss_type", "over_neg", "over_neu", "weight_exponent", "f1_neg", "f1_neu", "f1_pos", "f1_macro", "accuracy", "gap_abs", "outer_sd", "loss"]],
+                    hide_index=True,
+                    column_config={
+                        "name": "Varian",
+                        "loss_type": "Loss",
+                        "over_neg": st.column_config.NumberColumn("Over Neg", format="%.1fx"),
+                        "over_neu": st.column_config.NumberColumn("Over Net", format="%.1fx"),
+                        "weight_exponent": st.column_config.NumberColumn("Exp bobot", format="%.2f"),
+                        "f1_neg": st.column_config.NumberColumn("F1 Neg", format="%.4f"),
+                        "f1_neu": st.column_config.NumberColumn("F1 Net", format="%.4f"),
+                        "f1_pos": st.column_config.NumberColumn("F1 Pos", format="%.4f"),
+                        "f1_macro": st.column_config.NumberColumn("F1 Makro", format="%.4f"),
+                        "accuracy": st.column_config.NumberColumn("Akurasi", format="percent"),
+                        "gap_abs": st.column_config.NumberColumn("Gap Abs", format="%.4f"),
+                        "outer_sd": st.column_config.NumberColumn("SD", format="%.4f"),
+                        "loss": st.column_config.NumberColumn("NLL", format="%.4f"),
+                    },
+                )
 
         df_p = perbandingan_df.copy()
         df_p["Label"] = df_p["name"].map(lambda n: INFO_VARIAN.get(n, {"label": n})["label"])

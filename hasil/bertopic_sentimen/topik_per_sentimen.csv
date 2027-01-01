@@ -1,10 +1,26 @@
 ﻿sentimen,topik,nama,kata,n,tempat,persen_dalam_sentimen,aspek_bisnis_315,kode_aspek
-Negatif,0,"Neg · T0 · tidak, makanan, pelayanan","tidak, makanan, pelayanan, lama, beli, nunggu, jam, ayam",833,126,0.8919,Kecepatan Layanan,waktu
-Negatif,1,"Neg · T1 · dokter, obat, sakit","dokter, obat, sakit, dia, tidak, klinik, jam, apotek",65,13,0.0696,Rasa & Kualitas Produk,produk
-Negatif,-1,Negatif · Outlier (-1),,36,18,0.0385,Outlier (dipetakan kamus aspek),hybrid
-Netral,0,"Net · T0 · makanan, enak, rasa","makanan, enak, rasa, tidak, ayam, kurang, harga, biasa",133,44,0.5,Rasa & Kualitas Produk,produk
-Netral,1,"Net · T1 · kurang, jam, pelayanan","kurang, jam, pelayanan, buka, tidak, tolong, lebih, info",83,51,0.312,Pelayanan,staf
-Netral,-1,Netral · Outlier (-1),,50,35,0.188,Outlier (dipetakan kamus aspek),hybrid
+Negatif,0,"Neg · T0 · nasi, ayam, makanan","nasi, ayam, makanan, beli, enak, rasa, tidak, goreng",171,56,0.1831,Rasa & Kualitas Produk,produk
+Negatif,1,"Neg · T1 · makanan, meja, kopi","makanan, meja, kopi, staf, pelayanan, menu, lebih, lama",99,27,0.106,Rasa & Kualitas Produk,produk
+Negatif,2,"Neg · T2 · lama, resto, gaada","lama, resto, gaada, gaenak, jangan, tidak, kira, judes",74,44,0.0792,Kecepatan Layanan,waktu
+Negatif,3,"Neg · T3 · dokter, obat, sakit","dokter, obat, sakit, dia, klinik, apotek, anak, jam",61,13,0.0653,Rasa & Kualitas Produk,produk
+Negatif,4,"Neg · T4 · pelayanan, buruk, ramah","pelayanan, buruk, ramah, tidak, sopan, kurang, jelek, bad",52,33,0.0557,Pelayanan,staf
+Negatif,5,"Neg · T5 · paket, jam, tidak","paket, jam, tidak, sabtu, sore, kirim, malam, pengiriman",38,12,0.0407,Kecepatan Layanan,waktu
+Negatif,6,"Neg · T6 · pegawai, karyawan, lelet","pegawai, karyawan, lelet, ramah, sopan, banyak, mereka, jelek",38,25,0.0407,Pelayanan,staf
+Negatif,7,"Neg · T7 · driver, orderan, online","driver, orderan, online, nunggu, resto, aplikasi, jam, matiin",35,21,0.0375,Kecepatan Layanan,waktu
+Negatif,8,"Neg · T8 · lama, keburu, resto","lama, keburu, resto, pesanan, nunggu, update, pisan, paling",33,19,0.0353,Kecepatan Layanan,waktu
+Negatif,9,"Neg · T9 · harga, mahal, porsi","harga, mahal, porsi, paket, beli, terlalu, berat, bahan",24,18,0.0257,Rasa & Kualitas Produk,produk
+Negatif,10,"Neg · T10 · parkir, tukang, parkiran","parkir, tukang, parkiran, susah, tempat, jalan, review, biar",22,11,0.0236,Parkir & Akses,akses
+Negatif,11,"Neg · T11 · laundry, baju, tanggung","laundry, baju, tanggung, nyuci, jawab, hilang, putih, awal",19,11,0.0203,Rasa & Kualitas Produk,produk
+Negatif,12,"Neg · T12 · pelayanan, hati, uang","pelayanan, hati, uang, lama, buruk, tempat, baik, ruang",19,15,0.0203,Pelayanan,staf
+Negatif,13,"Neg · T13 · lambat, pelayanan, respon","lambat, pelayanan, respon, slow, jam, menit, dibalas, ramah",17,12,0.0182,Pelayanan,staf
+Negatif,14,"Neg · T14 · tutup, ukuran, kecewa","tutup, ukuran, kecewa, kurir, malah, adalah, barang, pesen",14,10,0.015,Rasa & Kualitas Produk,produk
+Negatif,-1,Negatif · Outlier (-1),,218,67,0.2334,Outlier (dipetakan kamus aspek),hybrid
+Netral,0,"Net · T0 · kurang, jam, pelayanan","kurang, jam, pelayanan, buka, tolong, tidak, info, minggu",81,50,0.3045,Pelayanan,staf
+Netral,1,"Net · T1 · makanan, enak, rasa","makanan, enak, rasa, pelayanan, menu, kurang, tidak, karyawan",62,27,0.2331,Rasa & Kualitas Produk,produk
+Netral,2,"Net · T2 · ayam, nasi, enak","ayam, nasi, enak, pedas, daging, goreng, makanan, gula",22,12,0.0827,Rasa & Kualitas Produk,produk
+Netral,3,"Net · T3 · harga, pembayaran, terjangkau","harga, pembayaran, terjangkau, cash, rasa, pilihan, qris, berasa",20,20,0.0752,Harga,harga
+Netral,4,"Net · T4 · tidak, makanan, menit","tidak, makanan, menit, jam, meja, antri, ayam, piring",14,10,0.0526,Rasa & Kualitas Produk,produk
+Netral,-1,Netral · Outlier (-1),,67,34,0.2519,Outlier (dipetakan kamus aspek),hybrid
 Positif,0,"Pos · T0 · dokter, baik, perawat","dokter, baik, perawat, ramah, pelayanan, obat, pasien, alhamdulillah",1611,41,0.1603,Pelayanan,staf
 Positif,1,"Pos · T1 · mantap, enak, bakso","mantap, enak, bakso, baso, bagus, rasa, mie, balik",875,174,0.0871,Rasa & Kualitas Produk,produk
 Positif,2,"Pos · T2 · pelayanan, ramah, cepat","pelayanan, ramah, cepat, bagus, jasa, baik, memuaskan, proses",798,84,0.0794,Pelayanan,staf

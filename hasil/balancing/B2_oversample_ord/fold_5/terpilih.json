@@ -1,0 +1,21 @@
+{
+  "name": "B2_oversample_ord",
+  "fold": 5,
+  "epoch": 3,
+  "objective": 0.09651760525173611,
+  "train_loss": 0.09223490953445435,
+  "val_loss": 0.13645988702774048,
+  "train_f1": 0.8131598409901292,
+  "val_f1": 0.7351329832112768,
+  "gap": 0.07802685777885232,
+  "lr": 0.0,
+  "better": true,
+  "sec": 6.44,
+  "outer_f1": 0.6779027122206998,
+  "outer_loss": 0.18236224353313446,
+  "epochs_run": 3,
+  "over_neg": 1.5,
+  "over_neu": 4.0,
+  "n_train_orig": 7201,
+  "n_train_bal": 8010
+}

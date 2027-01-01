@@ -33,9 +33,9 @@ PUBLIK_SENT = HASIL / "bertopic_sentimen"
 
 # Parameter disesuaikan dengan ukuran sampel tiap kelas (Negatif/Netral jauh lebih kecil dari Positif)
 KONFIG_KELAS = {
-    0: dict(label="Negatif", min_cluster_size=20, n_neighbors=12, min_df_tempat=3, min_df_dok=5),
-    1: dict(label="Netral", min_cluster_size=15, n_neighbors=10, min_df_tempat=2, min_df_dok=3),
-    2: dict(label="Positif", min_cluster_size=40, n_neighbors=15, min_df_tempat=6, min_df_dok=15),
+    0: dict(label="Negatif", min_cluster_size=12, n_neighbors=10, min_df_tempat=2, min_df_dok=4, subcluster_k=5),
+    1: dict(label="Netral", min_cluster_size=12, n_neighbors=10, min_df_tempat=2, min_df_dok=3, subcluster_k=0),
+    2: dict(label="Positif", min_cluster_size=40, n_neighbors=15, min_df_tempat=6, min_df_dok=15, subcluster_k=0),
 }
 
 
@@ -86,6 +86,49 @@ def jalankan_kelompok(d_sub: pd.DataFrame, x_sub: np.ndarray, kode_y: int) -> tu
     labels, _ = tema.fit_transform(d_sub.dok.tolist(), embeddings=x_sub)
     y = np.asarray(labels, dtype=int)
 
+    # Jika satu topik mendominasi (>60%) pada kelompok Negatif, lakukan sub-clustering KMeans agar keluhan lebih rinci
+    if cfg.get("subcluster_k", 0) > 1:
+        uniq, cnts = np.unique(y[y >= 0], return_counts=True)
+        if len(uniq) > 0 and cnts.max() / len(y) > 0.60:
+            from sklearn.cluster import KMeans
+            from sklearn.decomposition import PCA
+
+            big_tid = int(uniq[np.argmax(cnts)])
+            big_mask = y == big_tid
+            big_idx = np.flatnonzero(big_mask)
+            n_sub = int(cfg["subcluster_k"])
+            if len(big_idx) >= n_sub * 10:
+                x_big = PCA(n_components=min(16, x_sub.shape[1], len(big_idx) - 1), random_state=SEED).fit_transform(x_sub[big_idx])
+                sub_lbl = KMeans(n_clusters=n_sub, n_init=10, random_state=SEED).fit_predict(x_big)
+                # Bangun ulang label topik: pertahankan topik kecil lain, pecah topik besar menjadi n_sub klaster
+                y_new = np.full_like(y, -1)
+                next_id = 0
+                for old_tid in sorted(int(t) for t in uniq if int(t) != big_tid):
+                    y_new[y == old_tid] = next_id
+                    next_id += 1
+                for s_id in range(n_sub):
+                    y_new[big_idx[sub_lbl == s_id]] = next_id
+                    next_id += 1
+                y = y_new
+                # Ekstrak kata kunci c-TF-IDF ulang dari label hasil sub-clustering
+                sub_docs = pd.DataFrame({"dok": d_sub.dok.tolist(), "tid": y})
+                sub_docs = sub_docs[sub_docs.tid >= 0]
+                grouped = sub_docs.groupby("tid")["dok"].apply(" ".join)
+                cv = CountVectorizer(vocabulary=vocab, tokenizer=istilah, token_pattern=None, lowercase=False)
+                ctf = ClassTfidfTransformer()
+                mat = ctf.fit_transform(cv.fit_transform(grouped.tolist())).toarray()
+                inv_vocab = np.array(vocab)
+                tema_words_override = {
+                    int(tid): [str(inv_vocab[j]) for j in np.argsort(-mat[row_i])[:8]]
+                    for row_i, tid in enumerate(grouped.index.tolist())
+                }
+            else:
+                tema_words_override = None
+        else:
+            tema_words_override = None
+    else:
+        tema_words_override = None
+
     topik_ids = sorted(int(t) for t in np.unique(y) if t >= 0)
     n_outlier = int((y == -1).sum())
     cakupan = float((y >= 0).mean())
@@ -96,7 +139,10 @@ def jalankan_kelompok(d_sub: pd.DataFrame, x_sub: np.ndarray, kode_y: int) -> tu
         mask = y == tid
         sub = d_sub.iloc[np.flatnonzero(mask)]
         if tid >= 0:
-            raw_words = [w for w, _ in (tema.get_topic(tid) or [])[:8]]
+            if tema_words_override is not None:
+                raw_words = tema_words_override.get(tid, [])
+            else:
+                raw_words = [w for w, _ in (tema.get_topic(tid) or [])[:8]]
             top5 = raw_words[:N_KATA]
             if len(top5) >= 2:
                 words_top5.append(top5)

@@ -265,24 +265,49 @@ def tampilkan_umap_perbandingan() -> None:
     with st.container(border=True):
         st.subheader("Pembanding paralel: UMAP + HDBSCAN + c-TF-IDF", anchor=False)
         st.caption(
-            "Jalur aditif sesuai dokumen III-23 yang berjalan berdampingan dengan PCA + KMeans. "
+            "Jalur aditif sesuai Bab 3.5.4 (hal. III-22–23) yang berjalan berdampingan dengan PCA + KMeans. "
             "Model sentimen IndoBERT dan hasil utama di atas tidak berubah."
         )
-        with st.grid(4, min_column_width=140):
-            st.metric("Topik ditemukan", jumlah(info_u["k_topik"]))
-            st.metric("Outlier (-1)", f"{jumlah(info_u['n_outlier'])} ({persen(info_u['persen_outlier'])})")
-            st.metric("NPMI / ARI", f"{skor(info_u['npmi'])} / {skor(info_u['ari'])}")
-            st.metric("Cakupan hybrid outlier", persen(info_u["hybrid_persen_outlier_tercakup"]))
+        c1, c2, c3, c4 = st.columns(4)
+        c1.metric("Topik ditemukan", jumlah(info_u["k_topik"]), border=True)
+        c2.metric("Outlier (-1)", f"{persen(info_u['persen_outlier'])}", f"{jumlah(info_u['n_outlier'])} ulasan", delta_color="off", border=True)
+        c3.metric("NPMI / ARI", skor(info_u["npmi"]), f"ARI {skor(info_u['ari'])}", delta_color="off", border=True)
+        c4.metric("Cakupan hybrid", persen(info_u["hybrid_persen_outlier_tercakup"]), "pada outlier (-1)", delta_color="off", border=True)
 
         st.markdown("**Perbandingan PCA + KMeans vs UMAP + HDBSCAN**")
-        st.dataframe(banding_u, hide_index=True)
+        st.dataframe(
+            banding_u,
+            hide_index=True,
+            column_config={
+                "metode": "Metode",
+                "jumlah_topik": st.column_config.NumberColumn("Topik", format="%d"),
+                "n_outlier": st.column_config.NumberColumn("Outlier", format="%d"),
+                "persen_outlier": st.column_config.NumberColumn("% Outlier", format="percent"),
+                "cakupan": st.column_config.NumberColumn("Cakupan", format="percent"),
+                "npmi": st.column_config.NumberColumn("NPMI", format="%.4f"),
+                "ari": st.column_config.NumberColumn("ARI", format="%.4f"),
+                "diversitas": st.column_config.NumberColumn("Diversitas", format="%.4f"),
+                "catatan": "Catatan",
+            },
+        )
 
         tab_t, tab_p, tab_h = st.tabs(
             ["Topik & kata kunci c-TF-IDF", "Pemetaan 7 aspek (Tabel 3.15)", "Cakupan hybrid (termasuk outlier)"],
             on_change="ignore",
         )
         with tab_t:
-            st.dataframe(topik_u, hide_index=True)
+            st.dataframe(
+                topik_u[["topik", "nama", "kata", "n", "tempat", "aspek_bisnis_saran"]],
+                hide_index=True,
+                column_config={
+                    "topik": "ID",
+                    "nama": "Nama topik",
+                    "kata": "Kata kunci c-TF-IDF",
+                    "n": st.column_config.NumberColumn("Ulasan", format="%d"),
+                    "tempat": st.column_config.NumberColumn("Tempat", format="%d"),
+                    "aspek_bisnis_saran": "Saran aspek (3.15)",
+                },
+            )
         with tab_p:
             st.caption(
                 "Kolom `aspek_manual_final` disediakan agar dapat diisi manual sesuai Tabel 3.15 tanpa mengubah data asli."
@@ -293,7 +318,19 @@ def tampilkan_umap_perbandingan() -> None:
                 f"Dari {jumlah(info_u['n_outlier'])} ulasan outlier HDBSCAN (-1), sebanyak "
                 f"{jumlah(info_u['hybrid_outlier_tercakup'])} ulasan tetap terpetakan oleh kamus aspek `layanan_aspek.py`."
             )
-            st.dataframe(hybrid_u, hide_index=True)
+            st.dataframe(
+                hybrid_u,
+                hide_index=True,
+                column_config={
+                    "kode_aspek": "Kode",
+                    "aspek_tabel_315": "Aspek (Tabel 3.15)",
+                    "total": st.column_config.NumberColumn("Total", format="%d"),
+                    "dalam_topik": st.column_config.NumberColumn("Dalam topik", format="%d"),
+                    "outlier": st.column_config.NumberColumn("Outlier", format="%d"),
+                    "masalah": st.column_config.NumberColumn("Masalah", format="%d"),
+                    "apresiasi": st.column_config.NumberColumn("Apresiasi", format="%d"),
+                },
+            )
 
         with st.container(horizontal=True):
             for label, frame, nama in [
@@ -329,30 +366,51 @@ def tampilkan_per_sentimen() -> None:
             "dan ulasan Netral menggunakan UMAP + HDBSCAN + c-TF-IDF secara terpisah."
         )
         kel = info_s.get("kelompok", {})
-        with st.grid(3, min_column_width=160):
-            for lbl in ("Positif", "Negatif", "Netral"):
-                if lbl in kel:
-                    m = kel[lbl]
-                    st.metric(
-                        f"{lbl} ({jumlah(m['n'])} ulasan)",
-                        f"{m['k_topik']} topik",
-                        f"NPMI {skor(m['npmi'])} · cakupan {persen(m['cakupan'])}",
-                        delta_color="off",
-                    )
+        c1, c2, c3 = st.columns(3)
+        for col, lbl in zip((c1, c2, c3), ("Negatif", "Netral", "Positif")):
+            if lbl in kel:
+                m = kel[lbl]
+                col.metric(
+                    f"{lbl} ({jumlah(m['n'])} ulasan)",
+                    f"{m['k_topik']} topik",
+                    f"Cakupan {persen(m['cakupan'])} · NPMI {skor(m['npmi'])}",
+                    delta_color="off",
+                    border=True,
+                )
 
-        t_neg, t_pos, t_net = st.tabs(["Negatif (keluhan)", "Positif (apresiasi)", "Netral"], on_change="ignore")
+        t_neg, t_pos, t_net = st.tabs(["Negatif (keluhan rinci)", "Positif (apresiasi)", "Netral"], on_change="ignore")
         for tab, lbl in ((t_neg, "Negatif"), (t_pos, "Positif"), (t_net, "Netral")):
             with tab:
                 sub = df_s[df_s["sentimen"] == lbl].copy()
-                if lbl == "Netral":
+                if lbl == "Negatif":
+                    st.caption(
+                        "Dilakukan **sub-clustering** pada tema keluhan agar terpecah lebih rinci "
+                        "(makanan, pelayanan, waktu tunggu, pengiriman, harga, parkir, laundry, dll.)."
+                    )
+                elif lbl == "Netral":
                     st.caption(
                         "Catatan: sampel kelas Netral kecil (266 ulasan) sehingga hasil HDBSCAN dilengkapi "
                         "oleh ringkasan kamus aspek `layanan_aspek.py`."
                     )
-                st.dataframe(sub, hide_index=True)
+                st.dataframe(
+                    sub[["topik", "nama", "kata", "n", "tempat", "persen_dalam_sentimen", "aspek_bisnis_315"]],
+                    hide_index=True,
+                    column_config={
+                        "topik": "ID",
+                        "nama": "Nama topik",
+                        "kata": "Kata kunci c-TF-IDF",
+                        "n": st.column_config.NumberColumn("Ulasan", format="%d"),
+                        "tempat": st.column_config.NumberColumn("Tempat", format="%d"),
+                        "persen_dalam_sentimen": st.column_config.NumberColumn("Porsi", format="percent"),
+                        "aspek_bisnis_315": "Aspek (Tabel 3.15)",
+                    },
+                )
                 if lbl in kel and kel[lbl].get("top_aspek_kamus"):
                     top_a = pd.DataFrame(kel[lbl]["top_aspek_kamus"])
-                    st.caption(f"Top aspek kamus pada kelompok **{lbl}**: " + ", ".join(f"{r['nama']} ({jumlah(r['n'])})" for _, r in top_a.iterrows()))
+                    st.caption(
+                        f"Top aspek kamus pada kelompok **{lbl}**: "
+                        + ", ".join(f"{r['nama']} ({jumlah(r['n'])})" for _, r in top_a.iterrows())
+                    )
 
         st.download_button(
             "Unduh topik per sentimen (CSV)",
