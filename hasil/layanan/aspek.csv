@@ -1,11 +1,11 @@
 kode,nama,n,tempat,b12,b3,b45,negatif,netral,positif,sinyal,apresiasi,selaras,aksi,ukur
-produk,Kualitas produk,4550,237,250,125,4175,286,56,4208,105,3497,55,Bandingkan rasa dan porsi antargiliran dengan resep baku.,Persentase sampel produk yang sesuai spesifikasi.
-waktu,Waktu tunggu,828,104,223,35,570,249,8,571,182,385,125,Catat waktu kedatangan dan awal layanan pada jam sibuk.,Median menit dari kedatangan hingga awal layanan.
-staf,Keramahan staf,2943,214,224,46,2673,253,12,2678,145,2539,106,Tinjau cara petugas menyapa dan menjelaskan pilihan layanan.,Persentase interaksi dengan sapaan dan penjelasan yang jelas.
-nyaman,Kenyamanan tempat,2470,168,39,28,2403,43,21,2406,103,2027,11,Periksa kapasitas tempat duduk dan ventilasi saat ramai.,Proporsi pengunjung yang memperoleh tempat duduk.
-bersih,Kebersihan,1217,170,45,17,1155,52,6,1159,61,1091,28,Periksa area yang disebut pengulas dan jadwal pembersihan.,Persentase inspeksi area yang memenuhi daftar periksa.
-harga,Kewajaran harga,1800,235,113,46,1641,133,19,1648,81,994,35,Cocokkan daftar harga dan biaya tambahan dengan struk.,Persentase tagihan yang sesuai harga tertera.
-andal,Keandalan layanan,171,62,31,8,132,34,2,135,17,104,13,Uji konfirmasi ulang pesanan dan jadwal sebelum penyerahan.,Persentase transaksi selesai tanpa koreksi pesanan.
+produk,Kualitas produk,5596,294,311,137,5148,354,61,5181,125,4424,66,"Bandingkan mutu produk/jasa, bahan, atau hasil pengerjaan antargiliran dengan standar baku.",Persentase sampel produk atau hasil jasa yang sesuai spesifikasi.
+waktu,Waktu tunggu,902,113,251,36,615,278,8,616,185,415,128,Catat waktu kedatangan dan awal layanan pada jam sibuk.,Median menit dari kedatangan hingga awal layanan.
+staf,Keramahan staf,3032,219,238,49,2745,270,12,2750,146,2576,107,Tinjau cara petugas menyapa dan menjelaskan pilihan layanan.,Persentase interaksi dengan sapaan dan penjelasan yang jelas.
+nyaman,Kenyamanan tempat,2515,171,42,32,2441,51,21,2443,103,2027,11,Periksa kapasitas tempat duduk dan ventilasi saat ramai.,Proporsi pengunjung yang memperoleh tempat duduk.
+bersih,Kebersihan,1333,176,54,22,1257,65,8,1260,65,1171,30,Periksa area yang disebut pengulas dan jadwal pembersihan.,Persentase inspeksi area yang memenuhi daftar periksa.
+harga,Kewajaran harga,1817,236,116,48,1653,138,19,1660,81,994,35,Cocokkan daftar harga dan biaya tambahan dengan struk.,Persentase tagihan yang sesuai harga tertera.
+andal,Keandalan layanan,328,89,88,10,230,92,3,233,20,105,15,Uji konfirmasi ulang pesanan dan jadwal sebelum penyerahan.,Persentase transaksi selesai tanpa koreksi pesanan.
 akses,Aksesibilitas,482,114,32,22,428,34,19,429,42,150,2,"Periksa rute masuk, penunjuk arah dan akses kursi roda.",Persentase rute yang dapat dilalui tanpa hambatan.
 keluhan,Penanganan keluhan,57,27,21,2,34,24,0,33,8,0,7,Telusuri laporan masuk hingga pelanggan menerima tanggapan.,Median jam hingga jawaban pertama pada pengaduan tercatat.
 umum,Kepuasan keseluruhan,2512,289,140,15,2357,147,6,2359,152,2244,119,Tanyakan alasan penilaian melalui survei setelah transaksi.,Proporsi responden yang menyatakan puas dalam survei.

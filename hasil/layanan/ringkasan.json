@@ -11,71 +11,71 @@
     "netral": 97,
     "positif": 10102
   },
-  "tercakup": 9301,
-  "multi": 5044,
+  "tercakup": 9682,
+  "multi": 5627,
   "aspek": [
     {
       "kode": "produk",
       "nama": "Kualitas produk",
-      "n": 4550,
-      "tempat": 237,
-      "b12": 250,
-      "b3": 125,
-      "b45": 4175,
-      "negatif": 286,
-      "netral": 56,
-      "positif": 4208,
-      "sinyal": 105,
-      "apresiasi": 3497,
-      "selaras": 55,
-      "aksi": "Bandingkan rasa dan porsi antargiliran dengan resep baku.",
-      "ukur": "Persentase sampel produk yang sesuai spesifikasi."
+      "n": 5596,
+      "tempat": 294,
+      "b12": 311,
+      "b3": 137,
+      "b45": 5148,
+      "negatif": 354,
+      "netral": 61,
+      "positif": 5181,
+      "sinyal": 125,
+      "apresiasi": 4424,
+      "selaras": 66,
+      "aksi": "Bandingkan mutu produk/jasa, bahan, atau hasil pengerjaan antargiliran dengan standar baku.",
+      "ukur": "Persentase sampel produk atau hasil jasa yang sesuai spesifikasi."
     },
     {
       "kode": "waktu",
       "nama": "Waktu tunggu",
-      "n": 828,
-      "tempat": 104,
-      "b12": 223,
-      "b3": 35,
-      "b45": 570,
-      "negatif": 249,
+      "n": 902,
+      "tempat": 113,
+      "b12": 251,
+      "b3": 36,
+      "b45": 615,
+      "negatif": 278,
       "netral": 8,
-      "positif": 571,
-      "sinyal": 182,
-      "apresiasi": 385,
-      "selaras": 125,
+      "positif": 616,
+      "sinyal": 185,
+      "apresiasi": 415,
+      "selaras": 128,
       "aksi": "Catat waktu kedatangan dan awal layanan pada jam sibuk.",
       "ukur": "Median menit dari kedatangan hingga awal layanan."
     },
     {
       "kode": "staf",
       "nama": "Keramahan staf",
-      "n": 2943,
-      "tempat": 214,
-      "b12": 224,
-      "b3": 46,
-      "b45": 2673,
-      "negatif": 253,
+      "n": 3032,
+      "tempat": 219,
+      "b12": 238,
+      "b3": 49,
+      "b45": 2745,
+      "negatif": 270,
       "netral": 12,
-      "positif": 2678,
-      "sinyal": 145,
-      "apresiasi": 2539,
-      "selaras": 106,
+      "positif": 2750,
+      "sinyal": 146,
+      "apresiasi": 2576,
+      "selaras": 107,
       "aksi": "Tinjau cara petugas menyapa dan menjelaskan pilihan layanan.",
       "ukur": "Persentase interaksi dengan sapaan dan penjelasan yang jelas."
     },
     {
       "kode": "nyaman",
       "nama": "Kenyamanan tempat",
-      "n": 2470,
-      "tempat": 168,
-      "b12": 39,
-      "b3": 28,
-      "b45": 2403,
-      "negatif": 43,
+      "n": 2515,
+      "tempat": 171,
+      "b12": 42,
+      "b3": 32,
+      "b45": 2441,
+      "negatif": 51,
       "netral": 21,
-      "positif": 2406,
+      "positif": 2443,
       "sinyal": 103,
       "apresiasi": 2027,
       "selaras": 11,
@@ -85,31 +85,31 @@
     {
       "kode": "bersih",
       "nama": "Kebersihan",
-      "n": 1217,
-      "tempat": 170,
-      "b12": 45,
-      "b3": 17,
-      "b45": 1155,
-      "negatif": 52,
-      "netral": 6,
-      "positif": 1159,
-      "sinyal": 61,
-      "apresiasi": 1091,
-      "selaras": 28,
+      "n": 1333,
+      "tempat": 176,
+      "b12": 54,
+      "b3": 22,
+      "b45": 1257,
+      "negatif": 65,
+      "netral": 8,
+      "positif": 1260,
+      "sinyal": 65,
+      "apresiasi": 1171,
+      "selaras": 30,
       "aksi": "Periksa area yang disebut pengulas dan jadwal pembersihan.",
       "ukur": "Persentase inspeksi area yang memenuhi daftar periksa."
     },
     {
       "kode": "harga",
       "nama": "Kewajaran harga",
-      "n": 1800,
-      "tempat": 235,
-      "b12": 113,
-      "b3": 46,
-      "b45": 1641,
-      "negatif": 133,
+      "n": 1817,
+      "tempat": 236,
+      "b12": 116,
+      "b3": 48,
+      "b45": 1653,
+      "negatif": 138,
       "netral": 19,
-      "positif": 1648,
+      "positif": 1660,
       "sinyal": 81,
       "apresiasi": 994,
       "selaras": 35,
@@ -119,17 +119,17 @@
     {
       "kode": "andal",
       "nama": "Keandalan layanan",
-      "n": 171,
-      "tempat": 62,
-      "b12": 31,
-      "b3": 8,
-      "b45": 132,
-      "negatif": 34,
-      "netral": 2,
-      "positif": 135,
-      "sinyal": 17,
-      "apresiasi": 104,
-      "selaras": 13,
+      "n": 328,
+      "tempat": 89,
+      "b12": 88,
+      "b3": 10,
+      "b45": 230,
+      "negatif": 92,
+      "netral": 3,
+      "positif": 233,
+      "sinyal": 20,
+      "apresiasi": 105,
+      "selaras": 15,
       "aksi": "Uji konfirmasi ulang pesanan dan jadwal sebelum penyerahan.",
       "ukur": "Persentase transaksi selesai tanpa koreksi pesanan."
     },
@@ -283,14 +283,29 @@
       "url": "https://www.iso.org/standard/73717.html"
     },
     {
-      "nama": "ISO 10004:2018",
-      "tujuan": "Bandingkan distribusi bintang dan prediksi sentimen sebagai petunjuk persepsi.",
-      "url": "https://www.iso.org/standard/71582.html"
+      "nama": "ISO 9001:2015",
+      "tujuan": "Payung manajemen mutu lintas lini UMKM termasuk produk, jasa, servis, dan perbaikan.",
+      "url": "https://www.iso.org/standard/62085.html"
+    },
+    {
+      "nama": "ISO 10001:2018",
+      "tujuan": "Janji dan kode etik layanan pelanggan sebagai pelengkap pemantauan kepuasan.",
+      "url": "https://www.iso.org/standard/71579.html"
     },
     {
       "nama": "ISO 10002:2018",
       "tujuan": "Pilih indikasi keluhan untuk ditelaah bersama catatan tindak lanjut.",
       "url": "https://www.iso.org/standard/71580.html"
+    },
+    {
+      "nama": "ISO 10003:2018",
+      "tujuan": "Acuan penyelesaian sengketa, retur, atau ganti rugi di luar penanganan internal.",
+      "url": "https://www.iso.org/standard/71581.html"
+    },
+    {
+      "nama": "ISO 10004:2018",
+      "tujuan": "Bandingkan distribusi bintang dan prediksi sentimen sebagai petunjuk persepsi.",
+      "url": "https://www.iso.org/standard/71582.html"
     },
     {
       "nama": "ISO 23592:2021",
@@ -306,6 +321,56 @@
       "nama": "ISO/TS 24082:2021",
       "tujuan": "Rancang uji perbaikan beserta ukuran operasional yang perlu dikumpulkan.",
       "url": "https://www.iso.org/standard/77762.html"
+    },
+    {
+      "nama": "ISO 45001:2018",
+      "tujuan": "Acuan keselamatan dan higienitas area kerja lintas lini usaha (jasa, toko, bengkel, kuliner).",
+      "url": "https://www.iso.org/standard/63787.html"
+    },
+    {
+      "nama": "ISO 21542:2021",
+      "tujuan": "Acuan aksesibilitas dan kenyamanan fasilitas fisik (parkir, akses masuk, ruang tunggu).",
+      "url": "https://www.iso.org/standard/71860.html"
+    },
+    {
+      "nama": "ISO 3758:2023",
+      "tujuan": "Acuan simbol perawatan tekstil untuk lini laundry, jasa jahit, dan permak pakaian.",
+      "url": "https://www.iso.org/standard/83482.html"
+    },
+    {
+      "nama": "ISO 2859-1:1999",
+      "tujuan": "Acuan inspeksi mutu barang fisik (relevan untuk keluhan cacat atau tidak sesuai spesifikasi).",
+      "url": "https://www.iso.org/standard/1141.html"
+    },
+    {
+      "nama": "ISO 18602:2013",
+      "tujuan": "Acuan fungsi dan keutuhan kemasan hingga diterima pelanggan.",
+      "url": "https://www.iso.org/standard/55870.html"
+    },
+    {
+      "nama": "ISO 28000:2022",
+      "tujuan": "Acuan keamanan dan keandalan rantai pasok serta pengiriman.",
+      "url": "https://www.iso.org/standard/79999.html"
+    },
+    {
+      "nama": "ISO/IEC 20000-1:2018",
+      "tujuan": "Acuan mutu layanan digital/TI (admin, chat, pemesanan online).",
+      "url": "https://www.iso.org/standard/70636.html"
+    },
+    {
+      "nama": "ISO/IEC 27701:2019",
+      "tujuan": "Acuan privasi data pelanggan dan penyamaran informasi pribadi pada ulasan.",
+      "url": "https://www.iso.org/standard/71670.html"
+    },
+    {
+      "nama": "ISO 22000:2018",
+      "tujuan": "Acuan keamanan pangan dan higienitas untuk lini kuliner/F&B.",
+      "url": "https://www.iso.org/standard/65464.html"
+    },
+    {
+      "nama": "ISO/IEC 25059:2023",
+      "tujuan": "Acuan kualitas sistem berbasis AI (evaluasi IndoBERT/BERTopic, kalibrasi, needs_review).",
+      "url": "https://www.iso.org/standard/80655.html"
     }
   ],
   "audit": {
@@ -313,9 +378,9 @@
     "kosong": 0,
     "duplikat": 1,
     "perlu_tinjauan": 670,
-    "sinyal_unik": 770,
-    "selaras_unik": 409,
-    "tanpa_aspek": 1949,
+    "sinyal_unik": 787,
+    "selaras_unik": 418,
+    "tanpa_aspek": 1568,
     "prediksi_berbeda": 542
   },
   "fold": [
@@ -323,186 +388,186 @@
       "fold": 1,
       "n": 2250,
       "tempat": 94,
-      "tercakup": 1801,
-      "sinyal_unik": 154,
+      "tercakup": 1900,
+      "sinyal_unik": 156,
       "selaras_unik": 85
     },
     {
       "fold": 2,
       "n": 2251,
       "tempat": 91,
-      "tercakup": 1883,
-      "sinyal_unik": 141,
-      "selaras_unik": 73
+      "tercakup": 1962,
+      "sinyal_unik": 146,
+      "selaras_unik": 76
     },
     {
       "fold": 3,
       "n": 2249,
       "tempat": 94,
-      "tercakup": 1888,
-      "sinyal_unik": 155,
-      "selaras_unik": 80
+      "tercakup": 1943,
+      "sinyal_unik": 157,
+      "selaras_unik": 81
     },
     {
       "fold": 4,
       "n": 2250,
       "tempat": 97,
-      "tercakup": 1895,
-      "sinyal_unik": 163,
-      "selaras_unik": 94
+      "tercakup": 1950,
+      "sinyal_unik": 165,
+      "selaras_unik": 95
     },
     {
       "fold": 5,
       "n": 2250,
       "tempat": 99,
-      "tercakup": 1834,
-      "sinyal_unik": 157,
-      "selaras_unik": 77
+      "tercakup": 1927,
+      "sinyal_unik": 163,
+      "selaras_unik": 81
     }
   ],
   "silang": [
     {
       "kode": "produk",
       "topik": "Menu dan cita rasa",
-      "n": 2251,
-      "sinyal": 58
+      "n": 2269,
+      "sinyal": 60
     },
     {
       "kode": "produk",
       "topik": "Pujian singkat",
-      "n": 644,
-      "sinyal": 14
+      "n": 753,
+      "sinyal": 17
     },
     {
       "kode": "produk",
       "topik": "Kenyamanan tempat",
-      "n": 941,
+      "n": 1080,
       "sinyal": 4
     },
     {
       "kode": "produk",
       "topik": "Layanan kesehatan",
-      "n": 76,
+      "n": 402,
       "sinyal": 0
     },
     {
       "kode": "produk",
       "topik": "Waktu tunggu dan layanan",
-      "n": 321,
-      "sinyal": 22
+      "n": 410,
+      "sinyal": 35
     },
     {
       "kode": "produk",
       "topik": "Keramahan staf",
-      "n": 185,
+      "n": 510,
       "sinyal": 0
     },
     {
       "kode": "produk",
       "topik": "Perlu tinjauan",
-      "n": 132,
-      "sinyal": 7
+      "n": 172,
+      "sinyal": 9
     },
     {
       "kode": "waktu",
       "topik": "Menu dan cita rasa",
-      "n": 135,
+      "n": 137,
       "sinyal": 23
     },
     {
       "kode": "waktu",
       "topik": "Pujian singkat",
-      "n": 59,
+      "n": 65,
       "sinyal": 19
     },
     {
       "kode": "waktu",
       "topik": "Kenyamanan tempat",
-      "n": 87,
+      "n": 93,
       "sinyal": 5
     },
     {
       "kode": "waktu",
       "topik": "Layanan kesehatan",
-      "n": 115,
+      "n": 121,
       "sinyal": 4
     },
     {
       "kode": "waktu",
       "topik": "Waktu tunggu dan layanan",
-      "n": 265,
-      "sinyal": 114
+      "n": 303,
+      "sinyal": 117
     },
     {
       "kode": "waktu",
       "topik": "Keramahan staf",
-      "n": 138,
+      "n": 144,
       "sinyal": 8
     },
     {
       "kode": "waktu",
       "topik": "Perlu tinjauan",
-      "n": 29,
+      "n": 39,
       "sinyal": 9
     },
     {
       "kode": "staf",
       "topik": "Menu dan cita rasa",
-      "n": 273,
+      "n": 275,
       "sinyal": 15
     },
     {
       "kode": "staf",
       "topik": "Pujian singkat",
-      "n": 173,
+      "n": 179,
       "sinyal": 16
     },
     {
       "kode": "staf",
       "topik": "Kenyamanan tempat",
-      "n": 437,
+      "n": 438,
       "sinyal": 3
     },
     {
       "kode": "staf",
       "topik": "Layanan kesehatan",
-      "n": 1078,
+      "n": 1114,
       "sinyal": 6
     },
     {
       "kode": "staf",
       "topik": "Waktu tunggu dan layanan",
-      "n": 282,
-      "sinyal": 89
+      "n": 308,
+      "sinyal": 90
     },
     {
       "kode": "staf",
       "topik": "Keramahan staf",
-      "n": 621,
+      "n": 632,
       "sinyal": 2
     },
     {
       "kode": "staf",
       "topik": "Perlu tinjauan",
-      "n": 79,
+      "n": 86,
       "sinyal": 14
     },
     {
       "kode": "nyaman",
       "topik": "Menu dan cita rasa",
-      "n": 415,
+      "n": 430,
       "sinyal": 27
     },
     {
       "kode": "nyaman",
       "topik": "Pujian singkat",
-      "n": 138,
+      "n": 141,
       "sinyal": 9
     },
     {
       "kode": "nyaman",
       "topik": "Kenyamanan tempat",
-      "n": 980,
+      "n": 993,
       "sinyal": 27
     },
     {
@@ -514,67 +579,67 @@
     {
       "kode": "nyaman",
       "topik": "Waktu tunggu dan layanan",
-      "n": 85,
+      "n": 96,
       "sinyal": 35
     },
     {
       "kode": "nyaman",
       "topik": "Keramahan staf",
-      "n": 247,
+      "n": 248,
       "sinyal": 1
     },
     {
       "kode": "nyaman",
       "topik": "Perlu tinjauan",
-      "n": 49,
+      "n": 51,
       "sinyal": 1
     },
     {
       "kode": "bersih",
       "topik": "Menu dan cita rasa",
-      "n": 147,
-      "sinyal": 21
+      "n": 168,
+      "sinyal": 23
     },
     {
       "kode": "bersih",
       "topik": "Pujian singkat",
-      "n": 62,
+      "n": 88,
       "sinyal": 4
     },
     {
       "kode": "bersih",
       "topik": "Kenyamanan tempat",
-      "n": 496,
+      "n": 513,
       "sinyal": 5
     },
     {
       "kode": "bersih",
       "topik": "Layanan kesehatan",
-      "n": 285,
+      "n": 288,
       "sinyal": 0
     },
     {
       "kode": "bersih",
       "topik": "Waktu tunggu dan layanan",
-      "n": 72,
-      "sinyal": 30
+      "n": 103,
+      "sinyal": 32
     },
     {
       "kode": "bersih",
       "topik": "Keramahan staf",
-      "n": 123,
+      "n": 135,
       "sinyal": 0
     },
     {
       "kode": "bersih",
       "topik": "Perlu tinjauan",
-      "n": 32,
+      "n": 38,
       "sinyal": 1
     },
     {
       "kode": "harga",
       "topik": "Menu dan cita rasa",
-      "n": 520,
+      "n": 523,
       "sinyal": 26
     },
     {
@@ -586,7 +651,7 @@
     {
       "kode": "harga",
       "topik": "Kenyamanan tempat",
-      "n": 573,
+      "n": 575,
       "sinyal": 5
     },
     {
@@ -598,37 +663,37 @@
     {
       "kode": "harga",
       "topik": "Waktu tunggu dan layanan",
-      "n": 261,
+      "n": 268,
       "sinyal": 41
     },
     {
       "kode": "harga",
       "topik": "Keramahan staf",
-      "n": 105,
+      "n": 107,
       "sinyal": 0
     },
     {
       "kode": "harga",
       "topik": "Perlu tinjauan",
-      "n": 76,
+      "n": 79,
       "sinyal": 4
     },
     {
       "kode": "andal",
       "topik": "Menu dan cita rasa",
-      "n": 18,
+      "n": 74,
       "sinyal": 2
     },
     {
       "kode": "andal",
       "topik": "Pujian singkat",
-      "n": 12,
+      "n": 24,
       "sinyal": 0
     },
     {
       "kode": "andal",
       "topik": "Kenyamanan tempat",
-      "n": 17,
+      "n": 28,
       "sinyal": 0
     },
     {
@@ -640,19 +705,19 @@
     {
       "kode": "andal",
       "topik": "Waktu tunggu dan layanan",
-      "n": 38,
-      "sinyal": 12
+      "n": 105,
+      "sinyal": 15
     },
     {
       "kode": "andal",
       "topik": "Keramahan staf",
-      "n": 10,
+      "n": 12,
       "sinyal": 0
     },
     {
       "kode": "andal",
       "topik": "Perlu tinjauan",
-      "n": 22,
+      "n": 31,
       "sinyal": 2
     },
     {
