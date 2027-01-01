@@ -1,0 +1,34 @@
+﻿sentimen,topik,nama,kata,n,tempat,persen_dalam_sentimen,aspek_bisnis_315,kode_aspek
+Negatif,0,"Neg · T0 · tidak, makanan, pelayanan","tidak, makanan, pelayanan, lama, beli, nunggu, jam, ayam",833,126,0.8919,Kecepatan Layanan,waktu
+Negatif,1,"Neg · T1 · dokter, obat, sakit","dokter, obat, sakit, dia, tidak, klinik, jam, apotek",65,13,0.0696,Rasa & Kualitas Produk,produk
+Negatif,-1,Negatif · Outlier (-1),,36,18,0.0385,Outlier (dipetakan kamus aspek),hybrid
+Netral,0,"Net · T0 · makanan, enak, rasa","makanan, enak, rasa, tidak, ayam, kurang, harga, biasa",133,44,0.5,Rasa & Kualitas Produk,produk
+Netral,1,"Net · T1 · kurang, jam, pelayanan","kurang, jam, pelayanan, buka, tidak, tolong, lebih, info",83,51,0.312,Pelayanan,staf
+Netral,-1,Netral · Outlier (-1),,50,35,0.188,Outlier (dipetakan kamus aspek),hybrid
+Positif,0,"Pos · T0 · dokter, baik, perawat","dokter, baik, perawat, ramah, pelayanan, obat, pasien, alhamdulillah",1611,41,0.1603,Pelayanan,staf
+Positif,1,"Pos · T1 · mantap, enak, bakso","mantap, enak, bakso, baso, bagus, rasa, mie, balik",875,174,0.0871,Rasa & Kualitas Produk,produk
+Positif,2,"Pos · T2 · pelayanan, ramah, cepat","pelayanan, ramah, cepat, bagus, jasa, baik, memuaskan, proses",798,84,0.0794,Pelayanan,staf
+Positif,3,"Pos · T3 · makanan, enak, rasa","makanan, enak, rasa, kuah, bakso, daging, manis, bumbu",540,109,0.0537,Rasa & Kualitas Produk,produk
+Positif,4,"Pos · T4 · nyaman, tempat, bersih","nyaman, tempat, bersih, kos, kamar, kost, kosan, fasilitas",445,126,0.0443,Suasana,nyaman
+Positif,5,"Pos · T5 · gigi, dokter, care","gigi, dokter, care, perawatan, ramah, klinik, baik, nyaman",427,11,0.0425,Pelayanan,staf
+Positif,6,"Pos · T6 · ayam, chicken, enak","ayam, chicken, enak, bumbu, bakar, goreng, mie, crispy",338,55,0.0336,Rasa & Kualitas Produk,produk
+Positif,7,"Pos · T7 · murah, harga, worth","murah, harga, worth, rasa, terjangkau, enak, beli, meriah",336,138,0.0334,Harga,harga
+Positif,8,"Pos · T8 · pelayanan, nyaman, tempat","pelayanan, nyaman, tempat, bersih, ramah, bagus, baik, cepat",266,55,0.0265,Pelayanan,staf
+Positif,9,"Pos · T9 · makanan, pelayanan, enak","makanan, pelayanan, enak, ramah, tempat, bagus, cepat, baik",260,51,0.0259,Rasa & Kualitas Produk,produk
+Positif,10,"Pos · T10 · makanan, tempat, nyaman","makanan, tempat, nyaman, enak, suasana, masakan, menu, mantap",206,36,0.0205,Rasa & Kualitas Produk,produk
+Positif,11,"Pos · T11 · laundry, baju, wangi","laundry, baju, wangi, rapi, hasil, cuci, bersih, cucian",202,40,0.0201,Rasa & Kualitas Produk,produk
+Positif,12,"Pos · T12 · ikut, bareng, perjalanan","ikut, bareng, perjalanan, seru, crew, open, next, foto",188,12,0.0187,Perlu telaah manual,umum
+Positif,13,"Pos · T13 · makanan, rasa, salah","makanan, rasa, salah, enak, kota, resto, menu, lauk",159,35,0.0158,Rasa & Kualitas Produk,produk
+Positif,14,"Pos · T14 · nasi, tim, goreng","nasi, tim, goreng, liwet, enak, porsi, rasa, paket",143,44,0.0142,Rasa & Kualitas Produk,produk
+Positif,15,"Pos · T15 · parkir, mobil, parkiran","parkir, mobil, parkiran, luas, cukup, motor, susah, tempat",142,52,0.0141,Suasana,nyaman
+Positif,16,"Pos · T16 · harga, makanan, terjangkau","harga, makanan, terjangkau, enak, murah, affordable, menu, rasa",137,55,0.0136,Rasa & Kualitas Produk,produk
+Positif,17,"Pos · T17 · kopi, cafe, coffee","kopi, cafe, coffee, nongkrong, enak, tea, tempat, outdoor",105,25,0.0104,Rasa & Kualitas Produk,produk
+Positif,18,"Pos · T18 · keluarga, makanan, cocok","keluarga, makanan, cocok, kumpul, bersama, bareng, enak, tempat",91,20,0.0091,Rasa & Kualitas Produk,produk
+Positif,19,"Pos · T19 · roti, toko, lembut","roti, toko, lembut, buah, cheese, cream, tidak, matcha",89,6,0.0089,Rasa & Kualitas Produk,produk
+Positif,20,"Pos · T20 · harga, terjangkau, murah","harga, terjangkau, murah, pelayanan, cepat, ramah, bagus, promo",78,36,0.0078,Harga,harga
+Positif,21,"Pos · T21 · cepat, rapih, proses","cepat, rapih, proses, terpercaya, terbaik, tepat, pengerjaan, sat",55,26,0.0055,Kecepatan Layanan,waktu
+Positif,22,"Pos · T22 · ikan, bakar, segar","ikan, bakar, segar, enak, porsi, pedes, paket, mantap",44,22,0.0044,Rasa & Kualitas Produk,produk
+Positif,23,"Pos · T23 · dimsum, mie, khas","dimsum, mie, khas, ala, kenyal, autentik, bareng, cocok",44,1,0.0044,Perlu telaah manual,umum
+Positif,24,"Pos · T24 · rekomendasi, highly, terpercaya","rekomendasi, highly, terpercaya, dll, sukses, recomended, proses, pilihan",43,29,0.0043,Kecepatan Layanan,waktu
+Positif,25,"Pos · T25 · nyaman, ngantri, tmpt","nyaman, ngantri, tmpt, sambil, nyuci, suasana, lama, santai",43,26,0.0043,Suasana,nyaman
+Positif,-1,Positif · Outlier (-1),,2385,296,0.2373,Outlier (dipetakan kamus aspek),hybrid

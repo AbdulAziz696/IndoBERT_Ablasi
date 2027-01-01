@@ -1,0 +1,131 @@
+{
+  "metode": "UMAP + HDBSCAN + c-TF-IDF (terpisah per kelompok sentimen)",
+  "n_total": 11250,
+  "tempat": 475,
+  "seed": 42,
+  "durasi_detik": 17.37,
+  "kelompok": {
+    "Negatif": {
+      "sentimen": "Negatif",
+      "n": 934,
+      "tempat": 137,
+      "k_topik": 2,
+      "n_outlier": 36,
+      "persen_outlier": 0.0385,
+      "cakupan": 0.9615,
+      "npmi": 0.1223,
+      "dukungan": 1.0,
+      "min_cluster_size": 20,
+      "n_neighbors": 12,
+      "top_aspek_kamus": [
+        {
+          "kode": "produk",
+          "nama": "Rasa & Kualitas Produk",
+          "n": 311
+        },
+        {
+          "kode": "waktu",
+          "nama": "Kecepatan Layanan",
+          "n": 251
+        },
+        {
+          "kode": "staf",
+          "nama": "Pelayanan",
+          "n": 238
+        },
+        {
+          "kode": "umum",
+          "nama": "Tambahan (umum)",
+          "n": 140
+        },
+        {
+          "kode": "harga",
+          "nama": "Harga",
+          "n": 116
+        }
+      ]
+    },
+    "Netral": {
+      "sentimen": "Netral",
+      "n": 266,
+      "tempat": 87,
+      "k_topik": 2,
+      "n_outlier": 50,
+      "persen_outlier": 0.188,
+      "cakupan": 0.812,
+      "npmi": 0.1233,
+      "dukungan": 1.0,
+      "min_cluster_size": 15,
+      "n_neighbors": 10,
+      "top_aspek_kamus": [
+        {
+          "kode": "produk",
+          "nama": "Rasa & Kualitas Produk",
+          "n": 137
+        },
+        {
+          "kode": "staf",
+          "nama": "Pelayanan",
+          "n": 49
+        },
+        {
+          "kode": "harga",
+          "nama": "Harga",
+          "n": 48
+        },
+        {
+          "kode": "waktu",
+          "nama": "Kecepatan Layanan",
+          "n": 36
+        },
+        {
+          "kode": "nyaman",
+          "nama": "Suasana",
+          "n": 32
+        }
+      ]
+    },
+    "Positif": {
+      "sentimen": "Positif",
+      "n": 10050,
+      "tempat": 463,
+      "k_topik": 26,
+      "n_outlier": 2385,
+      "persen_outlier": 0.2373,
+      "cakupan": 0.7627,
+      "npmi": 0.1841,
+      "dukungan": 0.9577,
+      "min_cluster_size": 40,
+      "n_neighbors": 15,
+      "top_aspek_kamus": [
+        {
+          "kode": "produk",
+          "nama": "Rasa & Kualitas Produk",
+          "n": 5148
+        },
+        {
+          "kode": "staf",
+          "nama": "Pelayanan",
+          "n": 2745
+        },
+        {
+          "kode": "nyaman",
+          "nama": "Suasana",
+          "n": 2441
+        },
+        {
+          "kode": "umum",
+          "nama": "Tambahan (umum)",
+          "n": 2357
+        },
+        {
+          "kode": "harga",
+          "nama": "Harga",
+          "n": 1653
+        }
+      ]
+    }
+  },
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revisi": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+}

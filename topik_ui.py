@@ -9,6 +9,7 @@ import streamlit as st
 
 SUMBER = Path(__file__).resolve().parent / "hasil" / "bertopic"
 SUMBER_UMAP = Path(__file__).resolve().parent / "hasil" / "bertopic_umap"
+SUMBER_SENT = Path(__file__).resolve().parent / "hasil" / "bertopic_sentimen"
 BINTANG = {"Semua": "n", "1–2 bintang": "negatif", "3 bintang": "netral", "4–5 bintang": "positif"}
 KOLOM = ["topik", "nama", "kata", "n", "tempat", "negatif", "netral", "positif"]
 UKURAN = {
@@ -241,6 +242,7 @@ def tampilkan_topik() -> None:
             )
     coba(topik)
     tampilkan_umap_perbandingan()
+    tampilkan_per_sentimen()
 
 
 @st.cache_data(max_entries=2, show_spinner=False)
@@ -304,3 +306,60 @@ def tampilkan_umap_perbandingan() -> None:
                     file_name=f"{nama}.csv", mime="text/csv", icon=":material/download:",
                     on_click="ignore", key=f"bt_umap_{nama}",
                 )
+
+
+@st.cache_data(max_entries=2, show_spinner=False)
+def baca_sentimen(versi: tuple[int, ...]) -> tuple[pd.DataFrame, dict]:
+    df_s = pd.read_csv(SUMBER_SENT / "topik_per_sentimen.csv", keep_default_na=False)
+    info_s = json.loads((SUMBER_SENT / "ringkasan.json").read_text(encoding="utf-8"))
+    return df_s, info_s
+
+
+def tampilkan_per_sentimen() -> None:
+    berkas = ["topik_per_sentimen.csv", "ringkasan.json"]
+    if not all((SUMBER_SENT / f).is_file() for f in berkas):
+        return
+    versi = tuple((SUMBER_SENT / f).stat().st_mtime_ns for f in berkas)
+    df_s, info_s = baca_sentimen(versi)
+
+    with st.container(border=True):
+        st.subheader("BERTopic terpisah per kelompok sentimen (Positif / Negatif / Netral)", anchor=False)
+        st.caption(
+            "Sesuai Bab 3.5.4 (hal. III-22): memisahkan keluhan murni (Negatif), pujian murni (Positif), "
+            "dan ulasan Netral menggunakan UMAP + HDBSCAN + c-TF-IDF secara terpisah."
+        )
+        kel = info_s.get("kelompok", {})
+        with st.grid(3, min_column_width=160):
+            for lbl in ("Positif", "Negatif", "Netral"):
+                if lbl in kel:
+                    m = kel[lbl]
+                    st.metric(
+                        f"{lbl} ({jumlah(m['n'])} ulasan)",
+                        f"{m['k_topik']} topik",
+                        f"NPMI {skor(m['npmi'])} · cakupan {persen(m['cakupan'])}",
+                        delta_color="off",
+                    )
+
+        t_neg, t_pos, t_net = st.tabs(["Negatif (keluhan)", "Positif (apresiasi)", "Netral"], on_change="ignore")
+        for tab, lbl in ((t_neg, "Negatif"), (t_pos, "Positif"), (t_net, "Netral")):
+            with tab:
+                sub = df_s[df_s["sentimen"] == lbl].copy()
+                if lbl == "Netral":
+                    st.caption(
+                        "Catatan: sampel kelas Netral kecil (266 ulasan) sehingga hasil HDBSCAN dilengkapi "
+                        "oleh ringkasan kamus aspek `layanan_aspek.py`."
+                    )
+                st.dataframe(sub, hide_index=True)
+                if lbl in kel and kel[lbl].get("top_aspek_kamus"):
+                    top_a = pd.DataFrame(kel[lbl]["top_aspek_kamus"])
+                    st.caption(f"Top aspek kamus pada kelompok **{lbl}**: " + ", ".join(f"{r['nama']} ({jumlah(r['n'])})" for _, r in top_a.iterrows()))
+
+        st.download_button(
+            "Unduh topik per sentimen (CSV)",
+            df_s.to_csv(index=False).encode("utf-8-sig"),
+            file_name="bertopic_per_sentimen.csv",
+            mime="text/csv",
+            icon=":material/download:",
+            on_click="ignore",
+            key="bt_sent_unduh",
+        )
